@@ -747,7 +747,16 @@
     {
      "evidence": "Özet, Son Bulgular: 8 RCT, 342 kişi, günde 250–2.000 mg, 14 gün–12 hafta; genel olarak anlamlı metabolik yarar yok, ACM değil."
     }
-   ]
+   ],
+   "adapterNote": {
+    "text": "Türkiye'de NMN ruhsatlı bir ilaç değildir; piyasadaki NMN ürünleri takviye edici gıda olarak satılıyor. Takviye edici gıdalar KÜB ve ilaç ruhsatı gerektirmez, Tarım ve Orman Bakanlığı'nın denetimindedir; etkinliklerinin ilaçlardaki gibi klinik denemelerle gösterilmesi zorunlu değildir.",
+    "sources": [
+     {
+      "title": "Tarım ve Orman Bakanlığı: Takviye edici gıdalar için uyarı ve denetimler",
+      "url": "https://www.tarimorman.gov.tr/Haber/5467"
+     }
+    ]
+   }
   },
   "metformin-diabetes": {
    "factor": "Metformin (yeni tanı almış tip 2 diyabetli, fazla kilolu kişiler)",
@@ -768,7 +777,20 @@
     {
      "evidence": "Özet: 13 RCT, 13.110 kişi, ACM RR 0,99 (0,75–1,31), heterojenlikle birlikte."
     }
-   ]
+   ],
+   "adapterNote": {
+    "text": "Türkiye'de metformin tip 2 diyabet tedavisi için ruhsatlıdır; yaşlanmayı geciktirmek ya da ömrü uzatmak için onaylı bir endikasyonu yoktur. Türkiye'deki metformin KÜB'leri eGFR 30 mL/dk/1,73 m²'nin altında kullanılmamasını ve başlamadan önce laktik asidoz risk etkenlerinin değerlendirilmesini öngörüyor. İngiltere ilaç kurumu MHRA, B12 eksikliğini düşündüren belirtileri olan hastalarda serum B12 düzeyinin ölçülmesini öneriyor.",
+    "sources": [
+     {
+      "title": "TİTCK, Metforix 1000 mg KÜB (bölüm 4.2–4.4)",
+      "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/yaynmetforix1000kub_5a7559a0-7f50-4d0f-a0d3-ae0e9f2ae825.pdf"
+     },
+     {
+      "title": "MHRA Drug Safety Update: Metformin and reduced vitamin B12 levels (2022)",
+      "url": "https://www.gov.uk/drug-safety-update/metformin-and-reduced-vitamin-b12-levels-new-advice-for-monitoring-patients-at-risk"
+     }
+    ]
+   }
   },
   "metformin-longevity": {
    "factor": "Metformin (sağlıklı kişilerde uzun ömür ve özgün güvenlilik iddiaları)",
@@ -792,7 +814,20 @@
     {
      "evidence": "Özet, Bulgular: diyabetli babalarla sınırlandırma ve eğilim skoru ağırlıklandırmasından sonra Norveç/Tayvan birleştirilmiş doğum kusuru RR'si 0,89 (0,77–1,03); ACM değil."
     }
-   ]
+   ],
+   "adapterNote": {
+    "text": "Türkiye'de metformin tip 2 diyabet tedavisi için ruhsatlıdır; yaşlanmayı geciktirmek ya da ömrü uzatmak için onaylı bir endikasyonu yoktur. Türkiye'deki metformin KÜB'leri eGFR 30 mL/dk/1,73 m²'nin altında kullanılmamasını ve başlamadan önce laktik asidoz risk etkenlerinin değerlendirilmesini öngörüyor. İngiltere ilaç kurumu MHRA, B12 eksikliğini düşündüren belirtileri olan hastalarda serum B12 düzeyinin ölçülmesini öneriyor. Sağlıklı kişilerde uzun ömür amacıyla kullanımı endikasyon dışıdır.",
+    "sources": [
+     {
+      "title": "TİTCK, Metforix 1000 mg KÜB (bölüm 4.2–4.4)",
+      "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/yaynmetforix1000kub_5a7559a0-7f50-4d0f-a0d3-ae0e9f2ae825.pdf"
+     },
+     {
+      "title": "MHRA Drug Safety Update: Metformin and reduced vitamin B12 levels (2022)",
+      "url": "https://www.gov.uk/drug-safety-update/metformin-and-reduced-vitamin-b12-levels-new-advice-for-monitoring-patients-at-risk"
+     }
+    ]
+   }
   },
   "multivitamins": {
    "factor": "Multivitaminler",
@@ -906,7 +941,16 @@
     {
      "evidence": "Özet, Bulgular: önceden damar hastalığı olmayanlarda, LDL-C'deki her 1 mmol/L azalma başına ACM RR 0,91 (0,85–0,97); majör vasküler olaylar RR 0,79 (0,77–0,81), ayrı bir sonlanım noktası."
     }
-   ]
+   ],
+   "adapterNote": {
+    "text": "Türkiye'de statinlerin SGK tarafından karşılanması Sağlık Uygulama Tebliği'nin (SUT) 4.2.28. maddesine bağlıdır: daha önce statin kullanmayanlarda tedavi uzman hekim raporuyla başlar ve LDL eşiği risk durumuna göre değişir (örneğin LDL >190 mg/dL; ek risk etkenleriyle >160 ya da >130 mg/dL; diyabet ya da aterosklerotik damar hastalığında >70 mg/dL). SUT sık güncellendiği için reçeteden önce güncel metne bakılmalıdır.",
+    "sources": [
+     {
+      "title": "SUT 4.2.28 – Lipid düşürücü ilaçların kullanım ilkeleri (ilacabak.com aktarımı)",
+      "url": "https://www.ilacabak.com/sutilkegoster.php?Id=28"
+     }
+    ]
+   }
   },
   "vitamin-d-general-population": {
    "factor": "D vitamini takviyesi (seçilmemiş yaşlı yetişkinler)",
@@ -1248,7 +1292,16 @@
     {
      "evidence": "Özet/Yöntem/Bulgular ve Tablo 2: ACM önceden belirlenmiş ikincil sonlanım noktası, 101/2.152'ye karşı 146/2.152; HR 0,69 (0,53–0,88); ortanca 2,4 yıl."
     }
-   ]
+   ],
+   "adapterNote": {
+    "text": "Avrupa'da dapagliflozinin ürün bilgisinde erişkinlerde kronik böbrek hastalığı endikasyonu yer alıyor. Türkiye'deki güncel KÜB'deki endikasyonlar ve SGK geri ödeme koşulları bu uyarlamada ayrıca doğrulanmadı; reçeteden önce TİTCK'nin KÜB/KT veri tabanı ve güncel SUT kontrol edilmelidir.",
+    "sources": [
+     {
+      "title": "NICE TA775: Dapagliflozin for treating chronic kidney disease",
+      "url": "https://www.nice.org.uk/guidance/ta775"
+     }
+    ]
+   }
   },
   "semaglutide-select": {
    "factor": "Semaglutid (SELECT'e uygun topluluk)",
@@ -1269,7 +1322,16 @@
     {
      "evidence": "Etkinlik Sonlanım Noktaları: KV ölüm hiyerarşik eşiği karşılamadı, bu nedenle sonraki ACM üstünlük testi yapılmadı; Europe PMC özeti bırakmayı %16,6'ya karşı %8,2 olarak bildiriyor. Özgün sitedeki tam metin isteği 403 döndürdü; tam metnin okunduğu iddia edilmiyor."
     }
-   ]
+   ],
+   "adapterNote": {
+    "text": "SELECT'teki doz (haftada 2,4 mg) semaglutidin obezite tedavisi ürününe aittir; tip 2 diyabet ürünlerinin dozları farklıdır ve birbirinin yerine kullanılamaz. Forbes Türkiye'nin Kasım 2026 tarihli yazısına göre Türkiye'de obezite ilaçlarının bedeli hastalar tarafından cepten ödeniyor ve SGK geri ödemesi tartışma aşamasında.",
+    "sources": [
+     {
+      "title": "Forbes Türkiye: Obezite tedavisinin bedelini kim ödeyecek? (18 Kasım 2026)",
+      "url": "https://www.forbes.com.tr/saglik/obezite-tedavisinin-bedelini-kim-odeyecek"
+     }
+    ]
+   }
   },
   "aspirin-primary-prevention": {
    "factor": "Aspirin (yaşlılarda birincil koruma)",
@@ -1290,7 +1352,20 @@
     {
      "evidence": "Tartışma bölümü, CI'lerin birden çok ikincil sonlanım noktası için düzeltilmediğini açıkça belirtiyor; yazarlar daha yüksek ACM'nin temkinli yorumlanmasını öneriyor."
     }
-   ]
+   ],
+   "adapterNote": {
+    "text": "Türkiye'de 100 mg asetilsalisilik asit (örneğin Coraspin) normal (beyaz) reçeteli bir ilaçtır. Türkiye'deki ürün bilgisinde endikasyonlar arasında, kalp-damar hastalığı geçirmemiş ama risk taşıyan (hipertansif, hiperlipidemik, diyabetik ya da sigara içen) hastalarda koroner trombozun önlenmesi de yer alıyor. ASPREE, kalp-damar hastalığı olmayan yaşlı yetişkinlerde her gün aspirinin yaşamı uzatmadığını gösterdiği için birincil korumada aspirin kararı kanama riskiyle birlikte hekimle verilmelidir.",
+    "sources": [
+     {
+      "title": "Coraspin 100 mg ürün bilgisi (ilacrehberi.com)",
+      "url": "https://www.ilacrehberi.com/v/coraspin-100-mg-enterik-kapl-tablet-8ad8/ilac-prospektusu/"
+     },
+     {
+      "title": "Coraspin 100 mg reçete durumu (ilacrehberi.com)",
+      "url": "https://www.ilacrehberi.com/v/coraspin-100-mg-enterik-kapl-tablet-8ad8/kub/ruhsat-bilgileri/"
+     }
+    ]
+   }
   },
   "walking-steps-2025": {
    "factor": "Günlük adım sayısı (2025 derleme güncellemesi)",
@@ -1326,7 +1401,20 @@
     {
      "evidence": "Prospektüs 2026-06'da güncellendi: Tablo 1, ishal %53/%12, asteni %9/%6, baş ağrısı %6/%5; bölüm 5.2, yaklaşık %7'de serum B12 düştü. Bölüm 6.2'deki karaciğer hasarı kendiliğinden bildirimlerden."
     }
-   ]
+   ],
+   "adapterNote": {
+    "text": "Bu kayıttaki sıklıklar ABD prospektüsündeki denemelerden geliyor; Türkiye'deki ürünlerin KÜB'lerindeki yan etki tabloları ürüne ve formülasyona göre farklı olabilir. Türkiye'de metformin tip 2 diyabet tedavisi için ruhsatlıdır; yaşlanmayı geciktirmek ya da ömrü uzatmak için onaylı bir endikasyonu yoktur. Türkiye'deki metformin KÜB'leri eGFR 30 mL/dk/1,73 m²'nin altında kullanılmamasını ve başlamadan önce laktik asidoz risk etkenlerinin değerlendirilmesini öngörüyor. İngiltere ilaç kurumu MHRA, B12 eksikliğini düşündüren belirtileri olan hastalarda serum B12 düzeyinin ölçülmesini öneriyor.",
+    "sources": [
+     {
+      "title": "TİTCK, Metforix 1000 mg KÜB (bölüm 4.2–4.4)",
+      "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/yaynmetforix1000kub_5a7559a0-7f50-4d0f-a0d3-ae0e9f2ae825.pdf"
+     },
+     {
+      "title": "MHRA Drug Safety Update: Metformin and reduced vitamin B12 levels (2022)",
+      "url": "https://www.gov.uk/drug-safety-update/metformin-and-reduced-vitamin-b12-levels-new-advice-for-monitoring-patients-at-risk"
+     }
+    ]
+   }
   },
   "waist-circumference": {
    "factor": "Bel çevresi ve karın yağı",
@@ -1389,7 +1477,20 @@
     {
      "evidence": "Test önerileri: reaktif bir antikor testinden sonra güncel enfeksiyonu belirlemek için HCV RNA testi gerekir; pozitif RNA sonuçları bakım ve tedaviye yönlendirmelidir."
     }
-   ]
+   ],
+   "adapterNote": {
+    "text": "Türkiye'de kronik hepatit C için doğrudan etkili antiviraller Haziran 2016'dan beri Sağlık Uygulama Tebliği (SUT) kapsamında SGK tarafından karşılanıyor; reçeteleme koşulları SUT'ta tanımlı. Tanı ve tedavi yaklaşımı için Türk Klinik Mikrobiyoloji ve İnfeksiyon Hastalıkları Derneği'nin (KLİMİK) Kronik Hepatit C uzlaşı raporu (2023 güncellemesi) başvurulacak ulusal kaynaktır.",
+    "sources": [
+     {
+      "title": "Hepatit C tedavisi ve geri ödeme şartları (DergiPark)",
+      "url": "https://dergipark.org.tr/en/pub/otjhs/issue/24683/261024"
+     },
+     {
+      "title": "KLİMİK: Kronik hepatit C sunumu, 2023 uzlaşı raporuna dayanır (2026)",
+      "url": "https://www.klimik.org.tr/wp-content/uploads/2026/03/Ali.Asan_.pdf"
+     }
+    ]
+   }
   }
  }
 }

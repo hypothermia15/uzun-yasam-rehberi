@@ -17,9 +17,23 @@ Uyarlamanın dayandığı özgün sürüm: `5637cbc`. `main` dalı özgün depoy
 - **Künye:** sayfanın altına uyarlayan, uyarlama notları ve “eğitim ve bilgilendirme amaçlıdır” uyarısı eklendi.
 - `index.html` yukarıdaki kaynaklardan `python3 scripts/build.py` ile yeniden üretildi; `python3 scripts/validate.py --check-build` hatasız geçiyor.
 
+## Uyarlayanın notları (Türkiye)
+
+Dokuz kayda, Türkçe görünümde ayrı renkli bir kutu olarak “Uyarlayanın notu · Türkiye” eklendi (`locales/tr.json` içinde `adapterNote`; `src/index.template.html` içinde `adapterNoteHTML`). Notlar özgün metne karışmaz, diğer dillerde görünmez ve kaynak bağlantıları içerir:
+
+- `metformin-diabetes`, `metformin-longevity`, `metformin-adverse-events`: Türkiye'deki ruhsatlı endikasyon (tip 2 diyabet), Türkiye KÜB'ündeki eGFR <30 kontrendikasyonu ve laktik asidoz uyarısı, MHRA'nın B12 izlem önerisi.
+- `statins-indicated-patients`: SGK geri ödemesinin SUT 4.2.28'deki uzman raporu ve LDL eşiklerine bağlı olması.
+- `aspirin-primary-prevention`: 100 mg asetilsalisilik asidin Türkiye'de reçeteli olması ve Türkiye ürün bilgisinde risk taşıyan hastalarda birincil korumanın endikasyonlar arasında yer alması.
+- `dapagliflozin-ckd`: Avrupa'daki KBH endikasyonu; Türkiye KÜB ve SUT durumunun ayrıca kontrol edilmesi gerektiği (bu uyarlamada doğrulanmadı).
+- `semaglutide-select`: obezite ve diyabet ürünlerinin dozlarının farklı olması; Türkiye'de obezite ilaçlarının Kasım 2026 itibarıyla cepten ödendiği.
+- `hepatitis-c-treatment`: doğrudan etkili antivirallerin 2016'dan beri SUT kapsamında karşılanması; KLİMİK uzlaşı raporu.
+- `nmn`: NMN'nin Türkiye'de ilaç değil takviye edici gıda olarak satılması.
+
+Notlardaki ruhsat ve geri ödeme bilgileri Aralık 2026 itibarıyla web kaynaklarından derlenmiştir ve değişebilir; reçeteden önce TİTCK KÜB/KT veri tabanı ve güncel SUT esas alınmalıdır.
+
 ## Klinik açıdan gözden geçirilmesi gereken kayıtlar
 
-Bu kayıtlar ilaç, takviye ya da tedavi kararlarına değiniyor. Çeviri İngilizce kayıtlara sadık kalıyor; Türkiye'deki ruhsat, Kısa Ürün Bilgisi (KÜB) ve geri ödeme koşullarına göre ayrıca not eklenmemiştir:
+Bu kayıtlar ilaç, takviye ya da tedavi kararlarına değiniyor. Çeviri İngilizce kayıtlara sadık kalıyor; Türkiye'ye özgü bilgiler yalnızca yukarıdaki not kutularında yer alıyor:
 
 - `metformin-diabetes`, `metformin-longevity`, `metformin-adverse-events`
 - `statins-indicated-patients`, `intensive-bp-control`, `aspirin-primary-prevention`
