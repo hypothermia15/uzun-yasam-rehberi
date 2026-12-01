@@ -1,0 +1,1395 @@
+{
+ "language": "tr",
+ "name": "Türkçe",
+ "dir": "ltr",
+ "ui": {
+  "skip": "Kanıtlara geç",
+  "repository": "Özgün depo ↗",
+  "dark": "Koyu",
+  "light": "Açık",
+  "title": "Yazılımcılar İçin Uzun Ömür Rehberi",
+  "intro": "Sevdiğiniz işlere daha çok enerji, değer verdiğiniz insanlarla daha çok zaman. Beslenme, hareket ve uyku üzerine araştırmaları inceleyin; daha uzun, daha sağlıklı ve daha mutlu bir yaşam için alışkanlıklar bulun.",
+  "records": "kanıt kaydı",
+  "recordsShort": "kayıt",
+  "caution": "ACM, tüm nedenlere bağlı ölüm demektir: bir çalışma süresince herhangi bir nedenle gerçekleşen ölümler. Önce kimlerin karşılaştırıldığına bakın, sonra etki tahminini ve aralığını okuyun. Çalışılan topluluğu, bulguları ve özgün kaynakları görmek için bir konuyu açın.",
+  "paths": "Araştırma yolları",
+  "sideNote": "Sayıdan önce topluluğu ve karşılaştırmayı okuyun. Harf düzeyleri ACM kanıtını tanımlar, önerinin gücünü değil.",
+  "methodLink": "Araştırmalar nasıl okunur ↓",
+  "explore": "Kanıtları inceleyin",
+  "table": "Tablo",
+  "tree": "Ağaç",
+  "ledger": "Kaynaklar",
+  "sort": "Sırala",
+  "filterToggle": "Süzgeçler",
+  "reset": "Süzgeçleri temizle",
+  "csv": "Geçerli görünümü CSV olarak indir ↓",
+  "json": "Tam JSON ↓",
+  "scrollHint": " · Tabloyu yatay kaydırın",
+  "methodTitle": "Çalışma sonuçlarını anlamak",
+  "methodIntro": "Her kayıt kimlerin çalışıldığını, neyin karşılaştırıldığını, ne bulunduğunu ve nereden daha fazlasının okunabileceğini gösterir. İşe çalışmanın sizin durumunuza ne kadar benzediğini düşünerek başlayın.",
+  "methodAssociation": "Etki tahminleri gruplar arasındaki farkları tanımlar; aralıklar belirsizliği ifade eder. Bunları karşılaştırma grubu, başlangıç riski ve izlem süresiyle birlikte okuyun.",
+  "methodNegative": "Tüm nedenlere bağlı ölüm, hastalık görülmesi ve biyobelirteçler farklı soruları yanıtlar. Önce çalışmanın neyi ölçtüğünü kontrol edin.",
+  "methodRead": "Kaynaklar neyin okunduğunu gösterir: künye bilgisi, özet ya da tam metnin temel bölümleri. Özgün araştırmayı okumaya devam etmek için bağlantıyı izleyin.",
+  "methodScope": "Beslenme, hareket ve uyku gibi konular büyümeye devam ediyor. Yeni çalışmalar ve düzeltmeler memnuniyetle karşılanır.",
+  "cochrane": "Okuma kaynağı: Cochrane El Kitabı, 14. Bölüm ↗",
+  "notes": "Özgün doğrulama notları (Çince)",
+  "archive": "Değiştirilmeden saklanan özgün README (Çince)",
+  "footerTitle": "Daha uzun, daha sağlıklı, daha mutlu yaşayın",
+  "footerNote": "Çevrimdışı okunabilir · Birlikte ve açık biçimde hazırlandı",
+  "close": "Kapat ×",
+  "search": "Etken, çalışma, bulgu ya da DOI arayın…",
+  "all": "Tüm etkenler",
+  "allGrades": "Tüm kanıt düzeyleri",
+  "allOrigins": "Özgün + eklenen",
+  "allVerdicts": "Tüm bulgu türleri",
+  "allSources": "Tüm okuma düzeyleri",
+  "category": "Kategori",
+  "subcategory": "Alt kategori",
+  "factor": "Etken",
+  "grade": "Kanıt düzeyi",
+  "origin": "Kaydın kökeni",
+  "verdict": "Bulgu türü",
+  "finding": "Çalışma bulguları",
+  "effect": "Etki tahmini",
+  "ci": "Aralık (aksi belirtilmedikçe %95 CI)",
+  "comparison": "Maruziyet / müdahale ve karşılaştırma",
+  "population": "Topluluk ve izlem",
+  "design": "Çalışma deseni",
+  "gradeReason": "Neden bu düzey",
+  "limitations": "Uygulanabilirlik ve sınırlılıklar",
+  "action": "Günlük yaşam için",
+  "originalClaim": "Özgün ifade",
+  "raw": "Özgün iddia arşivi (Çince, özgün bağlantılarla)",
+  "sources": "Araştırma kaynakları",
+  "sourceEvidence": "Çalışmadan alıntılar",
+  "originalUrl": "Özgün giriş",
+  "yearUnknown": "Yıl doğrulanmadı",
+  "unmarked": "Belirtilmemiş",
+  "interval": "Aralık",
+  "byCategory": "Kategori sırası",
+  "byGrade": "Kanıt düzeyi",
+  "byName": "Etken adı",
+  "byYear": "En son yayın yılı",
+  "empty": "Eşleşen kayıt yok. Bir süzgeci kaldırın ya da başka bir arama terimi deneyin.",
+  "expand": "Dalları aç",
+  "collapse": "Dalları kapat",
+  "sourceLink": "kaynaklar ↗",
+  "shown": "Gösterilen",
+  "of": "/",
+  "openHint": "İddiayı ve özgün araştırmayı karşılaştırmak için bir etkeni açın",
+  "ledgerTitle": "Kaynak başlığı",
+  "ledgerState": "Okuma durumu",
+  "ledgerNote": "Kaynak notları",
+  "ledgerIntro": "Çalışmaları ve ilgili yazıları bulun. Özgün metni okumak için bir başlık seçin.",
+  "lines": "Özgün satır numaraları",
+  "resolved": "Yerine konan / özgün çalışma ↗",
+  "copy": "Çalışma özetini kopyala",
+  "png": "PNG paylaşım kartını indir",
+  "link": "Bağlantıyı kopyala",
+  "copied": "Özet kopyalandı.",
+  "linkCopied": "Bağlantı kopyalandı. Dosyayı yerel sayfa bağlantısıyla birlikte paylaşın.",
+  "manual": "Panoya otomatik erişim mümkün olmadı. Aşağıdaki metni seçip elle kopyalayın.",
+  "manualLabel": "Elle kopyalanacak metin",
+  "shareWarning": "Daha fazla ayrıntı için özgün çalışmayı okuyun.",
+  "pngDone": "PNG paylaşım kartı oluşturuldu; indirme başladı.",
+  "pngFail": "Görsel dışa aktarılamadı. Lütfen kanıt özetini kullanın.",
+  "translationMissing": "Seçilen çeviri eksik. Eksik alanlar açıkça işaretlenmiştir.",
+  "untranslated": "[Çeviri bekleniyor]",
+  "checked": "İlk inceleme",
+  "baseline": "Özgün temel sürüm",
+  "readmeHash": "Özgün README SHA-256",
+  "ledgerCount": "farklı özgün metin girişi",
+  "sourceColumn": "Araştırma kaynakları",
+  "rawColumn": "Özgün Çince arşiv",
+  "jsonNotice": "Kanonik veri ve tüm çeviri eşlemeleri",
+  "gradeA": "Randomize",
+  "gradeB": "Daha güçlü kanıt",
+  "gradeC": "Sınırlı gözlemsel",
+  "gradeD": "Dolaylı",
+  "gradeU": "Sınırlı bilgi",
+  "guideA": "Tüm nedenlere bağlı ölümü doğrudan ölçen randomize müdahale çalışmaları.",
+  "guideB": "Büyük kohortlardan ya da birleştirilmiş analizlerden gelen daha güçlü doğrudan kanıt veya bazı sınırlılıkları olan randomize çalışmalar.",
+  "guideC": "Örneklem büyüklüğü, çalışma sayısı ya da desen bakımından önemli sınırlılıkları olan doğrudan gözlemsel bulgular.",
+  "guideD": "Başka sağlık ölçütlerinden, mekanizmalardan ya da hayvan çalışmalarından gelen dolaylı ipuçları.",
+  "guideU": "Eldeki bilgi henüz bir yargıya varmak için yeterli değil.",
+  "languageLabel": "Dil",
+  "coverAlt": "Ağaç halkaları ve yapraklı dallardan oluşan bir çizim; halkaların yanında yürüyen küçük bir insan.",
+  "coverCaption": "Yaşamın halkaları",
+  "visualGuide": "Bir bulguyu okumak",
+  "visualIntro": "Topluluğu, karşılaştırmayı ve sonucu belirleyin.",
+  "visualPopulation": "Topluluk",
+  "visualComparison": "Karşılaştırma",
+  "visualOutcome": "Sonuç",
+  "visualNote": "Yaş, sigara ve başka etkenler hem günlük alışkanlıkları hem de sağlık sonuçlarını etkileyebilir.",
+  "visualConfounder": "Ortak etkenler",
+  "visualExposure": "Maruziyet / müdahale",
+  "visualAssociation": "Gözlenen ilişki",
+  "visualGrade": "Koleksiyondaki kanıt düzeyleri",
+  "visualGradeNote": "Düzeyler çalışma desenini, sonuçları ve sınırlılıkları yansıtır.",
+  "auditTemplate": "İnceleme {date}: {reviewed}/{total} kayıt, {abstracts} özgün özet ve {full} temel tam metin bölümü.",
+  "exampleLabel": "Açıklayıcı karşılaştırma, çalışma verisi değildir",
+  "higherExposure": "Daha yüksek tüketim grubu",
+  "referenceGroup": "Referans grup",
+  "samePopulation": "Aynı çalışma topluluğu içinde",
+  "confounderExamples": "Örneğin yaş ya da sigara",
+  "studyDetails": "Çalışma ayrıntıları",
+  "list": "Liste"
+ },
+ "terms": {
+  "输入": "Vücuda alınanlar",
+  "输出": "Etkinlik",
+  "上下文": "Bağlam",
+  "方法": "Yöntemler",
+  "固体": "Yiyecekler",
+  "液体": "İçecekler",
+  "气体": "Hava",
+  "药物": "İlaçlar",
+  "运动": "Egzersiz",
+  "日常": "Günlük etkinlikler",
+  "睡眠": "Uyku",
+  "久坐": "Hareketsiz geçen süre",
+  "体重": "Vücut ağırlığı",
+  "光照": "Işık",
+  "情绪": "Psikolojik ve sosyal",
+  "新冠": "COVID-19",
+  "贫富": "Varlık düzeyi",
+  "风险解释": "Riski yorumlamak",
+  "原库": "Özgün",
+  "新增": "Eklenen",
+  "支持但需限定": "Koşullu destekleniyor",
+  "无直接ACM证据": "Doğrudan ACM kanıtı yok",
+  "未能核实": "Doğrulanamadı",
+  "部分支持": "Kısmen destekleniyor",
+  "需纠正": "Düzeltme gerekiyor",
+  "元数据": "Yalnızca künye bilgisi",
+  "全文": "Tam metin",
+  "全文（关键结果段）": "Tam metin (temel sonuçlar)",
+  "全文（说明书相关段）": "Tam metin (prospektüsün ilgili bölümleri)",
+  "原文检索摘录": "Özgün arama alıntıları",
+  "摘要": "Özet",
+  "摘要及原文检索摘录": "Özet ve özgün arama alıntıları",
+  "未读": "Okunmadı",
+  "二手报道": "İkincil haber",
+  "已核验": "Doğrulandı",
+  "无法访问": "Erişilemedi",
+  "错链": "Hatalı bağlantı",
+  "非医学来源": "Tıbbi olmayan kaynak"
+ },
+ "records": {
+  "poultry-fish": {
+   "factor": "Beyaz et, kırmızı et ve işlenmiş et",
+   "originalClaim": "Özgün eylem bölümü: beyaz et ACM'de %−11 ile %−3; kanıt bölümü: kırmızı eti günde ≥yarım porsiyon artırmak ACM'yi %10 artırır; haftada iki porsiyon kırmızı/işlenmiş et ACM'yi %3 artırır.",
+   "finding": "Özgün paragraf iki makaleyi birleştiriyor: haftada 2 porsiyon fazladan et üzerine JAMA ve kırmızı et tüketimindeki sekiz yıllık değişiklikler üzerine BMJ. Beyaz etin ACM ile anlamlı bir ilişkisinin bulunmaması riskin olmadığını göstermez; JAMA'da kümes hayvanı eti daha yüksek CVD riskiyle ilişkiliydi.",
+   "effect": "İşlenmiş et HR 1,03; kırmızı et HR 1,03; kümes hayvanı eti HR 0,99; balık HR 0,99; kırmızı et artışı günde ≥yarım porsiyon HR 1,10",
+   "ci": "Sırasıyla %95 CI: 1,02–1,05; 1,01–1,05; 0,97–1,02; 0,97–1,01; 1,04–1,17",
+   "comparison": "JAMA: haftada her 2 porsiyon fazlası; BMJ: sekiz yılda günde ≥yarım porsiyon artış, sabit tüketime göre",
+   "population": "JAMA: ABD'de 6 kohorttan 29.682 katılımcı, 8.875 ölüm; BMJ: 81.469 katılımcı, 14.019 ölüm",
+   "design": "Birden çok kohortun prospektif analizi",
+   "gradeReason": "Birleştirilmiş kohortlardan ya da büyük, yüksek kaliteli bir kohorttan doğrudan ACM ilişkileri; nedenselliğin kanıtı değil",
+   "limitations": "Besin anketleri ve artık karıştırıcılık; iki çalışmada farklı maruziyet zaman pencereleri",
+   "action": "İşlenmiş eti sınırlayın; kırmızı etin bir kısmının yerine baklagil, kuruyemiş, balık ve benzeri besinler koyun. Pişirme yöntemlerini ve beslenmenin bütününü göz önünde bulundurun.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: işlenmiş et için ACM tahminleri 1,03 (1,02–1,05), kırmızı et 1,03 (1,01–1,05), kümes hayvanı eti 0,99 (0,97–1,02), balık 0,99 (0,97–1,01)."
+    },
+    {
+     "evidence": "Özet, Bulgular: sekiz yıllık tüketim değişiklikleri ve izleyen sekiz yıldaki ölümler; HR 1,10 (1,04–1,17)."
+    }
+   ]
+  },
+  "fresh-fruit-diabetes": {
+   "factor": "Taze meyve (diyabetli kişiler)",
+   "originalClaim": "Günde 200 g taze meyve yemek ölüm oranını %17, diyabetin makrovasküler komplikasyonlarını %13 ve mikrovasküler komplikasyonlarını %28 azaltabilir.",
+   "finding": "Özgün metinde atıf yapılan, küresel CVD'ye bağlı yük üzerine kongre özeti bu ACM rakamının kaynağı değil. Gerçek kaynak CKB diyabet topluluğu: 200 g değil, günde her 100 g fazlası başına ACM HR 0,83; makrovasküler 0,87 ve mikrovasküler 0,72 de günde her 100 g için. Bu, herkes için günde 200 g ile %17 azalma olarak genellenemez.",
+   "effect": "HR 0,83",
+   "ci": "%95 CI 0,74–0,93",
+   "comparison": "Diyabetli kişilerde günde her 100 g fazla taze meyve",
+   "population": "Çin CKB: başlangıçta diyabetli 30.300 katılımcı, 3.389 ölüm, yaklaşık 7 yıl",
+   "design": "Tek büyük prospektif kohort",
+   "gradeReason": "Tek kohort ya da belirgin karıştırıcılık/heterojenlik; sınırlı doğrudan ACM kanıtı",
+   "limitations": "Belirli bir diyabet topluluğu; randomize değil; atıf yapılan sonlanım noktası ile doz arasında uyumsuzluk",
+   "action": "Tatlıların yerine ölçülü miktarda bütün meyve koyun; kan şekerine ve kişisel tedavi planına göre ayarlayın; meyve suyuyla ikame etmeyin.",
+   "sources": [
+    {
+     "evidence": "Özet, Yöntem ve bulgular: başlangıçta diyabetli 30.300 katılımcı; günde 100 g başına ACM HR 0,83 (0,74–0,93), mikrovasküler 0,72 (0,61–0,87), makrovasküler 0,87 (0,82–0,93)."
+    },
+    {
+     "evidence": "Yalnızca künye bilgileri kontrol edildi: meyve ve sebzeyle ilişkili küresel/bölgesel/ulusal kardiyovasküler hastalık yükü üzerine kongre özeti. Ana metin elde edilemedi; nicel ACM kanıtı olarak kullanılmadı."
+    }
+   ]
+  },
+  "flavonoid-foods": {
+   "factor": "Flavonoid içeren besinler",
+   "originalClaim": "Flavonoid içeren besinler yemek %20 daha düşük ölüm riskiyle ilişkilidir; örnekler: bir fincan çay, bir elma, bir portakal, 100 g yaban mersini ya da 100 g brokoli.",
+   "finding": "İlişkinin yönü destekleniyor, ancak bu günde 100 g brokoli denenen bir çalışma değildi. İlişki toplam flavonoid alımının günde 500 mg civarında düzleşiyor. Beslenmeye göre ek düzeltmeden sonra Q3 HR 0,88 ve Q5 HR 0,92 idi; toptan bir %20 azalma ifadesi modeller arasındaki farkı görmezden geliyor.",
+   "effect": "Q3 HR 0,88; Q5 HR 0,92",
+   "ci": "%95 CI 0,84–0,91; 0,88–0,97",
+   "comparison": "Toplam flavonoid alımı 3./5. beşte birlik dilime karşı 1. dilim, Tablo 2 Model 3",
+   "population": "Danimarka: 56.048 katılımcı, 14.083 ölüm, 23 yıl",
+   "design": "Prospektif kohort",
+   "gradeReason": "Tek kohort ya da belirgin karıştırıcılık/heterojenlik; sınırlı doğrudan ACM kanıtı",
+   "limitations": "Sağlıklı beslenme ve sosyoekonomik etkenlerden kaynaklanan karıştırıcılık; tek besin sıklığı anketi (FFQ); takviyelerin etkisi bundan çıkarılamaz",
+   "action": "Bitkisel besin öğelerini çeşitli sebze, meyve, baklagil ve benzeri besinlerden alın; flavonoid takviyelerine güvenmeyin ve bunları sigaranın ya da alkolün etkisini dengelemek için kullanmayın.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Tablo 2, toplam flavonoidler: Model 2'de Q3/Q5 ikisi de yaklaşık 0,83; Model 3'te Q3 0,88 (0,84–0,91), Q5 0,92 (0,88–0,97). Bulgular: günde yaklaşık 500 mg'da düzlüğe ulaşma."
+    }
+   ]
+  },
+  "chili-us": {
+   "factor": "Acı kırmızı biber (ABD)",
+   "originalClaim": "16.179 kişinin yaklaşık 19 yıl izlendiği ABD çalışması: acı biber tüketenlerin %21,6'sı, tüketmeyenlerin %33,6'sı öldü; özgün paragraf ardından haftada >4 kez tüketimle ACM'nin %23 daha düşük olduğunu öne sürüyor.",
+   "finding": "16.179 katılımcı, 4.946 ölüm ve %21,6'ya karşı %33,6 ABD çalışmasından. Düzeltilmiş ACM %13 daha düşüktü; bu, ham risk farkından ve İtalyan çalışmasındaki %23 tahmininden farklıdır.",
+   "effect": "HR 0,87",
+   "ci": "%95 CI 0,77–0,97",
+   "comparison": "Acı kırmızı biber tüketimi, hiç tüketmemeye göre",
+   "population": "ABD NHANES III: 16.179 yetişkin, ortanca 18,9 yıl",
+   "design": "Prospektif kohort",
+   "gradeReason": "Tek kohort ya da belirgin karıştırıcılık/heterojenlik; sınırlı doğrudan ACM kanıtı",
+   "limitations": "Ham ölüm oranları yaş ve diğer etkenlerle karışık; tek beslenme ölçümü",
+   "action": "Seviyor ve tolere ediyorsanız baharat olarak kullanın; mide-bağırsak yakınması olanların tüketimi zorla artırmasına gerek yok.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: ABD NHANES III, 16.179 katılımcı, 4.946 ölüm, ortanca 18,9 yıl; tüketenler tüketmeyenlere göre düzeltilmiş HR 0,87 (0,77–0,97); ham ölüm oranları %21,6'ya karşı %33,6."
+    }
+   ]
+  },
+  "chili-italy": {
+   "factor": "Acı biber (İtalya)",
+   "originalClaim": "Haftada >4 kez acı biber yemek ACM'yi %23, kardiyovasküler ölümü %34 azaltır; ikincil bir başlık “hastalığa bağlı ölüm riskinde %61 azalma” öne sürüyor.",
+   "finding": "Haftada >4 kez tüketimin %23 daha düşük ACM ve %34 daha düşük CVD ölümüyle ilişkisi İtalyan kohortundan. %61, genel hastalığa bağlı ölümü değil, serebrovasküler ölümdeki göreli azalmayı ifade ediyor. Referans grup, haftada 2 kezden az acı biber yiyen herkes değil, hiç/nadiren tüketenlerdi.",
+   "effect": "ACM HR 0,77",
+   "ci": "%95 CI 0,66–0,90",
+   "comparison": "Haftada >4 kez, hiç/nadiren tüketmeye göre",
+   "population": "İtalyan Moli-sani kohortu: 22.811 katılımcı, 1.236 ölüm, ortanca 8,2 yıl",
+   "design": "Prospektif kohort",
+   "gradeReason": "Tek kohort ya da belirgin karıştırıcılık/heterojenlik; sınırlı doğrudan ACM kanıtı",
+   "limitations": "Beslenme/yaşam tarzına bağlı artık karıştırıcılık; kapsaisin müdahalesinin etkinliğini göstermiyor",
+   "action": "Tolere ettiğiniz ölçüde yiyin; bu, kan basıncı kontrolünün ya da başka tedavilerin yerini tutamaz.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: İtalyan Moli-sani, 22.811 katılımcı, 1.236 ölüm, ortanca 8,2 yıl; haftada >4 kez, hiç/nadiren tüketmeye göre: ACM HR 0,77 (0,66–0,90), CVD ölümü 0,66 (0,50–0,86), serebrovasküler ölüm 0,39 (0,20–0,75)."
+    }
+   ]
+  },
+  "eggs": {
+   "factor": "Yumurta",
+   "originalClaim": "Günde fazladan yarım yumurta tüm nedenlere bağlı ve kardiyovasküler ölüm riskini %7 artırır; yarım bütün yumurtanın yerine yumurta akı, kümes hayvanı eti, balık, süt ürünleri, kuruyemiş ya da baklagil koymak, modellenmiş ACM'de sırasıyla %6, %8, %9, %7, %13 ve %10 azalma sağlar.",
+   "finding": "Özgün %7 ve ikame modeli rakamları doğrulandı. Bunlar orta yaşlı ve yaşlı ABD'li yetişkinlerde gözlemsel sonuçlar ve eşit miktarlı varsayımsal ikamelerdir; randomize beslenme değişikliklerinin yol açtığı ölüm azalmaları ya da yumurtanın herkes için sabit %7'lik artışı değildir.",
+   "effect": "Günde her yarım bütün yumurta fazlası başına HR 1,07",
+   "ci": "%95 CI 1,06–1,08",
+   "comparison": "Günde her 25 g fazla bütün yumurta; gerçek bir müdahale değil, ikame modeli",
+   "population": "NIH-AARP: 521.120 katılımcı, 129.328 ölüm, ortanca 16 yıl",
+   "design": "Büyük prospektif kohort",
+   "gradeReason": "Birleştirilmiş kohortlardan ya da büyük, yüksek kaliteli bir kohorttan doğrudan ACM ilişkileri; nedenselliğin kanıtı değil",
+   "limitations": "Öz bildirim, başlangıçta tek beslenme ölçümü, artık karıştırıcılık; sonuçlar bölgeler arasında farklılık gösterebilir",
+   "action": "Yumurta tüketiminizi beslenmenin bütünü ve kan lipitleri bağlamında belirleyin; hayvansal proteinin bir kısmının yerine baklagil ya da kuruyemiş konabilir. Yalnızca tek bir çalışmaya dayanarak yumurtayı tamamen bırakmayın.",
+   "sources": [
+    {
+     "evidence": "Tam metin özeti ve Bulgular/Varsayımsal ikame: günde yarım yumurta, ACM 1,07 (1,06–1,08); yumurta akı/kümes hayvanı eti/balık/süt ürünleri/kuruyemiş/baklagille ikame, modellenmiş ACM'de sırasıyla %6/8/9/7/13/10 azalma verdi."
+    }
+   ]
+  },
+  "walnuts": {
+   "factor": "Ceviz",
+   "originalClaim": "Haftada ≥5 porsiyon ceviz (porsiyon başına 28 g): 1,3 yıl daha uzun sağlıklı yaşam beklentisi, %14 daha düşük ACM ve %25 daha düşük kardiyovasküler ölüm.",
+   "finding": "Haftada ≥5 porsiyonla %14 daha düşük ACM destekleniyor. 1,30/1,26 yıl, 60 yaşında modellenmiş toplam yaşam beklentisidir; sağlıklı yaşam beklentisi ya da daha uzun yaşamın güvencesi değildir.",
+   "effect": "HR 0,86",
+   "ci": "%95 CI 0,79–0,93",
+   "comparison": "Haftada ≥5 porsiyon, hiç tüketmemeye göre; porsiyon başına 28 g",
+   "population": "NHS/HPFS: 93.340 katılımcı, 30.263 ölüm, 20 yıla kadar",
+   "design": "İki kohortun analizi",
+   "gradeReason": "Birleştirilmiş kohortlardan ya da büyük, yüksek kaliteli bir kohorttan doğrudan ACM ilişkileri; nedenselliğin kanıtı değil",
+   "limitations": "Sağlıklı kullanıcı yanlılığı; modellenmiş yaşam beklentisi; sanayi finansmanı dikkat gerektiriyor",
+   "action": "Kuruyemiş alerjiniz yoksa atıştırmalıkların yerine ölçülü miktarda tuzsuz kuruyemiş koyun; toplam enerji alımını hesaba katın.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: haftada ≥5 porsiyon HR 0,86 (0,79–0,93); 60 yaşında yaşam beklentisi kadınlarda 1,30, erkeklerde 1,26 yıl daha uzundu; bu sağlıklı yaşam beklentisi değildir."
+    }
+   ]
+  },
+  "nuts-general": {
+   "factor": "Kuruyemiş tüketim sıklığı",
+   "originalClaim": "Özgün metin, 1 onsluk porsiyonla haftalık sıklığı tanımlıyor ve ölüm oranında %7, %11, %13, %15 ve %20 azalma bildiriyor; ayrıca 7.216 kişilik bir çalışmayı “kesitsel” diye niteleyip haftada >3 porsiyonla %39 daha düşük ölüm bildiriyor.",
+   "finding": "NEJM'deki sıklıklar haftada <1, 1, 2–4, 5–6 ve ≥7 kezdi ve %7/11/13/15/20 daha düşük ölüme karşılık geliyordu; gruplar haftalık toplam ağırlığa göre oluşturulmamıştı; bu veriler kuruyemişin çiğ yenmesi gerektiğini göstermez. PREDIMED'deki %39 kuruyemiş tüketiminin gözlemsel analizinden geliyor; ne kesitseldir ne de ayrıca randomize edilmiş kuruyemiş tüketiminin ACM etkisidir.",
+   "effect": "NEJM haftada ≥7 kez HR 0,80; PREDIMED haftada >3 porsiyon HR 0,61",
+   "ci": "%95 CI 0,73–0,86; 0,45–0,83",
+   "comparison": "Her ikisi de hiç kuruyemiş tüketmemeye göre",
+   "population": "NEJM: 118.962 katılımcı, 27.429 ölüm; PREDIMED: yüksek CVD riski taşıyan 7.216 yetişkin, 323 ölüm",
+   "design": "Prospektif kohortlar ve bir RCT içinde gözlemsel analiz",
+   "gradeReason": "Birleştirilmiş kohortlardan ya da büyük, yüksek kaliteli bir kohorttan doğrudan ACM ilişkileri; nedenselliğin kanıtı değil",
+   "limitations": "Tüketim grupları randomize edilmedi; çiğ ve kavrulmuş kuruyemiş doğrudan karşılaştırılmadı",
+   "action": "Alerjiniz varsa kaçının; başka enerjisi yüksek atıştırmalıkların yerine tuzsuz ve az şekerli kuruyemiş seçin.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: haftada <1/1/2–4/5–6/≥7 kez sıklıklar için sırasıyla HR 0,93/0,89/0,87/0,85/0,80; en yüksek grupta CI 0,73–0,86."
+    },
+    {
+     "evidence": "Özet, Yöntem/Bulgular: başlangıç tüketimi ve yıllık tekrarlanan ölçümler ölüm oranıyla ilişkilendirildi; haftada >3 porsiyon HR 0,61 (0,45–0,83), 323 ölüm."
+    }
+   ]
+  },
+  "sodium-ecological": {
+   "factor": "Sodyum alımıyla ülkeler arası ekolojik ilişki",
+   "originalClaim": "181 ülkeyi kapsayan ekolojik çalışma: günde her 1 g fazla sodyum başına doğumda sağlıklı yaşam beklentisi β=2,6 yıl, 60 yaşında β=0,3 yıl; ACM β=−131; 46 yüksek gelirli ülkede β=3,4 yıl ve ACM β=−168.",
+   "finding": "Özgün β değerleri özetle uyumlu, ancak ülke düzeyindeki ekolojik korelasyonlar bireylerin daha fazla tuz yemesini haklı çıkaramaz. Yazarlar bu verilerin beslenme müdahaleleri için kullanılmaması gerektiğini açıkça belirtiyor.",
+   "effect": "Günde 1 g daha yüksek sodyum alımı başına β −131 ölüm olayı (ülke düzeyinde regresyon)",
+   "ci": "Bildirilmemiş",
+   "comparison": "181 ülkede ortalama sodyum alımı ile yaşa göre standartlaştırılmış ölüm ölçütleri; bireysel bir HR değil",
+   "population": "181 ülkenin birleştirilmiş 2010 verileri; 46 yüksek gelirli ülkede duyarlılık analizi",
+   "design": "Kesitsel ekolojik analiz",
+   "gradeReason": "Hayvan, ekolojik ya da ACM dışı sonuçlar bireysel insan ACM etkilerini doğrudan gösteremez",
+   "limitations": "Ekolojik yanılgı; ulusal gelir ve sağlık hizmetlerinden kaynaklanan karıştırıcılık; tahmini alımdaki hatalar",
+   "action": "Ömrü uzatmak için sodyumu artırmayın; tuzu kişisel kan basıncınıza, hastalıklarınıza ve beslenmenize göre ayarlayın.",
+   "sources": [
+    {
+     "evidence": "Özet, Yöntem ve bulgular: 181 ülke; ACM β −131, R² 0,60, P<0,001; sonuç bölümü bu gözlemsel verilerin beslenme müdahalelerine temel olarak kullanılmaması gerektiğini belirtiyor."
+    }
+   ]
+  },
+  "potassium-salt": {
+   "factor": "Sodyumu azaltılmış, potasyumla zenginleştirilmiş tuz ikamesi",
+   "originalClaim": "Birçok çalışma düşük sodyumlu tuzun hastalık görülmesini azaltabileceğini ve ACM'yi azaltmada olumlu etkisi olduğunu düşündürüyor.",
+   "finding": "SSaSS, belirli yüksek riskli kırsal yetişkinler normal tuz yerine %75 NaCl/%25 KCl içeren tuz kullandığında daha düşük ACM'yi doğrudan destekliyor; sodyum azaltımının ve potasyum takviyesinin ayrı katkıları birbirinden ayrılamıyor.",
+   "effect": "Ölüm hızı oranı 0,88",
+   "ci": "%95 CI 0,82–0,95",
+   "comparison": "%75 NaCl + %25 KCl, %100 NaCl'ye göre; 1.000 kişi-yıl başına 39,28'e karşı 44,61",
+   "population": "Çin'de 600 köyde 20.995 kişi; inme öyküsü ya da hipertansiyonla birlikte ≥60 yaş; ortalama izlem 4,74 yıl",
+   "design": "Açık etiketli küme randomize çalışma; ACM ikincil sonlanım noktasıydı",
+   "gradeReason": "Doğrudan ACM sonlanım noktası olan büyük randomize çalışma; topluluk açısından uygulanabilirliği net biçimde sınırlı",
+   "limitations": "Belirli bir yüksek riskli topluluk; açık etiketli; böbrek hastalığında ya da hiperkalemi riskinde uygulanabilirliği sınırlı",
+   "action": "Hipertansiyonu olanlar dahil uygun kişiler, bir sağlık profesyonelinin onayından sonra potasyumla zenginleştirilmiş, sodyumu azaltılmış tuza geçebilir. Böbrek işlevi bozuksa, hiperkalemi varsa ya da potasyumu yükselten ilaçlar kullanılıyorsa tuzu kendi başınıza değiştirmeden önce danışın.",
+   "sources": [
+    {
+     "evidence": "Özet, Yöntem/Bulgular: 20.995 katılımcı, 4,74 yıl; ACM hızları 1.000 kişi-yıl başına 39,28'e karşı 44,61, hız oranı 0,88 (0,82–0,95); klinik hiperkalemi 1,04 (0,80–1,37)."
+    }
+   ]
+  },
+  "carbohydrate-share": {
+   "factor": "Enerji alımında karbonhidratın payı",
+   "originalClaim": "Daha düşük karbonhidrat alımı daha kısa yaşam demektir; daha yüksek alım da yaşamı biraz kısaltır; enerjinin yaklaşık %50'si en uzun yaşam aralığıdır.",
+   "finding": "2018 çalışması, en düşük noktası enerjinin yaklaşık %50–55'i olan U biçimli bir gözlemsel ilişkiyi destekliyor. Bu, düşük karbonhidrat alımının bir bireyin yaşamını kaçınılmaz olarak kısalttığı anlamına gelmez; karbonhidratın yerini alan yağ/protein kaynakları önemlidir.",
+   "effect": "Düşük karbonhidrat HR 1,20; yüksek karbonhidrat HR 1,23",
+   "ci": "%95 CI 1,09–1,32; 1,11–1,36",
+   "comparison": "Enerjinin <%40'ı ve >%70'i karbonhidrattan, her biri orta düzey alıma göre (meta-analiz kategorileri); ARIC'te en düşük nokta %50–55",
+   "population": "ARIC: 15.428 katılımcı; meta-analiz toplamı: 432.179",
+   "design": "Prospektif kohort ve kohortların meta-analizi",
+   "gradeReason": "Birleştirilmiş kohortlardan ya da büyük, yüksek kaliteli bir kohorttan doğrudan ACM ilişkileri; nedenselliğin kanıtı değil",
+   "limitations": "Gözlemsel ve öz bildirime dayalı; alım kategorilerinde ve yerine konan besinlerde farklılıklar; yaşam beklentisi tahminleri müdahale değildir",
+   "action": "Karbonhidratın kalitesine öncelik verin, tam tahılları ve baklagilleri artırın; diyabet ya da tedavi amaçlı ketojenik diyetler kişiselleştirme gerektirir.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: ARIC 15.428 katılımcı ve toplam 432.179 kişilik sentez; en düşük ACM enerjinin yaklaşık %50–%55'i karbonhidrattan geldiğinde; düşük karbonhidrat HR 1,20 (1,09–1,32), yüksek karbonhidrat 1,23 (1,11–1,36); hayvansal ve bitkisel ikame kaynakları farklı yönlerde sonuç verdi."
+    }
+   ]
+  },
+  "betel-quid": {
+   "factor": "Areka cevizi / betel çiğnemesi",
+   "originalClaim": "Areka cevizi çiğnemek tüm nedenlere bağlı ölümü %21 artırır.",
+   "finding": "%21 daha yüksek ACM, gözlemsel çalışmalardan birleştirilmiş bir göreli risktir. Heterojenlik yüksektir; çiğneme karışımının içeriği ile tütün ve alkole birlikte maruz kalma yorumu etkiler.",
+   "effect": "RR 1,21",
+   "ci": "%95 CI 1,04–1,42",
+   "comparison": "Areka/betel çiğneyenler, çiğnemeyenlere göre",
+   "population": "ACM analizi: Asya çalışmalarında 179.582 katılımcı, 5 karşılaştırma kategorisi",
+   "design": "Gözlemsel çalışmaların sistematik derlemesi/meta-analizi",
+   "gradeReason": "Tek kohort ya da belirgin karıştırıcılık/heterojenlik; sınırlı doğrudan ACM kanıtı",
+   "limitations": "I² %85; ürün bileşimleri ve sigara/alkole bağlı artık karıştırıcılık; randomize değil",
+   "action": "Areka/betel kullanımından kaçının ya da bırakın; tütün içermemesi onu güvenli yapmaz. Bağımlılık varsa bırakma desteği alın.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Tüm nedenlere bağlı ölüm: 5 karşılaştırma kategorisi, N=179.582, RR 1,21 (1,04–1,42), I² %85, heterojenlik P<0,001."
+    }
+   ]
+  },
+  "calorie-restriction": {
+   "factor": "Kalori kısıtlaması (insan dışı primatlar)",
+   "originalClaim": "Rhesus maymunlarında kalori kısıtlaması: normal beslenen kontrollerde hastalık riski 2,9 kat, ölüm riski 3,0 kat.",
+   "finding": "Özgün metindeki üç katlık ölüm rakamı, daha önceki bir rhesus maymunu çalışmasında yaşa bağlı ölümlerle ilgiliydi; insanlarda ACM değil. Aynı projenin 2014 güncellemesi tüm nedenler için kontrol/KK HR 1,78 ve yaşa bağlı ölüm için HR 2,89 bildirdi. İnsanlarda yaşamın ne kadar uzayacağı kanıtlanmamıştır.",
+   "effect": "Maymunlarda tüm nedenler HR 1,78 (kontrol/KK)",
+   "ci": "%95 CI 1,04–3,04",
+   "comparison": "Normal beslenme, yaklaşık %30 kalori kısıtlamasına göre",
+   "population": "UW: 76 rhesus maymunu; ayrı NIA maymun çalışması başlangıçta sağkalımda anlamlı fark bulmadı",
+   "design": "Uzun süreli hayvan müdahalesi",
+   "gradeReason": "Hayvan, ekolojik ya da ACM dışı sonuçlar bireysel insan ACM etkilerini doğrudan gösteremez",
+   "limitations": "Hayvan sonuçları insanlara genellenemez; merkezler yem, yaş ve kontrol grubunun alımı bakımından farklıydı",
+   "action": "Yeterli beslenmeyi korurken aşırı yemekten kaçının. Zayıf olanlar, gebe/emzirenler, çocuk ve ergenler, kırılgan yaşlılar ya da yeme bozukluğu olanlar kaloriyi kendi başlarına kısıtlamamalıdır.",
+   "sources": [
+    {
+     "evidence": "Europe PMC'de özgün çalışma özeti (Yöntem/Bulgular/Sonuçlar); özgün JSON saklandı: 2009 özeti, yaşa bağlı ölümlerin daha az olduğu 20 yıllık bir hayvan çalışmasını tanımlıyor; insan ACM'si değil."
+    },
+    {
+     "evidence": "Tam metin, Bulgular: ACM kontrol/KK HR 1,78 (1,04–3,04), P=0,037; yaşa bağlı HR 2,89 (1,34–6,25); Giriş bölümü önceki 3,0 katlık ölüm rakamını ayrıca belirtiyor."
+    }
+   ]
+  },
+  "macronutrient-pattern": {
+   "factor": "Genel beslenme ve makro besin oranları",
+   "originalClaim": "Özgün metin evrensel olarak en uygun oranları öne sürüyor: <%24 nişasta, %15–%17 protein, >%15 tekli doymamış yağ, <%15 şeker, %6 doymuş ve %6 çoklu doymamış yağ ve 30 g+ lif; ayrıca toplam yağ ile ACM arasında doğrusal bir ilişki tanımlıyor.",
+   "finding": "Makalede toplam yağ ACM ile anlamlı biçimde ilişkili değildi; tüm yağların doğrusal biçimde zararlı olduğu gösterilmedi. Risk matrisi gözlemsel verilerdeki birleşimleri tanımlar, evrensel bir en uygun noktayı değil. Tek tek besin öğesi eğrilerindeki en düşük noktalar lif için günde 15–30 g, protein için %14–18 ve nişasta için %20–30 idi; bunlar özgün aralıkların birçoğundan ve kesin “en uygun oranlar”dan farklıdır.",
+   "effect": "Örnekler: günde 15–30 g lif HR 0,68; %14–18 protein HR 0,73",
+   "ci": "%95 CI 0,65–0,72; 0,70–0,75",
+   "comparison": "Lif, günde 5 g'a göre; protein, enerjinin %10'una göre; her besin öğesinin kendi referansı var",
+   "population": "UK Biobank: 195.658 katılımcı, 4.780 ölüm, ortalama 10,6 yıl",
+   "design": "Doğrusal olmayan modellemeyle büyük prospektif kohort",
+   "gradeReason": "Birleştirilmiş kohortlardan ya da büyük, yüksek kaliteli bir kohorttan doğrudan ACM ilişkileri; nedenselliğin kanıtı değil",
+   "limitations": "Öz bildirime dayalı 24 saatlik hatırlama, seçim yanlılığı ve artık karıştırıcılık; ayrı eğrilerin en düşük noktalarını birleştirmek doğrulanmış bir reçete oluşturmaz",
+   "action": "Beslenmeyi kesin makro besin oranları yerine besinlerin genel kalitesi üzerine kurun; böbrek hastalığı, diyabet ve benzeri durumlarda tıbbi beslenme planlarına uyun.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Bulgular/Şekil 1: toplam yağ anlamlı değil; günde 15–30 g lif, günde 5 g'a göre HR 0,68 (0,65–0,72); %14–18 protein, %10'a göre HR 0,73 (0,70–0,75). Yöntem: risk matrisi kategorileri randomize beslenme karşılaştırmaları değildi."
+    }
+   ]
+  },
+  "ultraprocessed-acm": {
+   "factor": "Ultra işlenmiş gıdalar ve ACM",
+   "originalClaim": "Özgün eylem bölümü: daha az ultra işlenmiş gıda yiyin, %−62 ile %−18; atıf yapılan bir haber başlığı cips, hamburger ve çikolatayı sık tüketenlerin “ortalama ölüm yaşının yalnızca 58” olduğunu öne sürüyor.",
+   "finding": "SUN, en yüksek tüketim grubunun %62 daha yüksek ACM ile ilişkisini destekliyor. 58 yıl, örneklemde ölenlerin ortalama yaşıdır; sık tüketenlerin yaşam beklentisinin 58 olduğu ya da ölümlerine UPF'nin yol açtığı anlamına gelmez.",
+   "effect": "HR 1,62; günde her 1 porsiyon fazlası başına HR 1,18",
+   "ci": "%95 CI 1,13–2,33; 1,05–1,33",
+   "comparison": "En yüksek çeyreklik, en düşüğe göre; en yüksek grup günde >4 porsiyon",
+   "population": "İspanyol SUN üniversite mezunları: 19.899 katılımcı, 335 ölüm, 200.432 kişi-yıl",
+   "design": "Prospektif kohort",
+   "gradeReason": "Tek kohort ya da belirgin karıştırıcılık/heterojenlik; sınırlı doğrudan ACM kanıtı",
+   "limitations": "Yalnızca 335 ölüm; seçilmiş, eğitim düzeyi yüksek örneklem; beslenmeye bağlı karıştırıcılık; geniş CI",
+   "action": "Yeterli beslenmeyi ve ekonomik erişilebilirliği koruyarak UPF'nin bir kısmının yerine daha az işlenmiş, bütün besinler koyun.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Bulgular: 335 ölüm; ortalama ölüm yaşı 58,0 (SD 15,6); en yüksek/en düşük grup HR 1,62 (1,13–2,33); porsiyon başına HR 1,18 (1,05–1,33)."
+    }
+   ]
+  },
+  "ultraprocessed-cvd": {
+   "factor": "Ultra işlenmiş gıdalar (CVD kaynaklarının sonlanım noktası sınırları)",
+   "originalClaim": "Ultra işlenmiş gıda girişi SUN tüm nedenlere bağlı ölüm çalışmasını, NutriNet-Santé kardiyovasküler insidans çalışmasını ve bir yorum yazısını birlikte listeliyor.",
+   "finding": "NutriNet-Santé çalışması ACM'yi değil, yeni ortaya çıkan CVD'yi inceledi. Lawrence/Baker bağımsız nicel ACM kanıtı içermeyen bir yorum yazısıdır. Bunlar SUN ile birlikte üç ölüm çalışması olarak sayılmamalıdır.",
+   "effect": "CVD HR 1,12; ACM değerlendirilmedi",
+   "ci": "CVD %95 CI 1,05–1,20; ACM bildirilmedi",
+   "comparison": "Beslenmede UPF payındaki her 10 yüzde puanlık artış",
+   "population": "Fransa: 105.159 yetişkin, 1.409 CVD olayı, ortanca 5,2 yıl",
+   "design": "Prospektif kohort (CVD); yorum yazısı",
+   "gradeReason": "Hayvan, ekolojik ya da ACM dışı sonuçlar bireysel insan ACM etkilerini doğrudan gösteremez",
+   "limitations": "ACM dışı sonlanım noktası; özgün yorum yazısının PDF'sine erişilemedi, yalnızca künye bilgileri kontrol edildi",
+   "action": "Bunlar UPF'yi azaltma yönündeki genel beslenme yaklaşımını destekleyebilir, ancak bu makaleden ölüm riski hesaplamak için kullanılamaz.",
+   "sources": [
+    {
+     "evidence": "Özet, Ana sonuç/Bulgular: yeni ortaya çıkan CVD, UPF payındaki 10 yüzde puanlık artış başına HR 1,12 (1,05–1,20); ACM bildirilmedi."
+    },
+    {
+     "evidence": "Europe PMC künye kaydı PMID 31142449: Ultra-processed food and adverse health outcomes, 2019, BMJ l2289; özet yok, özgün RG bağlantısı 403 döndürdü; yorum yazısının tam metni okunmadı."
+    }
+   ]
+  },
+  "whole-grains": {
+   "factor": "Tam tahıllar",
+   "originalClaim": "Bu etken özgün depoda yoktu.",
+   "finding": "Daha yüksek tam tahıl tüketimi daha düşük ACM ile ilişkili. Çalışma tam tahıllı besinlerin ağırlığını ölçüyor; 90 g, 90 g kuru tahıl ya da lif anlamına gelmez.",
+   "effect": "RR 0,83",
+   "ci": "%95 CI 0,77–0,90",
+   "comparison": "Günde her 90 g fazla tam tahıllı besin (yaklaşık 3 porsiyon)",
+   "population": "ACM için birleştirilen 11 prospektif çalışma; genel derlemede 45 çalışma",
+   "design": "Prospektif çalışmaların doz-yanıt meta-analizi",
+   "gradeReason": "Birleştirilmiş kohortlardan ya da büyük, yüksek kaliteli bir kohorttan doğrudan ACM ilişkileri; nedenselliğin kanıtı değil",
+   "limitations": "ACM için I² %83; gözlemsel; porsiyon tanımları farklı",
+   "action": "Rafine tahılların yerine giderek tam tahıllar koyun. Çölyak hastaları glütensiz tam tahılları seçmeli; sindirim toleransına göre ayarlayın.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: günde 90 g başına ACM RR 0,83 (0,77–0,90), I² %83, 11 çalışma; 90 g örneği iki dilim ekmek ve bir kâse tahıl gevreği."
+    }
+   ]
+  },
+  "dietary-fiber": {
+   "factor": "Diyet lifi",
+   "originalClaim": "Bu etken özgün depoda yoktu.",
+   "finding": "Derleme, daha yüksek lif alımı ile daha düşük ACM arasındaki ilişkiyi destekliyor. Özetteki %15–30 aralığı birden çok sonucu kapsıyor; ACM'ye özgü kesin bir etki değil. RCT'ler ölümlerde azalma değil, risk etkenlerinde iyileşme gösterdi.",
+   "effect": "ACM ilişkisinin yönü: daha düşük; özet ayrı ve kesin bir birleştirilmiş ACM tahmini vermiyor",
+   "ci": "Bildirilmemiş",
+   "comparison": "En yüksek lif tüketimi en düşüğe göre; birkaç sonuçta %15–30 daha düşük risk",
+   "population": "185 prospektif çalışma ve 58 deneme; denemelerde 4.635 katılımcı",
+   "design": "Sistematik derlemeler ve meta-analizler (ACM kohortlardan)",
+   "gradeReason": "Birleştirilmiş kohortlardan ya da büyük, yüksek kaliteli bir kohorttan doğrudan ACM ilişkileri; nedenselliğin kanıtı değil",
+   "limitations": "Randomize olmayan ACM kanıtı; genel aralıktan bir ACM CI'si türetmeyin",
+   "action": "Lifi tam tahıllar, baklagiller, sebze ve meyvelerden yavaş yavaş artırın ve sıvı alımına dikkat edin; bağırsak darlığında ya da akut mide-bağırsak hastalığında hekim önerisine uyun.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: 185 kohort, 58 klinik deneme; gözlemsel veriler birkaç sonuçta %15–30 azalma gösterdi, en büyük yararlar günde yaklaşık 25–29 g civarında. Denemeler ACM'yi değil kilo/kan basıncı/kolesterolü bildirdi."
+    }
+   ]
+  },
+  "plant-protein": {
+   "factor": "Bitkisel protein kaynakları",
+   "originalClaim": "Bu etken özgün depoda yoktu.",
+   "finding": "Daha yüksek bitkisel protein alımı daha düşük ACM ile ilişkili. Yerine konan besinler önemlidir; bu, protein tozu eklemenin müdahale etkisi olarak yorumlanamaz.",
+   "effect": "Birleştirilmiş etki büyüklüğü 0,92",
+   "ci": "%95 CI 0,87–0,97",
+   "comparison": "En yüksek bitkisel protein alımı en düşüğe göre",
+   "population": "32 kohort incelendi, 31'i birleştirildi; 715.128 katılımcı, 113.039 ölüm",
+   "design": "Prospektif kohortların sistematik derlemesi/doz-yanıt meta-analizi",
+   "gradeReason": "Birleştirilmiş kohortlardan ya da büyük, yüksek kaliteli bir kohorttan doğrudan ACM ilişkileri; nedenselliğin kanıtı değil",
+   "limitations": "Heterojenlik I² %57,5; artık karıştırıcılık; bütün besinin etkisini protein bileşeninden ayırmak güç",
+   "action": "Kırmızı/işlenmiş etin bir kısmının yerine baklagil, soya ürünleri ve kuruyemiş koyun; alerji ya da böbrek hastalığında kişisel gereksinimlere göre ayarlayın.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: bitkisel protein ve ACM, birleştirilmiş etki büyüklüğü 0,92 (0,87–0,97), I² %57,5; enerjinin her %3'lük ek payı %5 daha düşük ACM ile ilişkiliydi; özet bu doz tahmini için CI vermiyor."
+    }
+   ]
+  },
+  "dairy": {
+   "factor": "Süt ürünleri / süt",
+   "originalClaim": "* Süt\n  * [21 ülkede 130.000 kişiyi kapsayan The Lancet çalışması: günde 500 g süt ya da yoğurt kardiyovasküler ölüm riskini %23 azaltıyor](https://www.sohu.com/a/253940257_419768)\n  * Kaynak: [Association of dairy intake with cardiovascular disease and mortality in 21 countries from five continents (PURE): a prospective cohort study](http://mdrf-eprints.in/1114/1/Association_of_dietary_patterns_and_dietary_diversity_with_cardiometabolic_disease_risk_factors.pdf)\n  * Hiç süt ürünü tüketmeyenlere göre günde iki porsiyon tüketenlerde (bir porsiyon 244 g süt/yoğurt, 15 g peynir ya da 5 g tereyağı demektir) **tüm nedenlere bağlı ölüm riski %17**, kardiyovasküler ölüm riski %23 ve inme riski %33 daha düşüktü\nÖzgün eylem bölümü: süt için (ACM'de %−17 ile %−10)",
+   "finding": "PURE'daki %17, yalnızca sütün ya da tam 2 porsiyonun etkisi değil, günde >2 porsiyon toplam süt ürününün hiç tüketmemeye göre ACM ilişkisidir. Kardiyovasküler ölüm için HR 0,77'nin %95 CI'si 1'i içerdiğinden %23'lük azalma kanıtlanmış bir yarar olarak ifade edilemez. Diğer derlemeler toplam süt ürünleri ya da süt için tutarlı bir ACM ilişkisi bulmadı; sütün yaşamı uzatacağı vaat edilmemelidir. Özgün PDF'ye erişilemedi ve dosya adı atıf yapılan başlıkla uyuşmuyor; bağlantı hatalı görünüyor.",
+   "effect": "HR 0,83",
+   "ci": "%95 CI 0,72–0,96",
+   "comparison": "Günde >2 porsiyon toplam süt ürünü, 0'a göre; yalnızca süt değil",
+   "population": "21 ülkede 35–70 yaş arası 136.384 kişi; ortanca izlem 9,1 yıl; 6.796 ölüm",
+   "design": "PURE prospektif kohortu; ek olarak 8 meta-analizin derlemesi kontrol edildi",
+   "gradeReason": "Doğrudan ACM sonlanım noktası olan büyük çok uluslu kohort; diğer birleştirilmiş kohortlardaki tutarsız sonuçlar nedensel çıkarıma izin vermiyor",
+   "limitations": "Besin sıklığı anketi (FFQ) hatası ve gelir ile beslenme örüntülerine bağlı artık karıştırıcılık; süt ürünü türleri ve yerine konan besinler önemli. Günde >1 porsiyon süt için HR 0,90 ölüm/CVD bileşik sonucu ile ilgili, süte özgü ACM değil.",
+   "action": "Beslenme gereksinimlerinize göre şeker eklenmemiş süt ya da yoğurt seçin; laktoz intoleransında ya da süt alerjisinde, uzun ömür için tüketimi zorla artırmak yerine uygun alternatifler kullanın.",
+   "sources": [
+    {
+     "evidence": "Özet, Yöntem/Bulgular: günde >2 porsiyon toplam süt ürünü hiç tüketmemeye göre, ACM 0,83 (0,72–0,96); kardiyovasküler ölüm 0,77 (0,58–1,01)."
+    },
+    {
+     "evidence": "Özet: 8 meta-analiz; 200–244 g süt başına RR aralığı 0,99–1,01; sonuç bölümü ACM ile ilişki bulmadı."
+    }
+   ]
+  },
+  "tea-china-par": {
+   "factor": "Çay (China-PAR)",
+   "originalClaim": "* Çay\n  * [100.000 Çinlinin 7 yıl izlenmesi, haftada üç kez çay içmenin %15 daha düşük tüm nedenlere bağlı ölüm riski ve 1,26 yıl daha uzun yaşam beklentisiyle ilişkili olduğunu buldu ](https://www.jianshu.com/p/5461a205cf95?utm_campaign=hugo)\n  * Kaynak: [Tea consumption and the risk of atherosclerotic cardiovascular disease and all-cause mortality: The China-PAR project](https://www.researchgate.net/profile/Fangchao-Liu-4/publication/338483323_Tea_consumption_and_the_risk_of_atherosclerotic_cardiovascular_disease_and_all-cause_mortality_The_China-PAR_project/links/5e55e5e94585152ce8efe511/Tea-consumption-and-the-risk-of-atherosclerotic-cardiovascular-disease-and-all-cause-mortality-The-China-PAR-project.pdf)\n  * [Çinli yetişkinlerde çay tüketimi ve ölüm riski üzerine prospektif çalışma](http://rs.yiigle.com/CN112338202202/1351516.htm)\n  * Analiz edilen 438.443 katılımcıda 11,1 yılda 34.661 ölüm gerçekleşti. Hiç çay içmeyenlere göre, halen her gün olmasa da içenlerde ve her gün içenlerde tüm nedenlere bağlı ölüm HR'leri (%95 CI) sırasıyla 0,89 (0,86–0,91) ve 0,92 (0,88–0,95) idi. Cinsiyete göre tabakalı analiz koruyucu ilişkinin esas olarak erkeklerde olduğunu gösterdi (etkileşim P<0,05).\nÖzgün eylem bölümü: çay için (ACM'de %−15 ile %−8)",
+   "finding": "Alışkanlık hâline gelmiş çay içiciliği daha düşük ACM ile ilişkili; haftada ≥3 kez tanımı ana metinden geliyor. 50 yaşında 1,26 yıl daha uzun yaşam beklentisi modellenmiş bir değerdir; herkesin çay içerek 1,26 yıl daha uzun yaşadığını gösteren bir müdahale değildir.",
+   "effect": "HR 0,85",
+   "ci": "%95 CI 0,79–0,90",
+   "comparison": "Haftada ≥3 kez, hiç ya da haftada <3 kez içmeye göre",
+   "population": "Çin: 100.902 yetişkin; ortanca 7,3 yıl; 5.479 ölüm",
+   "design": "Üç China-PAR prospektif kohortunun birleştirilmesi",
+   "gradeReason": "Doğrudan ACM içeren birden çok kohort ve büyük örneklem; yön CKB'ye benzer, ancak gözlemsel",
+   "limitations": "Öz bildirime dayalı çay tüketimi; sigara, alkol, sosyoekonomik durum ve sağlık davranışlarına bağlı artık karıştırıcılık; fincan boyutu, demlik ve çay türleri eşdeğer değil; yaşam beklentisi farkı modellenmiş.",
+   "action": "Seviyor ve tolere ediyorsanız şekersiz ve çok sıcak olmayan çay seçin. Uykusuzluk, çarpıntı ya da kafeini sınırlama gereksiniminde azaltın; çay sigarayı bırakmanın ya da tedavinin yerini tutmaz.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: ACM 0,85 (0,79–0,90), 50 yaşında 1,26 yıllık yaşam beklentisi farkı; ana metindeki Yöntem bölümü çay içiciliğini haftada ≥3 kez olarak tanımlıyor (web-jama-tea-extract.json)."
+    }
+   ]
+  },
+  "tea-ckb": {
+   "factor": "Çay (CKB)",
+   "originalClaim": "* Çay\n  * [100.000 Çinlinin 7 yıl izlenmesi, haftada üç kez çay içmenin %15 daha düşük tüm nedenlere bağlı ölüm riski ve 1,26 yıl daha uzun yaşam beklentisiyle ilişkili olduğunu buldu ](https://www.jianshu.com/p/5461a205cf95?utm_campaign=hugo)\n  * Kaynak: [Tea consumption and the risk of atherosclerotic cardiovascular disease and all-cause mortality: The China-PAR project](https://www.researchgate.net/profile/Fangchao-Liu-4/publication/338483323_Tea_consumption_and_the_risk_of_atherosclerotic_cardiovascular_disease_and_all-cause_mortality_The_China-PAR_project/links/5e55e5e94585152ce8efe511/Tea-consumption-and-the-risk-of-atherosclerotic-cardiovascular-disease-and-all-cause-mortality-The-China-PAR-project.pdf)\n  * [Çinli yetişkinlerde çay tüketimi ve ölüm riski üzerine prospektif çalışma](http://rs.yiigle.com/CN112338202202/1351516.htm)\n  * Analiz edilen 438.443 katılımcıda 11,1 yılda 34.661 ölüm gerçekleşti. Hiç çay içmeyenlere göre, halen her gün olmasa da içenlerde ve her gün içenlerde tüm nedenlere bağlı ölüm HR'leri (%95 CI) sırasıyla 0,89 (0,86–0,91) ve 0,92 (0,88–0,95) idi. Cinsiyete göre tabakalı analiz koruyucu ilişkinin esas olarak erkeklerde olduğunu gösterdi (etkileşim P<0,05).\nÖzgün eylem bölümü: çay için (ACM'de %−15 ile %−8)",
+   "finding": "Özgün örneklem, ölüm sayısı ve iki HR doğru; koruyucu ilişki esas olarak erkeklerdeydi. Her gün içmek, her gün olmayan içicilikten üstün çıkmadı; daha sık çay içmek doğrudan daha uzun yaşam anlamına gelecek biçimde yorumlanamaz.",
+   "effect": "HR 0,89 (her gün değil); 0,92 (her gün)",
+   "ci": "Sırasıyla %95 CI 0,86–0,91; 0,88–0,95",
+   "comparison": "Halen her gün olmayan/her gün çay içiciliği, hiç içmemeye göre",
+   "population": "Çin CKB: 438.443 kişi; ortanca 11,1 yıl; 34.661 ölüm",
+   "design": "Prospektif kohort",
+   "gradeReason": "Yönü başka bir büyük kohortla desteklenen büyük, yüksek kaliteli Çin kohortu; randomize değil",
+   "limitations": "Cinsiyet etkileşimi P<0,05; sigara ve alkol kanser sonuçlarını karıştırabilir; başlangıçta öz bildirime dayalı çay tüketimi; bireysel nedensel yararın kanıtı yok.",
+   "action": "Şekersiz ve uygun sıcaklıkta çay seçin; çay, sigaranın ya da aşırı alkolün risklerini dengeleyemez.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular ve derginin tam metin sayfasındaki özet: her gün olmayan 0,89 (0,86–0,91), her gün 0,92 (0,88–0,95); koruyucu ilişki esas olarak erkeklerde."
+    }
+   ]
+  },
+  "artificially-sweetened-drinks": {
+   "factor": "Yapay tatlandırıcılı gazlı içecekler",
+   "originalClaim": "* Şekersiz (tatlandırılmış) içecekler\n  * [“Şekersiz içecekler ölüm riskini %26 artırıyor”: doğru mu?](https://www.zhihu.com/question/418598272/answer/1450648364)\n    * Ayda <1 bardak gazlı içecek tüketen katılımcılara göre, günde ≥1 bardak gazlı içecek tüketenlerde ölüm riski %18 daha yüksekti; **şekerle tatlandırılmış ve şekersiz gazlı içecekler ölüm riskini sırasıyla %11 ve %27 artırdı.**\n    * ![İçecekler](https://user-images.githubusercontent.com/2707039/163704346-e7d92e7f-eba5-4673-8f15-3a96782c2e32.png)\n  * [Association Between Soft Drink Consumption and Mortality in 10 European Countries](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2749350)",
+   "finding": "Özgün %18, %11 ve %27 ana metinde yer alıyor, ancak BMI<25 alt grubunu ve günde ≥1 bardağın ayda <1 bardağa göre karşılaştırmasını ifade ediyor; özgün metin bu topluluk kısıtlamasını atlıyor. Kohortun tamamında günde ≥2 bardakta ACM HR'leri toplam, şekerle tatlandırılmış ve yapay tatlandırıcılı gazlı içecekler için 1,17, 1,08 ve 1,26 idi. Bu gözlemsel çalışma tatlandırıcıların ölüme yol açtığını gösteremez ve su ya da şekersiz çay/kahveye uygulanamaz.",
+   "effect": "HR 1,26 (kohortun tamamı, yapay tatlandırıcılı); 1,27 (BMI<25 alt grubu)",
+   "ci": "%95 CI 1,16–1,35; 1,12–1,43",
+   "comparison": "Kohortun tamamı: günde ≥2 bardak, ayda <1 bardağa göre; BMI<25 alt grubu: günde ≥1 bardak, ayda <1 bardağa göre; bardak ≈250 mL",
+   "population": "EPIC: 10 Avrupa ülkesinde 451.743 kişi; ortalama 16,4 yıl; 41.693 ölüm",
+   "design": "Çok uluslu prospektif kohort",
+   "gradeReason": "Doğrudan ACM içeren büyük çok uluslu kohort, ancak belirgin ters nedensellik ve sağlığa bağlı seçim yanlılığı",
+   "limitations": "Obezitesi ya da metabolik riski olanlar yapay tatlandırıcılı içeceklere geçmiş olabilir; başlangıçta tek FFQ; tek tek tatlandırıcılar ayrı ayrı suçlanamaz; şekerli içeceklerin yerine konmasını sınayan randomize bir çalışma değil.",
+   "action": "Günlük sıvı gereksinimi için su ya da şekersiz çay/kahveyi tercih edin. Şekerli içeceklerden yapay tatlandırıcılı içeceklere geçiş yapanlar, bu kohorta dayanarak şekerli içeceklere geri dönmemeli.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: yapay tatlandırıcılı günde ≥2 bardak HR 1,26 (1,16–1,35); ana metin Bulgular, Tüm Nedenlere Bağlı Ölüm, 3. paragraf: BMI<25 alt grubu, günde ≥1 bardak, üç içecek kategorisi için HR 1,18/1,11/1,27 (web-jama-tea-extract.json)."
+    }
+   ]
+  },
+  "sugar-sweetened-drinks": {
+   "factor": "Şekerle tatlandırılmış içecekler",
+   "originalClaim": "* Şekerle tatlandırılmış içecekler\n  * [Kola ve sütlü çay tüm nedenlere bağlı ölümü %62'ye varan oranda artırıyor! Meyve suyu bağışıklığı düşürüyor ve karaciğer metabolizmasını etkiliyor! Şekerli içecekler hakkında](https://zhuanlan.zhihu.com/p/400746073)\n    * Günde bir bardak şekerli içecek tüm nedenlere bağlı ölümü %7, iki bardak %21 artırır\n    * 34 yıllık izlemde araştırmacılar, ayda bir bardak ya da daha az içenlere göre günde iki bardak içenlerde genel ölüm riskinin %21, kardiyovasküler ölüm riskinin %31 ve kanser ölüm riskinin %16 daha yüksek olduğunu buldu.\n    * Günde her fazladan bardak şekerli içecek genel ölüm riskini %7, kardiyovasküler hastalık riskini %10 ve kansere bağlı ölüm riskini %16 artırır.\n    * BMJ'de yayımlanan bir makale şekerli içeceklerin kanser riskini artırdığını kanıtladı; yalnızca meyve suyunu değil sütlü çayı da kapsıyordu: şekerli içeceklerle ilişkili genel kanser riski olağandan %18 yüksekti ve %100 taze sıkılmış meyve suyu da genel kanser riskini %12 artırıyordu.\nÖzgün eylem bölümü: tatlandırılmış içecekleri sınırlayın ya da kaçının (aksi hâlde günde bir bardak ACM'de +%7, +dopamin)",
+   "finding": "İki ABD kohortu, günde ≥2 porsiyonun ayda <1 porsiyona göre %21 daha yüksek ACM, %31 daha yüksek CVD ölümü ve %16 daha yüksek kanser ölümüyle ilişkisini destekliyor. Özgün makalenin PDF'si okundu: sürekli model günde her 1 porsiyon fazlası başına ACM HR 1,07 veriyor; günde 1 ile <2 porsiyon için kategorik HR 1,14'tür ve bunlar birbirinin yerine kullanılamaz. Kanser ölümü günde her 1 porsiyon fazlası başına %5 daha yüksekti; özgün metin bunu yanlışlıkla %16 olarak veriyor; bu değer en yüksek tüketim kategorisi karşılaştırmasına ait. BMJ'deki %18 ve %12 ACM'yi değil kanser insidansını ifade ediyor. “%62'ye varan” başlığı için karşılık gelen tam düzeltilmiş bir tahmin bulunamadı.",
+   "effect": "HR 1,21 (günde ≥2 porsiyon); 1,14 (günde 1 ile <2 porsiyon); 1,07 (günde her 1 porsiyon fazlası başına)",
+   "ci": "Sırasıyla %95 CI 1,13–1,28; 1,09–1,19; 1,05–1,09",
+   "comparison": "Şekerle tatlandırılmış içecekler günde ≥2 porsiyon, ayda <1 porsiyona göre; ayrıca sürekli modelde günde her 1 porsiyon fazlası başına",
+   "population": "ABD NHS: 80.647 kadın; HPFS: 37.716 erkek; 34 yıla kadar; 36.436 ölüm",
+   "design": "İki prospektif kohort",
+   "gradeReason": "Tekrarlanan beslenme ölçümleri ve doğrudan ACM içeren büyük ikili kohort; yine de nedensel bir deneme değil",
+   "limitations": "Çoğunlukla sağlık profesyonelleri; öz bildirime dayalı tüketim; artık karıştırıcılık; bardaklar/porsiyonlar çalışmalar arasında birbirinin yerine kullanılamaz; bardak başına sürekli model ile kategorik model farklıdır. BMJ kanser makalesi ölümü değil, günde 100 mL başına insidansı ifade ediyor.",
+   "action": "Normal şekerli gazlı içecekleri, şekerli sütlü çayı ve benzeri içecekleri azaltıp yerine su koyun; çalışmalardaki doz eşikleri güvenlik sınırı değildir.",
+   "sources": [
+    {
+     "evidence": "Özet ve özgün makalenin Bulgular/Tablo 2, 3 bölümleri (PDF yansısı sugar-drinks-mirror.pdf ve metin): günde ≥2 porsiyon ACM 1,21 (1,13–1,28); günde her 1 porsiyon fazlası başına ACM 1,07 (1,05–1,09), CVD ölümü 1,10 (1,06–1,14), kanser ölümü 1,05 (1,02–1,08). Yansı özgün makaleyi koruyor; yansı sitesindeki haber kanıta temel alınmadı."
+    },
+    {
+     "evidence": "Özet, Bulgular: şekerli içeceklerde günde 100 mL başına kanser insidansı, sHR 1,18 (1,10–1,27); saf meyve suyu 1,12 (1,03–1,23); ACM değil."
+    }
+   ]
+  },
+  "fruit-juice": {
+   "factor": "%100 meyve suyu",
+   "originalClaim": "* Meyve suyu\n  * [JAMA dergisi: %100 saf meyve suyu şekerle tatlandırılmış içeceklerden daha tehlikeli olabilir](https://zhuanlan.zhihu.com/p/66513350)\n    * Günde her 12 onsluk fazladan porsiyon şekerli içecek tüm nedenlere bağlı ölüm riskini %11 artırır;\n    * Günde her 12 onsluk fazladan porsiyon meyve suyu tüm nedenlere bağlı ölüm riskini %24 artırır.",
+   "finding": "REGARDS, günde her 12 ons fazla saf meyve suyu başına ACM HR 1,24'ü destekliyor. Özgün metindeki “şekerle tatlandırılmış içecekler için %11” aslında yalnızca SSB'yi değil, şekerli içecekleri (şeker eklenmiş içecekler ile %100 meyve suyunun birleşimi) ifade ediyor. Farklı modellerden gelen nokta tahminleri meyve suyunun şekerli gazlı içeceklerden daha tehlikeli olduğunu gösteremez.",
+   "effect": "HR 1,24 (saf meyve suyu); 1,11 (birleşik şekerli içecekler)",
+   "ci": "Sırasıyla %95 CI 1,09–1,42; 1,03–1,19",
+   "comparison": "Günde her 12 ABD sıvı onsu fazlası başına ≈355 mL; sürekli model",
+   "population": "ABD REGARDS: ≥45 yaşında 13.440 kişi, ortalama yaş 63,6; ortalama 6 yıl; 1.000 ölüm",
+   "design": "Var olan bir prospektif kohortun ikincil analizi",
+   "gradeReason": "Tek kohort, görece az olay, başlangıçta öz bildirime dayalı beslenme; doğrudan ACM ama tekrarlanması gerekiyor",
+   "limitations": "Özetteki 1,11 maruziyeti birleşik kategoridir; modeller arasında meyve suyu ile SSB'nin doğrudan sıralaması yok; yüksek ve düşük tüketim karşılaştırmasında HR 1,14 (0,97–1,33) anlamlı değildi; bütün meyveye uygulanamaz.",
+   "action": "Bütün meyveyi tercih edin; meyve suyunu ana sıvı kaynağı olarak kullanmak yerine az miktarda tutun. Diyabette ya da şeker kısıtlamasında tıbbi beslenme planlarına uyun.",
+   "sources": [
+    {
+     "evidence": "Özet, Maruziyetler/Bulgular: şekerli içecekler SSB + saf meyve suyu olarak tanımlandı; 12 ons başına şekerli içecek ACM 1,11 (1,03–1,19), saf meyve suyu 1,24 (1,09–1,42)."
+    }
+   ]
+  },
+  "coffee": {
+   "factor": "Kahve",
+   "originalClaim": "* Kahve\n  * [Büyük haber! Birçok çalışma kahve içmenin daha düşük tüm nedenlere bağlı ölümle doğrudan ilişkili olduğunu doğruluyor](https://news.bioon.com/article/6725420.html)\n  * [Bilim açıklayıcısı | Kahve içmek için bir neden daha: daha düşük ölüm oranı! ](https://www.sohu.com/a/439412995_100003595)\n  * [Coffee consumption and all-cause, cardiovascular and cancer mortality in Mediterranean adults](https://fanyi.pdf365.cn/help/249)\n    * Yakın tarihli bir meta-analiz farklı ülkelerden 40 çalışmayı ve 3.852.651 katılımcıyı kapsadı. Kahve tüketimi tüm nedenlere bağlı, CVD ve kanser ölümüyle doğrusal olmayan ilişkiler gösterdi: en düşük kanser ölümü günde iki fincanda (RR=0,96), CVD ölümü günde 2,5 fincanda (RR=0,83) ve tüm nedenlere bağlı ölüm günde 3,5 fincanda (RR=0,85) görüldü; tüketim arttıkça daha fazla azalma ya da artış olmadı.\nÖzgün eylem bölümü: kahve için (ACM'de %−22 ile %−12)",
+   "finding": "Özgün metindeki 40 çalışma, 3.852.651 katılımcı ve günde 3,5 fincanda ACM RR 0,85, 2,5 fincanda CVD RR 0,83 ve 2 fincanda kanser ölümü RR 0,96 tahminleri meta-analizle uyumlu. Hepsi gözlemsel ilişkilerdir; 3,5 fincan modellenen eğrinin en düşük noktasıdır, kişisel ve kesin bir uzun ömür reçetesi değildir. Eylem bölümündeki %−22 ile %−12, bu meta-analizden gelen tek ve tekdüze bir etki değildir.",
+   "effect": "RR 0,85",
+   "ci": "%95 CI 0,82–0,89",
+   "comparison": "Modellenen eğride günde 3,5 fincan, hiç içmemeye göre; fincan boyutları kohortlar arasında farklı",
+   "population": "40 çalışma, 3.852.651 katılımcı, 450.256 tüm nedenlere bağlı ve nedene özgü ölüm",
+   "design": "Gözlemsel kohortların doz-yanıt meta-analizi",
+   "gradeReason": "Birden çok kohortta tutarlı ACM ilişkileri; randomize nedensel kanıt değil",
+   "limitations": "Hastalık kahveyi bırakmaya yol açabilir; sigara, alkol ve beslenmeye bağlı karıştırıcılık; hazırlanış, fincan boyutu, eklenen şeker ve kafein farklı; risk oranlarını doğrudan yaşam beklentisine çevirmenin dayanağı yok.",
+   "action": "Kahveye zaten alışkınsanız ve tolere ediyorsanız az şekerle ölçülü için. Uykusuzluk, çarpıntı ya da gebelik gibi kafeinin sınırlanması gereken durumlarda kişiselleştirin; uzun ömür için kendinizi başlamaya zorlamayın.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: 40 çalışma; ACM en düşük günde 3,5 fincanda RR 0,85 (0,82–0,89), CVD 2,5 fincanda 0,83 (0,80–0,87), kanser ölümü 2 fincanda 0,96 (0,94–0,99)."
+    }
+   ]
+  },
+  "spermidine-diet": {
+   "factor": "Besinlerle alınan spermidin (sıvı ve ilaç girişleri birleştirildi)",
+   "originalClaim": "* Spermidin\n  * [Science: bilimsel dayanak! Semende keşfedilen spermidinin olağanüstü yaşlanma karşıtı, kanser karşıtı, kardiyovasküler ve sinirsel koruyucu, obezite ve tip 2 diyabet yararları var](https://www.medsci.cn/article/show_article.do?id=420d12904103)\n  * [Besinlerle yüksek spermidin alımı ölüm oranını düşürüyor](https://zhuanlan.zhihu.com/p/388942219)\n\n* Spermidin\n  * [Science: bilimsel dayanak! Semende keşfedilen spermidinin olağanüstü yaşlanma karşıtı, kanser karşıtı, kardiyovasküler ve sinirsel koruyucu, obezite ve tip 2 diyabet yararları var](https://www.medsci.cn/article/show_article.do?id=420d12904103)\n  * Spermidin, insan bağırsağından en kolay emilen poliamindir. Taze yeşil biber, buğday ruşeymi, karnabahar, brokoli, mantar ve çeşitli peynirler gibi birçok besin önemli miktarda içerir; natto gibi soya ürünlerinde, şitake mantarında ve durian meyvesinde düzeyleri özellikle yüksektir. Araştırmacılar besinlerle spermidin alımı ile insanlarda ölüm arasındaki olası ilişkiyi incelemek için 45–84 yaş arasındaki 829 katılımcıyı 20 yıl izledi.\n  * Kadınlarda spermidin alımı erkeklerden yüksekti ve alım yaşla azalıyordu. Başlıca kaynaklar tam tahıllar (%13,4), elma ve armut (%13,3), salatalar (%9,8), filizler (%7,3) ve patatesti (%6,4). Alım grupları düşük (günde <62,2 µmol), orta (günde 62,2–79,8 µmol) ve yüksek (günde >79,8 µmol) idi. İzlem sırasında 341 ölüm oldu: 137 vasküler, 94 kanser ve 110 başka nedenler. Düşük, orta ve yüksek gruplarda hesaplanan ham ölüm oranı sırasıyla %40,5, %23,7 ve %15,1 idi; bu, tüm nedenlere bağlı ölümle anlamlı bir ters ilişkiye işaret ediyordu ve yaş, cinsiyet ve enerji alımına göre aşamalı düzeltmeden sonra da anlamlı kaldı.\nÖzgün eylem bölümü: spermidin (ACM'de %−60 ile %−30)",
+   "finding": "Yinelenen iki özgün giriş birleştirildi. Maruziyet ilaç ya da sıvı değil, besinlerle alımdı; 40,5, 23,7 ve 15,1 yüzde değil, 1.000 kişi-yıl başına ölümdür. Tam düzeltilmiş ACM HR'si alımdaki her 1 SD artış başına 0,76 idi; bu, takviyelerin ölümü %30–%60 azalttığı biçiminde ifade edilemez. Bağımsız SAPHIR kohortu yönü destekledi, ancak besinlerin genel kalitesi spermidinin kendisinden ayrılamaz.",
+   "effect": "Besinlerle alımda her 1 SD artış başına HR 0,76",
+   "ci": "%95 CI 0,67–0,86",
+   "comparison": "Sürekli besin alımında her 1 SD artış; takviye RCT'si değil",
+   "population": "Bruneck: 45–84 yaş arası 829 kişi; 1995–2015'te 341 ölüm; bağımsız SAPHIR doğrulaması",
+   "design": "Dış doğrulamalı prospektif beslenme kohortu; takviyenin bilişe etkisini sınayan RCT ACM'yi incelemedi",
+   "gradeReason": "Küçük bir ana kohort ve beslenmeye bağlı karıştırıcılık içeren, besinlere dayalı gözlemsel ACM kanıtı; takviyeyle doğrudan bir uzun ömür denemesi yok",
+   "limitations": "Özgün ham ölüm oranının paydası yanlış ifade edilmiş; ham ilişkinin büyük kısmını yaş açıklıyor; düzeltilmiş 20 yıllık birikimli ölüm 0,48/0,41/0,38 idi. Deneme kaydı kohort desenini değiştirmez; takviyelere genellenemez.",
+   "action": "Tam tahıllar ve baklagiller gibi sıradan, dengeli besinlerden alın; “%60 daha düşük ölüm” iddiasıyla spermidin satın almayın ya da kullanmayın. Hastalığı olanlar takviyeleri bir hekimle konuşmalıdır.",
+   "sources": [
+    {
+     "evidence": "Özgün makale özeti ve Tablo 2: tam düzeltilmiş 1 SD başına HR 0,76 (0,67–0,86); ham ölüm oranı 1.000 kişi-yıl başına 40,5/23,7/15,1; SAPHIR'de yaş, cinsiyet ve enerjiye göre düzeltilmiş 0,71 (0,53–0,95); tam PDF ve metin saklandı."
+    },
+    {
+     "evidence": "Özet: öznel bilişsel gerilemesi olan 100 kişi, 12 ay, günde 0,9 mg; birincil bilişsel sonuç iyileşmedi; ACM etkinliği değerlendirilmedi."
+    }
+   ]
+  },
+  "smoking": {
+   "factor": "Sigara ve bırakma",
+   "originalClaim": "* Sigara\n  * [Düşük yoğunluklu sigara içmek bile ölüm riskini artırıyor!](https://www.medsci.cn/article/show_article.do?id=02ca2083319b)\n    * Daha önce hastalığı olmayan 35–89 yaş arası 42.416 erkek ve 86.735 kadın arasında 18.985 erkek (%45) ve 18.072 kadın (%21) halen sigara içiyordu; sigara içen erkeklerin %33'ü ve kadınların %39'u her gün içmiyordu. Hiç içmemiş olanlar 8.866 erkek (%21) ve 53.912 kadındı (%62). İzlem sırasında hiç içmemeye göre tüm nedenlere bağlı ölüm tehlike oranları günde <10 sigara için 1,17 (%95 CI 1,10–1,25) ve günde ≥10 sigara için 1,54 (1,42–1,67) idi ve yaşlar ile cinsiyetler arasında benzerdi. Her gün sigara içmek en güçlü biçimde solunum yolu kanserleri, kronik obstrüktif akciğer hastalığı ve mide-bağırsak ve damar hastalıklarıyla ilişkiliydi. Çalışmaya alındığında sigarayı bırakmış olanların ölüm oranı halen her gün içenlerden düşüktü.\n    * Sigara içenler ortalama 11–12 yıl yaşam kaybeder\n  * [Sigara neden bağımlılık yapar? Ölçülü sigara içmek de zararlı mı?](https://www.zhihu.com/question/24846224/answer/1719798177)\nÖzgün eylem bölümü: sigara içmeyin (aksi hâlde ACM'de yaklaşık +%50, yaşamda −12 ile −11 yıl)",
+   "finding": "Meksika'daki düşük yoğunluklu sigara örneklemi ve 1,17/1,54 risk rakamları uyumlu; makale bunlara HR değil RR diyor ve bunlar tüm sigara içenler için tekdüze bir +%50 değil. Büyük bir ABD kohortu halen sigara içenlerde yaklaşık üç kat ACM ve >10 yıl daha kısa yaşam buldu. Özgün 11–12 yıl Meksika makalesinden doğrulanamadı; sigara içme yoğunluğu farklı topluluklar tek ve tekdüze bir tahminde birleştirilemez.",
+   "effect": "RR 1,17 (günde <10 sigara); 1,54 (günde ≥10)",
+   "ci": "Sırasıyla %95 CI 1,10–1,25; 1,42–1,67",
+   "comparison": "Başlangıçta günde <10/≥10 sigara, hiç içmemeye göre",
+   "population": "Meksika: daha önce kronik hastalığı olmayan, 35–89 yaş arası 129.151 yetişkin; 1998–2004'te alındı, 2018'e kadar izlendi",
+   "design": "Prospektif kohort; ek olarak ABD ulusal kohortuyla destek",
+   "gradeReason": "Birden çok büyük kohortta tutarlı doğrudan ACM bulguları; buradaki B düzeyi randomizasyon olmamasını yansıtır, tütünün kanıtlanmış nedensel zararlarını tartışmaya açmaz",
+   "limitations": "Sigara içme yoğunluğu zamanla değişir; bu kohortta her gün olmayan içicilikte anlamlı sonuç bulunmaması güvenli olduğunu göstermez; ABD çalışmasının CI'leri %95 değil %99.",
+   "action": "Sigaraya başlamayın; mümkün olduğunca erken bırakın. Gerekirse sigara bırakma hizmetlerinden ve kanıta dayalı ilaç desteğinden yararlanın; daha az sigara riski ortadan kaldırmaz.",
+   "sources": [
+    {
+     "evidence": "Özet, Yöntem/Bulgular: RR 1,17 (1,10–1,25), 1,54 (1,42–1,67); bırakanların riski halen her gün içenlerden düşüktü."
+    },
+    {
+     "evidence": "Özet, Bulgular: kadınlarda HR 3,0 (%99 CI 2,7–3,3), erkeklerde 2,8 (%99 CI 2,4–3,1); halen içenlerin yaşamı >10 yıl daha kısaydı; 25–34 yaşında bırakmak, devam etmeye göre yaklaşık 10 yıl daha kazandırdı."
+    }
+   ]
+  },
+  "sun-exposure": {
+   "factor": "Güneşe maruz kalma / ultraviyole ışınım",
+   "originalClaim": "* Güneşe maruz kalma\n  * [Güneşe maruz kalma ve ölüm: güneş ışığından güvenle ve bilimsel biçimde nasıl yararlanılır?\n](https://zhuanlan.zhihu.com/p/76301306)\n    * 26 yıllık bir Danimarka çalışması güneşe daha fazla maruz kalmanın yaşamı belirgin biçimde uzattığını buldu; aşırı maruziyetin yol açtığı deri kanseri olanlar bile genel topluma göre ortalama 6 yıl daha uzun yaşadı.\nÖzgün eylem bölümü: güneşe maruz kalma (ACM'de yaklaşık %−40)",
+   "finding": "Danimarka çalışması deri kanseri tanısını güneşe maruz kalmanın yerine geçen bir gösterge olarak kullandı; ek güneş ışığını randomize etmedi. Melanom dışı deri kanseri ACM HR 0,52, melanom HR 0,89 ile ilişkiliydi; yazarlar nedensel sonuç çıkarılmasına açıkça izin vermiyor. Ne “daha fazla güneşle 6 yıl fazladan” ne de “yaklaşık %40 daha düşük ACM” bundan çıkar. Güneş alışkanlıklarını inceleyen bir İsveç kohortu 0,6–2,1 yıllık bir yaşam beklentisi farkı modelledi; bu da 6 yıl değil.",
+   "effect": "HR 0,52 (melanom dışı deri kanseri); 0,89 (melanom)",
+   "ci": "%95 CI 0,52–0,53; 0,87–0,91",
+   "comparison": "Deri kanseri tanısı, tanı olmamasına göre; güneş dozu müdahalesi değil",
+   "population": "Danimarka: >40 yaşında 4,4 milyon kişi, 1980–2006; İsveç: 20 yıl izlenen 29.518 kadın",
+   "design": "Ulusal kayıt tabanlı gözlemsel çalışma; güneş alışkanlıklarına ilişkin prospektif kohort",
+   "gradeReason": "Doğrudan ACM sonucu, ancak güneş ışığının göstergesi olarak deri kanserinden yapılan son derece dolaylı çıkarım; güneşe maruz kalma reçete edilemez",
+   "limitations": "Deri kanseri tanısından, sağkalım seçiminden, sosyoekonomik durumdan, açık havada etkinlikten ve sağlık hizmeti arama davranışından kaynaklanan karıştırıcılık; güvenilmez maruziyet göstergesi; güneş yanığı deri kanseri riskini artırır; bu çalışmalar en uygun süreyi/dozu belirlemedi.",
+   "action": "Güneş yanığından ve solaryumdan kaçınarak düzenli açık hava etkinliği ve doğal ışık makuldür. Işığa duyarlı bir hastalık, ilgili ilaçlar ya da yüksek deri kanseri riski varsa tıbbi güneşten korunma önerilerine uyun.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: melanom dışı ACM HR 0,52 (0,52–0,53), melanom 0,89 (0,87–0,91); Sonuç bölümü nedensel sonuçları açıkça dışlıyor."
+    },
+    {
+     "evidence": "Özet, Bulgular: güneşten kaçınanların modellenmiş yaşam beklentisi en yüksek maruziyet grubuna göre 0,6–2,1 yıl daha kısaydı; 29.518 kadın, randomize değil."
+    }
+   ]
+  },
+  "nmn": {
+   "factor": "NMN",
+   "originalClaim": "* NMN",
+   "finding": "Özgün metin yalnızca NMN'yi listeliyor; atıf ya da rakam yok. Okunan insan RCT'si kastaki insülin duyarlılığını inceledi. Toplam 342 kişiyi kapsayan, 14 gün ile 12 hafta süren 8 RCT'nin derlemesi başlıca metabolik ölçütlerde anlamlı yarar bulmadı. Hiçbiri azalmış ACM ya da insanlarda daha uzun yaşam göstermiyor.",
+   "effect": "ACM etkisi bildirilmemiş",
+   "ci": "Bildirilmemiş",
+   "comparison": "NMN, plaseboya göre; metabolik vekil sonlanım noktaları",
+   "population": "Özgün RCT: prediyabetli, aşırı kilolu/obez, menopoz sonrası kadınlar, 10 hafta; derleme: 8 deneme, 342 kişi",
+   "design": "Kısa, küçük bir insan RCT'si ve metabolik ölçütler üzerine derleme",
+   "gradeReason": "Randomize desen ama doğrudan ACM etkinlik sonlanım noktası yok; pratik ACM derecelendirme sisteminde dolaylı kanıt",
+   "limitations": "Çok kısa izlem; uzun dönem etkinlik ve güvenlilik kanıtı eksik; özgün RCT'de başlangıçtaki karaciğer yağı farkları tartışmalı; NAD ya da insülin sinyallemesindeki değişiklikler yaşamın uzadığını göstermez.",
+   "action": "NMN'yi kanıtlanmış bir uzun ömür ilacı gibi görmeyin; araştırmaya katılım resmî deneme süreçleriyle olmalı ve kronik hastalık tedavisinin yerini tutmamalıdır.",
+   "sources": [
+    {
+     "evidence": "Özet: 10 haftalık plasebo kontrollü deneme; kastaki insülin duyarlılığı/sinyalleme ölçütleri; ACM etkinliği bildirilmedi."
+    },
+    {
+     "evidence": "Özet, Son Bulgular: 8 RCT, 342 kişi, günde 250–2.000 mg, 14 gün–12 hafta; genel olarak anlamlı metabolik yarar yok, ACM değil."
+    }
+   ]
+  },
+  "metformin-diabetes": {
+   "factor": "Metformin (yeni tanı almış tip 2 diyabetli, fazla kilolu kişiler)",
+   "originalClaim": "* Metformin\n  * [Metformin meraklıları için | Ben mucize ilacım: metformin](https://zhuanlan.zhihu.com/p/419202902)\n    * Metforminin birçok tümörde, kardiyovasküler hastalıkta ve diyabette koruyucu etkileri var; obezite, karaciğer hastalığı, böbrek hastalığı ve yaşlanmada da öne çıkıyor.\n  * [2020'de metforminle ilgili büyük haberler: mideyi koruma, beyin sağlığı, yaşlanma karşıtlığı, kanserden korunma mı kansere yol açma mı?](https://zhuanlan.zhihu.com/p/357807109)\n  * [Metformin gerçekten bu kadar mucizevi mi? ABD çalışması: metformin kullanan babaların çocuklarında doğum kusurları görülebilir](https://baijiahao.baidu.com/s?id=1729999374705305768)\n  * ![Metformin](https://user-images.githubusercontent.com/2707039/163702325-5d427542-9ae5-4311-8979-d0d326a9832f.jpg)\n  * Yan etkiler\n    * Yaklaşık bir yüzyıldır kullanılan bir ilaç olarak metforminin yan etkileri iyi bilinir: sık görülenler B12 vitamini eksikliği (%7–%17,4), mide-bağırsak yakınmaları (%53'e kadar), yorgunluk (%9) ve baş ağrısıdır (%6); ciddi ama seyrek görülenler laktik asidoz ve karaciğer hasarıdır; bazı çalışmalar olası fetal malformasyonlara da işaret ediyor\nÖzgün eylem bölümü: metformin (diyabetliler diyabeti olmayanlara göre +3 yıl kazanabilir)",
+   "finding": "UKPDS 34, yeni tanı almış diyabeti olan fazla kilolu kişilerde (sağlıklı kişilerde değil) metforminle yoğun kan şekeri kontrolünün geleneksel beslenme yönetimine göre ACM'de %36 göreli azalma sağladığını buldu. Sonraki 13 RCT'lik bir sentez geniş bir CI ile ACM RR 0,99 verdi; dolayısıyla tek bir deneme evrensel bir uzun ömür ilacı olduğunu göstermez.",
+   "effect": "ACM göreli risk azalması %36 (özgün rapor); 13 RCT'nin birleştirilmiş RR'si 0,99",
+   "ci": "Özgün deneme: azalma için %95 CI %9–%55; birleştirilmiş RR için %95 CI 0,75–1,31",
+   "comparison": "Metforminle yoğun kan şekeri kontrolü, esas olarak beslenmeye dayanan geleneksel stratejiye göre; sağlıklı kişilerin diyabetlilere göre karşılaştırması değil",
+   "population": "UKPDS birincil randomize karşılaştırması: yeni tanı almış tip 2 diyabetli 753 fazla kilolu kişi, ortalama yaş 53; ortanca 10,7 yıl",
+   "design": "Randomize, açık etiketli tedavi stratejisi denemesi; ek olarak 13 RCT'nin sentezi",
+   "gradeReason": "Doğrudan randomize ACM kanıtı; eski ve açık etiketli bir deneme, tek bir alt grup ve sonraki RCT birleştirmesinin tutarsız/kesinlikten yoksun olması nedeniyle B'ye düşürüldü. Tek bir sonuç evrensel bir yaşam uzatma vaadi veremez.",
+   "limitations": "Eski denemedeki kontrol tedavisi günümüzün standart bakımından farklı; diyabeti olmayan kişilere genellemeyin. Özgün yan etki rakamlarının uygulanabilirliği için ayrı metformin yan etkileri kaydına bakın.",
+   "action": "Diyabet endikasyonu varsa tedaviyi bir hekim böbrek işlevini, toleransı ve B12'yi göz önünde bulundurarak seçmelidir. Reçeteli ilaçları kendi başınıza bırakmayın ya da sağlıklı kişilerde yaşlanma karşıtı amaçla metformine başlamayın.",
+   "sources": [
+    {
+     "evidence": "Özet, Yöntem/Bulgular: randomize karşılaştırmada 753 kişi, ACM'de göreli azalma %36 (%95 CI %9–%55); var olan sülfonilüre tedavisine metformin eklenen ayrı bir tamamlayıcı randomize deneme farklı sonuçlar verdi."
+    },
+    {
+     "evidence": "Özet: 13 RCT, 13.110 kişi, ACM RR 0,99 (0,75–1,31), heterojenlikle birlikte."
+    }
+   ]
+  },
+  "metformin-longevity": {
+   "factor": "Metformin (sağlıklı kişilerde uzun ömür ve özgün güvenlilik iddiaları)",
+   "originalClaim": "* Metformin\n  * [Metformin meraklıları için | Ben mucize ilacım: metformin](https://zhuanlan.zhihu.com/p/419202902)\n    * Metforminin birçok tümörde, kardiyovasküler hastalıkta ve diyabette koruyucu etkileri var; obezite, karaciğer hastalığı, böbrek hastalığı ve yaşlanmada da öne çıkıyor.\n  * [2020'de metforminle ilgili büyük haberler: mideyi koruma, beyin sağlığı, yaşlanma karşıtlığı, kanserden korunma mı kansere yol açma mı?](https://zhuanlan.zhihu.com/p/357807109)\n  * [Metformin gerçekten bu kadar mucizevi mi? ABD çalışması: metformin kullanan babaların çocuklarında doğum kusurları görülebilir](https://baijiahao.baidu.com/s?id=1729999374705305768)\n  * ![Metformin](https://user-images.githubusercontent.com/2707039/163702325-5d427542-9ae5-4311-8979-d0d326a9832f.jpg)\n  * Yan etkiler\n    * Yaklaşık bir yüzyıldır kullanılan bir ilaç olarak metforminin yan etkileri iyi bilinir: sık görülenler B12 vitamini eksikliği (%7–%17,4), mide-bağırsak yakınmaları (%53'e kadar), yorgunluk (%9) ve baş ağrısıdır (%6); ciddi ama seyrek görülenler laktik asidoz ve karaciğer hasarıdır; bazı çalışmalar olası fetal malformasyonlara da işaret ediyor\nÖzgün eylem bölümü: metformin (diyabetliler diyabeti olmayanlara göre +3 yıl kazanabilir)",
+   "finding": "2014 tarihli bir İngiltere retrospektif kohortu, diyabetli metformin kullanıcılarına göre diyabeti olmayan kontroller için düzeltilmiş ortanca sağkalım süresi oranını 0,85 olarak bildirdi. Bu, sağlıklı kişilerde ilacı sınayan randomize bir deneme değildi ve sabit 3 yıllık bir uzamayı göstermedi. Yüksek diyabet riski taşıyan DPP/DPPOS katılımcılarında randomize atama ve ortanca 21 yıllık izlemden sonra metformin ACM HR'si 0,99 idi ve yarar görülmedi. 2024 tarihli bir Norveç/Tayvan çalışması, babanın diyabeti ve diğer karıştırıcılar yeterince kontrol edildikten sonra babanın ilaç kullanımı ile doğum kusurları arasında anlamlı bir ilişki bulmadı; özgün metindeki ikincil başlık kanıtlanmış bir teratojenite sonucu değildir.",
+   "effect": "Diyabeti olmayan kontroller/metforminle tedavi edilen hastalar STR 0,85; DPP/DPPOS metformin ACM HR 0,99",
+   "ci": "STR %95 CI 0,81–0,90 (HR değil); DPP/DPPOS HR %95 CI 0,79–1,25",
+   "comparison": "Gözlemsel kohort: diyabeti olmayan kontroller, metformin kullanan diyabetlilere göre; DPP: özgün randomize metformin ile plasebo ataması",
+   "population": "İngiltere CPRD: 78.241 metformin kullanıcısı, 12.222 sülfonilüre kullanıcısı, 90.463 eşleştirilmiş diyabeti olmayan kişi; DPP/DPPOS: yüksek diyabet riski taşıyan 3.234 katılımcı, ortanca 21 yıl, 453 ölüm",
+   "design": "Retrospektif eşleştirilmiş kohort; randomize bir denemenin açık uzun dönem izlemi; ek olarak iki ülkeli güvenlilik kohortu",
+   "gradeReason": "Özgün +3 yılın dayanağı belirgin yanlılık içeren gözlemsel bir sağkalım karşılaştırmasıdır. Uzun dönem DPP randomize ataması, müdahaleler arası geçişle birlikte, ACM yararı göstermedi; sağlıklı kişilerde genel bir yaşam uzaması gösterilmemiştir",
+   "limitations": "Sağkalım süresi oranı sabit kazanılmış yıllara çevrilemez; birçok yaşlanma karşıtı iddia sağlıklı kişilerde ACM RCT'siyle doğrulanmamış; güvenlilik sıklıkları ayrı metformin yan etkileri kaydında ele alınıyor; konjenital malformasyonlar ACM değildir.",
+   "action": "Sağlıklı kişiler uzun ömür için kendi başlarına metformin kullanmamalıdır. Çocuk sahibi olmayı planlayan diyabetli erkekler, ikincil haberler yüzünden ilacı bırakmak yerine kişisel risklerini bir hekimle konuşmalıdır.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: metforminle tedavi edilen hastalar referans STR 1; diyabeti olmayan kontroller STR 0,85 (0,81–0,90), retrospektif gözlemsel analiz; sabit +3 yıl yok."
+    },
+    {
+     "evidence": "Özet, Yöntem/Bulgular: yüksek diyabet riski taşıyan 3.234 yetişkin randomize edildi; ortanca 21 yıl, 453 ölüm; metformin ACM HR 0,99 (0,79–1,25), anlamlı azalma yok; 2001'den sonra müdahaleler açık etikete geçti ve gruplar arası geçiş oldu."
+    },
+    {
+     "evidence": "Özet, Bulgular: diyabetli babalarla sınırlandırma ve eğilim skoru ağırlıklandırmasından sonra Norveç/Tayvan birleştirilmiş doğum kusuru RR'si 0,89 (0,77–1,03); ACM değil."
+    }
+   ]
+  },
+  "multivitamins": {
+   "factor": "Multivitaminler",
+   "originalClaim": "* Multivitaminler\n  * [Multivitamin almak kanser riskini %8 azaltabilir; diğer etkiler anlamlı değil](https://health.qq.com/a/20121023/000026.htm)\nÖzgün eylem bölümü: multivitaminler (kanser riskinde %−8)",
+   "finding": "Erkek hekimlerde yapılan PHS II denemesi kanser insidansında HR 0,92, yani yaklaşık %8 azalma buldu; bu ACM değil insidanstır ve kanser ölümü anlamlı olarak düşük değildi. COSMOS'ta randomize ACM HR'si 1'i içeren bir CI ile 0,93 idi; 2024'te üç ABD kohortu da ACM yararı bulmadı. Multivitaminlerin genel olarak sağlıklı kişilerde yaşamı uzattığı gösterilmemiştir.",
+   "effect": "ACM HR 0,93 (COSMOS); kanser insidansı HR 0,92 (PHS II, ACM değil)",
+   "ci": "ACM %95 CI 0,81–1,08; kanser insidansı 0,86–0,998",
+   "comparison": "Her gün multivitamin, plaseboya göre; ek kohortlar her gün kullanımı kullanmamaya göre karşılaştırıyor",
+   "population": "PHS II: 14.641 erkek hekim, 11,2 yıl; COSMOS: 21.442 yaşlı yetişkin, 3,6 yıl; 2024 kohortları: 390.124 kişi",
+   "design": "Çift kör, plasebo kontrollü randomize denemeler; birden çok büyük kohort",
+   "gradeReason": "Doğrudan büyük randomize ACM kanıtı; A düzeyi kanıtlanmış bir yararı değil desenin kalitesini yansıtır; daha küçük etkiler dışlanamaz",
+   "limitations": "COSMOS'ta izlem daha kısa ve ACM ikincil sonlanım noktası; PHS II her cinsiyete/yaşa uygulanamaz; formülasyonlar farklı; kohortlardaki hafif yüksek HR'ler ilacın zararını kanıtlamaz; eksikliğin tedavisi ayrı bir konudur.",
+   "action": "Uzun ömür için rutin olarak multivitamin almayın; eksiklik, özel yaşam dönemleri ya da emilim bozukluğu değerlendirildikten sonra hedefe yönelik takviye kullanın.",
+   "sources": [
+    {
+     "evidence": "Özet: toplam kanser insidansı HR 0,92 (0,86–0,998), kanser ölümü 0,88 (0,77–1,01), 14.641 erkek hekim."
+    },
+    {
+     "evidence": "Özet, Bulgular: ACM HR 0,93 (0,81–1,08), kanser insidansı 0,97 (0,86–1,09), 21.442 kişi, 3,6 yıl."
+    },
+    {
+     "evidence": "Özet, Bulgular: 390.124 kişi, 164.762 ölüm; her gün kullanımda ACM HR ilk izlem döneminde 1,04 (1,02–1,07), ikincisinde 1,04 (0,99–1,08); yarar yok."
+    }
+   ]
+  },
+  "glucosamine-chondroitin": {
+   "factor": "Glukozamin / kondroitin",
+   "originalClaim": "* Glukozamin\n  * [İnanılmaz! Glukozamin kardiyovasküler ölümü %65 azaltıyor, düzenli egzersizle kıyaslanabilir](https://www.sohu.com/a/436372221_120873241)\n  * West Virginia Üniversitesi'nin yeni bir çalışması glukozaminin (kondroitin) kardiyovasküler ölümü %65, genel ölümü %39 azaltabildiğini, bunun düzenli egzersizle kıyaslanabilir olduğunu buldu\n  * Çalışma 16.686 yetişkine ait 1999–2010 NHANES verilerini kullandı, ortanca izlem 107 aydı; 648 katılımcı bir yıldan uzun süre düzenli olarak günde 500–1.000 mg glukozamin/kondroitin aldı.\nÖzgün eylem bölümü: glukozamin (ACM'de %−39)",
+   "finding": "Özgün metindeki %39 daha düşük ACM ve %65 daha düşük CVD ölümü yalnızca yaşa göre düzeltilmiş değerlerdir. Tam düzeltilmiş HR'ler ACM için 0,73 (%27 daha düşük) ve CVD için 0,42 (%58 daha düşük) idi. Sürekli kullananlar 648 değil 658 kişiydi. Bunlar gözlemsel ilişkilerdir; “egzersize eşdeğer” bir etkinliğin ya da 500–1.000 mg'lık etkili bir uzun ömür dozunun doğrudan kanıtı değildir.",
+   "effect": "HR 0,73 (çok değişkenli düzeltilmiş ACM)",
+   "ci": "%95 CI 0,57–0,93",
+   "comparison": "Başlangıçta bildirilen ≥365 gün glukozamin/kondroitin kullanımı, kullanmamaya ya da <365 gün kullanıma göre",
+   "population": "NHANES 1999–2010: başlangıçta CVD'si olan ve yaşamsal durumu eksik olanlar dışlanarak ≥40 yaşında 16.686 yetişkin; ≥1 yıl kullanan 658 kişi; ortanca 107 ay; 3.366 ölüm",
+   "design": "Ulusal bir kohortun ölüm izlemi analizi",
+   "gradeReason": "Belirgin sağlıklı kullanıcı yanlılığı ve karıştırıcılık içeren küçük maruz grup; uzun ömür RCT'si yok",
+   "limitations": "Yaşa göre düzeltilmiş ve çok değişkenli düzeltilmiş tahminler birbirinin yerine kullanılamaz; birleşik takviyeler yalnızca glukozaminin etkisini gösteremez; başlangıçta öz bildirime dayalı kullanım, izlem sırasında doz ya da uyum izlenmedi. Kullananlar daha çok egzersiz yapıyor, daha az sigara içiyor ve daha eğitimliydi; düzeltme sağlıklı kullanıcı ya da başka takviyelerden kaynaklanan karıştırıcılığı ortadan kaldıramaz.",
+   "action": "Uzun ömür için glukozamin/kondroitine başlamayın. Eklem yakınmaları ya da antikoagülan tedavi varsa uygunluğu ve etkileşimleri bir hekimle konuşun; düzenli egzersize devam edin.",
+   "sources": [
+    {
+     "evidence": "Bu turda özgün derginin Yöntem (Çalışma Katılımcıları / Glukozamin/Kondroitin Kullanımı), Bulgular ve Tartışma bölümleri okundu: yaş ≥40; ≥365 gün kullanım, kullanmamaya ya da <365 güne göre; 658 kullanıcı; yaşa göre düzeltilmiş ACM 0,61 (0,49–0,77), CVD 0,35 (0,20–0,61); çok değişkenli düzeltilmiş ACM 0,73 (0,57–0,93), CVD 0,42 (0,23–0,75); izlem sırasında doz ve uyum izlenmedi."
+    }
+   ]
+  },
+  "anti-aging-drugs-review": {
+   "factor": "Yaşlanma karşıtı ilaç adayları (derleme)",
+   "originalClaim": "* Genel bakış\n  * [Nature ailesinden kapsamlı derleme: yaşlanma karşıtı ilaç geliştirmek](https://zhuanlan.zhihu.com/p/145495570)\n  * ![Yaşlanma karşıtı ilaç geliştirmek](https://user-images.githubusercontent.com/2707039/163702474-205baeec-f0ce-4e8d-96a4-36efe47534de.jpg)",
+   "finding": "İlgili 2020 tarihli Nature Reviews Drug Discovery derlemesi rapamisin, senolitikler, metformin, akarboz, spermidin, NAD artırıcılar, lityum ve diğerlerini tartışıyor. Sınıflaması esas olarak klinik öncesi ve bazı klinik bulguları yansıtıyor; sağlıklı kişilerde azalmış ACM gösteren bir meta-analiz değil.",
+   "effect": "Sağlıklı kişilere uygulanabilir birleştirilmiş ACM etkisi bildirilmemiş",
+   "ci": "Bildirilmemiş",
+   "comparison": "Farklı adaylara ilişkin mekanizma, hayvan ve erken klinik çalışmaları; ortak randomize ACM karşılaştırıcısı yok",
+   "population": "Esas olarak hayvan modelleri ve sınırlı insan çalışmaları; sağlıklı kişilerden oluşan bir ölüm müdahalesi topluluğu değil",
+   "design": "Anlatı türünde ilaç geliştirme derlemesi",
+   "gradeReason": "Sağlıklı kişilerde ACM için yalnızca dolaylı kanıt; derginin saygınlığı düzeyi yükseltmez",
+   "limitations": "Farklı moleküller, dozlar ve endikasyonlar bir “yaşlanma karşıtı ilaç rejimi” olarak birleştirilemez; bir hastalık endikasyonundaki yarar, sağlıklı kişilerde yaşamın uzaması anlamına gelmez. Derleme 2020 tarihli; 2026'ya kadarki tüm yeni ilaçların kapsamlı taraması değil.",
+   "action": "Yaşlanma karşıtı ilaçları kendi başınıza birleştirmeyin. Net hastalık endikasyonlarını uzman gözetiminde tedavi edin; deneysel yaşlanma karşıtı müdahaleler usulüne uygun yürütülen araştırmalara aittir.",
+   "sources": [
+    {
+     "evidence": "Özet: adaylar klinik öncesi ve bazı klinik kanıtlara göre iki sınıfa ayrıldı, amaç sağlıklı yaşam süresini uzatmak; sağlıklı insanlarda ACM etkinliği bildirilmedi."
+    }
+   ]
+  },
+  "alcohol": {
+   "factor": "Alkol / içki içme",
+   "originalClaim": "Özgün eylem bölümü: alkolü bırakın (aksi hâlde ACM'de yaklaşık +%50, üst sınırı yok); 6. bölümde karşılık gelen bir kanıt girişi yok.",
+   "finding": "Eylem bölümündeki eksik atfı gidermek için özgün bir sistematik derleme eklendi. Eski içicilerden kaynaklanan yanlılık ve diğer etkenlere göre düzeltildikten sonra düşük miktarda içmenin anlamlı koruyucu bir ACM ilişkisi yoktu. Günde 45 ile <65 g etanolde RR 1,19, günde ≥65 g'da 1,35 idi. Her türlü alkol tüketimi tekdüze biçimde “yaklaşık +%50, üst sınırı yok” diye tanımlanamaz; düşük miktarda anlamlı bir ACM yararı olmaması da herhangi bir dozun mutlak güvenli olduğunu göstermez.",
+   "effect": "RR 0,93 (günde 1,3 ile <25 g); 1,19 (günde 45 ile <65 g); 1,35 (günde ≥65 g)",
+   "ci": "Sırasıyla %95 CI 0,85–1,01; 1,07–1,32; 1,23–1,47",
+   "comparison": "Günlük ortalama etanol gramı kategorileri, hayatı boyunca hiç içmemiş olanlara göre",
+   "population": "107 kohort, 4.838.825 kişi, 425.564 ölüm",
+   "design": "ACM sistematik derlemesi ve meta-regresyon",
+   "gradeReason": "Doğrudan ACM içeren birden çok kohort; bazı temel yanlılıkları ele alıyor ama karıştırıcılığı ortadan kaldıramıyor",
+   "limitations": "Tüketimin eksik bildirilmesi, eski içicilerdeki hastalıklar, aşırı içme örüntüleri, cinsiyet farkları ve çalışma düzeyindeki meta-regresyonun sınırlılıkları; kadınlarda risk daha düşük tüketimde ortaya çıktı. Bir bırakma müdahalesi denemesi olmadığından bırakmanın yararını doğrudan ölçemez.",
+   "action": "İçmeyenler sağlık için başlamamalı. İçenler toplam tüketimi ve aşırı içmeyi azaltmalı. Alkol bağımlılığı ya da yoksunluk öyküsü varsa tıbbi destek alın ve desteksiz, ani bırakmadan kaçının.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Bulgular ve Tablo 2, tam düzeltilmiş: düşük miktar 0,93 (0,85–1,01), günde 45–<65 g 1,19 (1,07–1,32), günde ≥65 g 1,35 (1,23–1,47); XML ve metin saklandı."
+    }
+   ]
+  },
+  "ambient-air-pollution": {
+   "factor": "Uzun süreli dış ortam PM2.5 kirliliği",
+   "originalClaim": "Özgün depoda listelenmemişti; bu turda eklendi.",
+   "finding": "Büyük bir Medicare kohortunda uzun süreli PM2.5'teki her 10 μg/m³ artış %7,3 daha yüksek ACM, ozondaki her 10 ppb artış %1,1 daha yüksek ACM ile ilişkiliydi. Bunlar çevresel maruziyet ilişkileridir; belirli bir hava temizleyiciyi kullanmanın sağlayacağı eşdeğer ölüm azalmaları değildir.",
+   "effect": "10 μg/m³ PM2.5 başına ACM riskinde %7,3 artış",
+   "ci": "Artış için %95 CI %7,1–%7,5",
+   "comparison": "Yaşanılan yere göre tahmin edilen yıllık PM2.5'teki her 10 μg/m³ artış; iki kirleticili model",
+   "population": "ABD: 60.925.443 Medicare yararlanıcısı; 2000–2012; 460.310.521 kişi-yıl",
+   "design": "Ulusal açık kohort",
+   "gradeReason": "Yüksek kaliteli, son derece büyük, doğrudan ACM içeren kohort; randomize değil, maruziyet tahmini ve bireysel karıştırıcılık sınırlılıkları var",
+   "limitations": "Yaşlı ABD topluluğu; posta kodu düzeyindeki maruziyet bireyin soluduğu miktar değildir; bireysel sigara ve benzeri ayrıntılı veriler yok; ilişki kişisel hava temizleme müdahalesinin etkisini doğrudan ölçmez.",
+   "action": "Yerel hava kalitesini izleyin; kirlilik yüksekken maruziyetin yüksek olduğu saatlerde açık havada yoğun etkinliği azaltın ve mümkünse iç ortam havasını iyileştirin. Havalandırmayı kirlilik ve enfeksiyon koşullarıyla dengeleyin.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: 10 μg/m³ PM2.5 başına ACM'de %7,3 (%7,1–%7,5) artış; 10 ppb ozon başına %1,1 (%1,0–%1,2) artış."
+    }
+   ]
+  },
+  "statins-indicated-patients": {
+   "factor": "Statinler (kardiyovasküler riske ve endikasyonlara göre)",
+   "originalClaim": "Özgün depoda listelenmemişti; bu turda eklendi.",
+   "finding": "27 randomize denemenin bireysel katılımcı verisi meta-analizi, önceden damar hastalığı olmayan kişilerde LDL-C'deki her 1 mmol/L azalma başına ACM RR 0,91 buldu. Bu, lipit düşürücü tedaviye uygun deneme katılımcılarına uygulanır; her sağlıklı kişinin ilaç kullanması anlamına gelmez; mutlak yarar başlangıç riskine bağlıdır.",
+   "effect": "LDL-C'deki her 1 mmol/L azalma başına RR 0,91 (önceden damar hastalığı yok)",
+   "ci": "%95 CI 0,85–0,97",
+   "comparison": "Statin, kontrole göre ya da daha yoğun tedavi daha az yoğuna göre; LDL-C farkına göre standartlaştırılmış",
+   "population": "27 RCT, 174.149 kişi; ACM rakamı önceden damar hastalığı olmayan alt grup için; ortanca 4,8–5,1 yıl",
+   "design": "Randomize denemelerin bireysel katılımcı verisi meta-analizi",
+   "gradeReason": "Birleştirilmiş randomize doğrudan ACM kanıtı; açık alt grup, standartlaştırılmış maruziyet ve klinik olarak uygun topluluk",
+   "limitations": "Birincil ve ikincil korumayı birlikte içeriyor; 0,91 öyküsü olmayan alt grubun değeri. Mutlak yararlar riske göre değişir. 2026 itibarıyla yerel reçeteleme eşikleri ayrıca kontrol edilmedi; bu kayıt kendi kendine reçete yazmanın dayanağı değildir.",
+   "action": "ASCVD'niz varsa ya da değerlendirilmiş lipit düşürme endikasyonlarını karşılıyorsanız statinleri bir hekimle konuşun. Düşük riskli sağlıklı kişiler yalnızca “uzun ömür” için başlamamalı; kas yakınmaları, etkileşimler ve gebelik kişisel değerlendirme gerektirir.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: önceden damar hastalığı olmayanlarda, LDL-C'deki her 1 mmol/L azalma başına ACM RR 0,91 (0,85–0,97); majör vasküler olaylar RR 0,79 (0,77–0,81), ayrı bir sonlanım noktası."
+    }
+   ]
+  },
+  "vitamin-d-general-population": {
+   "factor": "D vitamini takviyesi (seçilmemiş yaşlı yetişkinler)",
+   "originalClaim": "Özgün depoda listelenmemişti; bu turda eklendi.",
+   "finding": "VITAL, günde 2.000 IU D3 vitaminiyle ACM'de azalma bulmadı: HR 0,99, CI 1'i içeriyor. Bu, eksikliğin, kemik hastalığının ya da başka net endikasyonların tedavisini geçersiz kılmaz; tüm dozların uzun dönemde tamamen güvenli olduğunu da kanıtlamaz.",
+   "effect": "HR 0,99",
+   "ci": "%95 CI 0,87–1,12",
+   "comparison": "Günde 2.000 IU D3 vitamini, plaseboya göre",
+   "population": "ABD: ≥50 yaşında erkekler ve ≥55 yaşında kadınlardan 25.871 kişi; ortanca 5,3 yıl; 978 ölüm",
+   "design": "Randomize, çift kör, plasebo kontrollü 2×2 faktöriyel deneme",
+   "gradeReason": "Doğrudan büyük randomize ACM sonucu; ACM ikincil sonlanım noktası ve daha küçük etkiler dışlanamaz; düzey uzun ömür etkinliği anlamına gelmez",
+   "limitations": "Ağır eksikliğe göre seçilmemiş; çoğunda eksiklik yoktu ve sonuçlar tüm dozları/endikasyonları kapsamıyor. Düşük D vitaminiyle gözlemsel ilişkiler takviyenin nedensel etkilerini göstermez.",
+   "action": "Uzun ömür için gelişigüzel yüksek doz almayın; eksiklikten şüpheleniliyorsa ya da kemik sağlığı gibi net endikasyonlar varsa hekim önerisiyle takviye kullanın.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: 978 tüm nedenlere bağlı ölüm; D vitamini, plaseboya göre HR 0,99 (0,87–1,12); 25.871 kişi randomize edildi, ortanca 5,3 yıl."
+    }
+   ]
+  },
+  "racquet-sports": {
+   "factor": "Raket sporları",
+   "originalClaim": "Haftada 3 kez, seans başına 45–60 dakika raket sporu ACM'yi yaklaşık %47 azaltır; atıf yapılan başlık bunu The Lancet'e dayandırıyor.",
+   "finding": "%47, raket sporu yapanlarda düzeltilmiş ACM tehlike oranına karşılık geliyor; randomize bir müdahale etkisi değil. Özet, haftada üç kez 45–60 dakikalık kesin bir reçeteyi desteklemiyor ve tüm sporlar arasında en iyisi olduğunu göstermiyor. Makale The Lancet'te değil British Journal of Sports Medicine'de yayımlandı.",
+   "effect": "HR 0,53",
+   "ci": "%95 CI 0,40–0,69",
+   "comparison": "Raket sporu yapmak, bu spor kategorisini hiç yapmamaya göre",
+   "population": "80.306 Britanyalı yetişkin; ortalama yaş 52±14",
+   "design": "İngiltere/İskoçya'dan birleştirilmiş toplum kohortu analizi",
+   "gradeReason": "Doğrudan ACM içeren büyük toplum kohortu; yine de nedensel olmayan bir ilişki",
+   "limitations": "Öz bildirime dayalı etkinlik, sağlıklı katılımcı ve sosyoekonomik karıştırıcılık; masa tenisine ya da her yaşa koşulsuz genellenemez.",
+   "action": "Fiziksel durumunuza uygun, keyif aldığınız raket etkinliklerini seçin ve yavaş yavaş artırın; eklem yaralanmaları ya da kardiyovasküler yakınmalar varsa değerlendirme yaptırın.",
+   "sources": [
+    {
+     "evidence": "Özet, Yöntem/Bulgular: n=80.306; raket sporları ACM HR 0,53 (0,40–0,69), CVD ölümü HR 0,44 (0,24–0,83)."
+    }
+   ]
+  },
+  "vigorous-activity": {
+   "factor": "Yoğun fiziksel etkinlik",
+   "originalClaim": "Haftada 15–20 dakika yoğun etkinlik ACM'yi %16–%40 azaltır; 50–57 dakikaya ulaşmak onu daha da azaltabilir.",
+   "finding": "Özgün metin, makalenin farklı ölüm sonlanım noktalarına yayılan %16–40 aralığını tümüyle ACM olarak etiketliyor. Haftada yaklaşık 15 dakika %18 daha düşük ACM'ye, yaklaşık 19,2 dakika %40 daha düşük kardiyovasküler ölüme ve haftada yaklaşık 53,6 dakika %36 daha düşük ACM'ye karşılık geliyor. Bunlar haftada 2,2 dakikaya göre modellenmiş ilişkilerdir; günde 8 dakikanın güvence altındaki yararları değildir.",
+   "effect": "ACM HR 0,82 (haftada yaklaşık 15 dakika); 0,64 (haftada 53,6 dakika)",
+   "ci": "Sırasıyla %95 CI 0,75–0,89; 0,54–0,77",
+   "comparison": "Haftada yaklaşık 15 ya da 53,6 dakika yoğun etkinlik (VPA), haftada 2,2 dakikaya göre",
+   "population": "71.893 UK Biobank yetişkini; ortanca yaş 62,5, ortalama izlem 5,9 yıl",
+   "design": "Bilekte ivmeölçerle prospektif kohort ve doz-yanıt modellemesi",
+   "gradeReason": "Etkinliğin nesnel ölçümü ve doğrudan ACM sonlanım noktası olan büyük kohort",
+   "limitations": "Randomize değil; seçim yanlılığı ve artık karıştırıcılık; eğrinin en düşük noktası herkes için en uygun reçete değildir.",
+   "action": "Egzersiz temeliniz varsa ve kontrendikasyon yoksa kısa süreli, daha yüksek yoğunluklu etkinliği yavaş yavaş ekleyin. Yakınmalar ya da dengesiz bir kronik hastalık varsa önce değerlendirme yaptırın.",
+   "sources": [
+    {
+     "evidence": "Tam metin Özet ve Bulgular, “VPA miktarının doz-yanıt ilişkisi”/Şekil 4: 1.927 ACM ölümü; yaklaşık 15 dakika HR 0,82, 53,6 dakika HR 0,64; 19,2 dakika HR 0,60 (0,50–0,72) CVD ölümüyle ilgili."
+    }
+   ]
+  },
+  "walking-steps": {
+   "factor": "Yürüyüş / günlük adım sayısı",
+   "originalClaim": "Yürüyüş tüm nedenlere bağlı ölümü %50'den fazla azaltır; katılımcıların ortalama yaşı 45,2 idi ve özgün metin bunun yalnızca bir ilişkiyi gösterdiğini not ediyor.",
+   "finding": "Günde hem 7.000–9.999 hem de ≥10.000 adım, yaklaşık %72 ve %55 daha düşük ACM ile ilişkiliydi. Bu, bir yürüyüş müdahalesinin ölümü kaçınılmaz olarak %50'den fazla azalttığını, daha fazla adımın her zaman daha iyi olduğunu ya da adım hızının bağımsız bir yararı olduğunu göstermez.",
+   "effect": "HR 0,28; 0,45",
+   "ci": "Sırasıyla %95 CI 0,15–0,54; 0,25–0,81",
+   "comparison": "Günde 7.000–9.999 ve ≥10.000 adım, günde <7.000 adıma göre",
+   "population": "CARDIA: ortalama yaşı 45,2 olan 2.110 Siyah/Beyaz ABD'li yetişkin; 10,8 yıl izlem, 72 ölüm",
+   "design": "İvmeölçer ölçümlü tek prospektif kohort",
+   "gradeReason": "Doğrudan ACM, ancak az sayıda ölüm ve tek kohorttan dengesiz tahminler",
+   "limitations": "Kısa süreli etkinlik ölçümü; artık karıştırıcılık ve ters nedensellik; 7.000 adım evrensel bir eşik değil.",
+   "action": "Yürüyüşü kendi başlangıç düzeyinizden yavaş yavaş artırın; hareket kısıtlılığında, düşme riskinde ya da kalp-akciğer hastalığında kişiselleştirin.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Özet Bulguları: n=2.110, 72 ölüm; orta düzey HR 0,28 (0,15–0,54), yüksek HR 0,45 (0,25–0,81); adım hızı düzeltmeden sonra anlamlı biçimde ilişkili değildi."
+    }
+   ]
+  },
+  "toothbrushing": {
+   "factor": "Diş fırçalama",
+   "originalClaim": "Nadiren diş fırçalayanlarda kanser, KOAH ve siroz riskleri %9, %12 ve %25, erken ölüm %25 daha yüksektir; eylem bölümü diş fırçalamanın ACM'de %−25 sağladığını söylüyor.",
+   "finding": "Nadiren/hiç diş fırçalamamanın düzenli fırçalamaya göre ACM HR'si 1,25 idi; kanser, KOAH ve siroz rakamları esas olarak insidansla ilgili. Bu gözlem, diş fırçalamaya başlamanın ACM'yi %25 azalttığı ya da diş fırçasının kendisinin nedensel bir etkisi olduğu anlamına gelmez.",
+   "effect": "HR 1,25",
+   "ci": "%95 CI 1,21–1,28",
+   "comparison": "Nadiren/hiç diş fırçalamamak, düzenli fırçalamaya göre",
+   "population": "China Kadoorie Biobank: 30–79 yaş arası 512.715 kişi",
+   "design": "Büyük prospektif kohort",
+   "gradeReason": "Doğrudan ACM içeren ve birden çok karıştırıcıya göre düzeltilmiş büyük kohort; müdahale kanıtı değil",
+   "limitations": "Öz bildirime dayalı diş fırçalama; sigara, yoksulluk, önceki sağlık durumu ve sağlık hizmetine erişimle ilişkili.",
+   "action": "Florürlü diş macunuyla düzenli diş fırçalayın ve diş bakımı alın; bu, sigara kontrolünün, kan basıncı yönetiminin ya da benzeri önlemlerin yerini tutmaz.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Özet Bulguları: %9,3 nadiren/hiç fırçalamıyordu; ACM 1,25 (1,21–1,28), kanser 1,09 (1,04–1,14), KOAH 1,12 (1,05–1,20), siroz 1,25 (1,09–1,44)."
+    }
+   ]
+  },
+  "tub-bathing": {
+   "factor": "Küvette banyo",
+   "originalClaim": "Her gün küvette banyo, haftada 1–2 kez ya da hiç yapmamaya göre: %28 daha düşük CVD riski, %26 daha düşük inme riski, %46 daha düşük beyin içi kanama riski; ani ölümde artışla ilişkisi yok.",
+   "finding": "Özgün %28, %26 ve %46 yeni ortaya çıkan CVD'ye, inmeye ve beyin içi kanamaya karşılık geliyor; rakamlar doğrulanabilir ama ACM ile ilgili değil. Ani ölümle anlamlı bir ilişki olmaması banyonun tamamen güvenli olduğunu göstermez.",
+   "effect": "ACM bildirilmemiş; yeni ortaya çıkan CVD HR 0,72",
+   "ci": "ACM bildirilmemiş; yeni ortaya çıkan CVD %95 CI 0,62–0,84",
+   "comparison": "Neredeyse her gün/her gün küvette banyo, haftada 0–2 kereye göre",
+   "population": "Başlangıçta CVD ya da kanseri olmayan, 40–59 yaş arası 30.076 Japon; izlem 1990–2009",
+   "design": "Japon prospektif kohortu; kardiyovasküler/serebrovasküler olay sonlanım noktaları",
+   "gradeReason": "Bu kayıt için ACM dışı sonlanım noktalarıyla dolaylı kanıt",
+   "limitations": "Randomize değil; Japonya'daki küvette banyo alışkanlıkları doğrudan duşa genellenemez; ani ölümde anlamlı bir bulgu olmaması boğulma, ısı stresi ya da başka riskleri dışlamaz.",
+   "action": "Rahat sıcaklıktaki suyla, güvenli alışkanlıklarla banyo yapın. Bayılma eğilimi, akut hastalık, alkol kullanımı ya da dengesiz kardiyovasküler hastalık varsa uzun süreli, sıcak ya da tek başına banyodan kaçının.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: 2.097 CVD olayı; CVD HR 0,72 (0,62–0,84), inme 0,74 (0,62–0,87), beyin içi kanama 0,54 (0,40–0,73); ani ölümle ilişki bulunmadı."
+    }
+   ]
+  },
+  "heavy-housework": {
+   "factor": "Ağır ev işleri (yaşlı erkekler)",
+   "originalClaim": "72 yaşından sonra her hafta ağır ev işi yapan erkekler ortalama ölüm oranını %29 azaltabilir.",
+   "finding": "Erkeklerde ağır ev işlerine katılım %29 daha düşük ACM ile ilişkiliydi, ancak 72 örneklemin ortalama yaşıydı; katılım ölçütü ≥65 yaştı. Bu, yararların ancak 72 yaşından sonra başladığı ya da “ortalama ölüm oranını” azaltan bir deneme olduğu anlamına gelmez. Kadınlardaki sonuçlar anlamlı değildi.",
+   "effect": "HR 0,71",
+   "ci": "%95 CI 0,56–0,91",
+   "comparison": "Ağır ev işlerine katılım, katılmamaya göre",
+   "population": "Hong Kong'da toplumda yaşayan ≥65 yaş yetişkinler; belirli kronik hastalıklar dışlandıktan sonra 2.867 kişi, ortalama yaş 72; 452 ölüm",
+   "design": "Tek prospektif kohort, yaklaşık 9 yıl izlem",
+   "gradeReason": "Doğrudan ACM, ancak tek kohort ve cinsiyete göre tabakalama; fiziksel kapasiteye bağlı belirgin karıştırıcılık",
+   "limitations": "Ev işi yapabilenler zaten daha sağlıklı olabilir; mobilya/tüp taşımak bir uzun ömür reçetesi değildir. 2013 düzeltmesi yalnızca erkek/kadın ev işi katılım oranlarını düzeltiyor.",
+   "action": "Kapasitenize uygun ev işleri yapın; kırılganlık, osteoporoz, bel sorunları ya da düşme riski varsa ağır kaldırmaktan kaçının.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Özet/Bulgular: BMI, kırılganlık, yaşam düzeni ve boş zaman etkinliğine göre ek düzeltmeden sonra erkeklerde ACM HR 0,71 (0,56–0,91); kadınlarda anlamlı ilişki yok. PMC3825706 düzeltmesi ev işine katılımı erkeklerde %52–81, kadınlarda %64–93 olarak düzeltiyor."
+    }
+   ]
+  },
+  "sleep-duration": {
+   "factor": "Uyku süresi",
+   "originalClaim": "Ölüm oranı 7 saatte en düşüktür; 7 saate göre ≥10 saat, ACM'yi erkeklerde %34, kadınlarda %48 artırır.",
+   "finding": "Rakamlar uyumlu: öz bildirime dayalı 7 saate göre ≥10 saat, erkeklerde %34, kadınlarda %48 daha yüksek ACM ile ilişkiliydi. Uzun uyku altta yatan bir hastalığı yansıtabilir; bu, uzun uyuyanları zorla 7 saate indirmeyi ya da süreyi değiştirmenin ölümü kaçınılmaz olarak değiştireceğini öne sürmeyi haklı çıkarmaz.",
+   "effect": "Erkeklerde HR 1,34; kadınlarda HR 1,48",
+   "ci": "Sırasıyla %95 CI 1,26–1,44; 1,36–1,61",
+   "comparison": "Öz bildirime dayalı ≥10 saat, 7 saate göre; kohortlar ya gece uykusunu ya da şekerlemeler dahil günlük toplam uykuyu ölçtü",
+   "population": "Japonya, Çin, Singapur ve Kore'de 9 kohort: ortalama yaşı 54,5 olan 322.721 kişi; başlangıçta öz bildirime dayalı CVD/kanser ve ilk 5 yıldaki ölümler dışlandı; 19.419 erkek ve 13.768 kadın ölümü",
+   "design": "Birden çok kohorttan birleştirilmiş bireysel katılımcı verisi; yaklaşık 13–14 yıllık prospektif izlem",
+   "gradeReason": "Birden çok kohortta tutarlı J biçimli ilişkiyle doğrudan ACM; nedensel değil",
+   "limitations": "Uyku süresi bir kez öz bildirimle alındı: çoğu kohortta başlangıçta, Şanghay Kadın Sağlığı Çalışması'nda üçüncü izlemde; anketler kohortlar arasında standart değildi (gece uykusu ya da şekerlemeler dahil günlük toplam uyku); artık karıştırıcılık ve uyku kalitesi, depresyon, sosyoekonomik durum ve benzeri etkenlere ilişkin bilgi yok. Başlangıçtaki CVD/kanseri ve ilk 5 yıldaki ölümleri dışlamak ters nedenselliği tamamen ortadan kaldıramaz.",
+   "action": "Yeterli, düzenli ve dinlendirici uyku sürdürün. Yorgunluk, horlama ya da uyku hâliyle birlikte süren uzun uyku araştırılmayı gerektirir.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Özet/Tüm Nedenlere Bağlı Ölüm: ≥10 saat, çok değişkenli düzeltilmiş erkeklerde 1,34 (1,26–1,44), kadınlarda 1,48 (1,36–1,61); referans 7 saat; Yöntem ilk 5 yıldaki ölümleri dışlıyor."
+    }
+   ]
+  },
+  "bedtime": {
+   "factor": "Yatma saati",
+   "originalClaim": "22:00–24:00 en iyisidir; erken yatmak ACM'yi %43, geç yatmak %15 artırır; özgün metin tartışmalı olduğunu belirtiyor.",
+   "finding": "Özgün çalışma erken/geç yatmanın olumsuz sonuçlarla ilişkisini doğruluyor, ancak okunan özgün makale özeti “%43/%15 daha yüksek ACM” için ayrı etkiler ve CI'ler vermiyor. İkincil rakamlar tam düzeltilmiş ACM olarak aktarılamaz. Özetteki tam düzeltilmiş sonuçlar, saf ACM değil, ölüm + ölümcül olmayan kardiyovasküler olay bileşik sonlanım noktası için HR 1,09 ve 1,10'dur.",
+   "effect": "Ayrı ACM rakamları doğrulanamadı; bileşik sonlanım noktası HR 1,09/1,10",
+   "ci": "ACM doğrulanamadı; bileşik sonlanım noktası %95 CI 1,03–1,16/1,02–1,20",
+   "comparison": "Yaklaşık 22:00'den önce ya da gece yarısından sonra, 22:00 ile gece yarısı arasına göre",
+   "population": "PURE: 21 ülkede 112.198 kişi; 9,2 yıl; 5.633 ölüm, 5.346 majör kardiyovasküler olay",
+   "design": "Çok uluslu prospektif kohort; öz bildirime dayalı yatma saati",
+   "gradeReason": "Özgün makale ölüm izlemini içeriyor, ancak bu turda yalnızca özet okundu ve ayrı ACM tahminleri yeniden kontrol edilmedi; bileşik sonlanım noktaları ACM kanıtına yükseltilemez",
+   "limitations": "Sosyal programlar ve hastalıktan kaynaklanan karıştırıcılık; tam düzeltme ilişkileri belirgin biçimde zayıflattı. Kesin sınırlar Yöntem ile Sonuç bölümleri arasında biraz farklı; katı eşikler olarak alınmamalı.",
+   "action": "Kendi ritminize göre düzenli ve yeterli uyuyun; bu ilişki, aksi hâlde uygun olan erken yatma saatini bilerek geciktirmeyi haklı çıkarmaz.",
+   "sources": [
+    {
+     "evidence": "Özet, Bulgular: yaşa/cinsiyete göre düzeltilmiş bileşik sonlanım noktası 1,29 (1,22–1,35), 1,11 (1,03–1,20); tam düzeltilmiş 1,09 (1,03–1,16), 1,10 (1,02–1,20). Özgün ikincil %43/%15 doğrulanmamış ACM olarak korundu."
+    }
+   ]
+  },
+  "sedentary-time": {
+   "factor": "Hareketsiz geçen süre ve televizyon izleme",
+   "originalClaim": "Her fazladan hareketsiz saat CVD insidansı riskini %4, kanseri %1 ve ACM'yi %3 artırır; eşikler toplam oturma için günde 6–8 saat, televizyon için günde 3–4 saattir.",
+   "finding": "Daha uzun hareketsiz süre daha yüksek ACM ile ilişkili, ancak her fazladan saat için sabit %3 her düzeyde geçerli değil. İlgili sistematik derleme doğrusal olmayan bir ilişki buldu: toplam hareketsiz süre ≤8 saatken saat başına yaklaşık %1, 8 saatin üzerinde yaklaşık %4; televizyon izlemenin de farklı eğimleri var. 6–8 saat ve 3–4 saat noktaları gözlemsel modeldeki kırılma noktalarıdır, güvenlik sınırı değildir.",
+   "effect": "Toplam hareketsiz sürede her 1 saat fazlası başına RR 1,01 (günde ≤8 saat); 1,04 (günde >8 saat)",
+   "ci": "Sırasıyla %95 CI 1,00–1,01; 1,03–1,05",
+   "comparison": "Her maruziyet aralığında toplam hareketsiz sürede günde 1 saat fazlası",
+   "population": "34 prospektif çalışma; farklı sonuçlarda toplam 1.331.468 benzersiz katılımcı",
+   "design": "Fiziksel etkinliğe göre düzeltilmiş sistematik derleme ve doz-yanıt meta-analizi",
+   "gradeReason": "Birden çok kohorttan birleştirilmiş doğrudan ACM; randomize bir müdahale değil",
+   "limitations": "Çoğunlukla öz bildirime dayalı oturma süresi, heterojenlik ve artık karıştırıcılık. Bu derlemede kanser ölümü anlamlı biçimde ilişkili değildi ve kanser insidansıyla karıştırılmamalı. Özgün Çince raporun PDF'sine ve eski WHO PDF'sine erişilemedi.",
+   "action": "Oturarak geçen sürenin bir kısmının yerine gücünüz ölçüsünde hareket ya da etkinlik koyun ve düzenli egzersiz yapın. Ayağa kalkamıyorsanız rehabilitasyon önerilerine uyun; kanıtlanmamış evrensel bir mola sıklığı önerilmiyor.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Özet: fiziksel etkinliğe göre düzeltilmiş toplam hareketsiz süre için saat başına ACM RR ≤8 saatte 1,01 (1,00–1,01), >8 saatte 1,04 (1,03–1,05); televizyon ≤3,5 saatte 1,03 (1,01–1,04), >3,5 saatte 1,06 (1,05–1,08)."
+    }
+   ]
+  },
+  "pessimism": {
+   "factor": "Kötümserlik / iyimserlik",
+   "originalClaim": "Kötümserlikteki her 1 SD, ACM HR 1,134 ve kardiyovasküler ölüm HR 1,196 ile ilişkilidir; iyimserlik anlamlı biçimde ilişkili değildi. Özgün metin ters nedenselliği “imkânsız” olarak niteliyor.",
+   "finding": "Özgün HR 1,134 ve ilgili rakamlar makaleyle uyumlu ve kötümserlik puanındaki her 1 SD artışı ifade ediyor. İyimserlikte anlamlı bulgu olmaması iyimserliğin yararsız olduğunu kanıtlamaz; makalenin ters nedenselliği “olası değil” diye tanımlaması onu dışlamaz.",
+   "effect": "Kötümserlikteki her 1 SD başına ACM HR 1,134; ek düzeltmeyle HR 1,160",
+   "ci": "Sırasıyla %95 CI 1,065–1,207; 1,083–1,242",
+   "comparison": "Kötümserlik puanındaki her 1 SD artış",
+   "population": "≥50 yaşında, ikizlerle ilişkili Avustralya örneklemi: 2.978 kişi, yaklaşık 20 yıl sonra 1.068 ölüm; eksik veriler nedeniyle model örneklemleri daha küçük",
+   "design": "Tek prospektif kohort; sağkalım modelleri aile kümelenmesini hesaba katıyor",
+   "gradeReason": "Doğrudan ACM, ancak kişilik/sağlık durumuna bağlı belirgin karıştırıcılık içeren tek kohort",
+   "limitations": "Psikolojik özellikler randomize edilmedi; ters nedensellik dışlanmadı; duygusal sorunların tedavisinin ACM'yi azalttığına ilişkin doğrudan deneme kanıtı yok.",
+   "action": "Süregiden kötümserlik ya da çökkün duygudurum yaşamınızı etkiliyorsa destek ya da profesyonel yardım alın; zorla iyimser olmaya çalışmak tedavinin yerini tutmaz.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Özet ve Tablo 1: modelde cinsiyetle birlikte yaşa göre düzeltilmiş puan, ACM HR 1,134 (1,065–1,207); BMI, alkol ve sigara eklenince HR 1,160 (1,083–1,242); iyimserlik anlamlı biçimde ilişkili değil."
+    }
+   ]
+  },
+  "wealth": {
+   "factor": "Net servet / maddi kaynaklar",
+   "originalClaim": "5.414 orta yaşlı yetişkin (ortalama 46,7 yaş): daha yüksek net servet uzun ömürle ilişkilidir; 2.490 kardeş ve ikiz arasında da yön benzer.",
+   "finding": "Özgün örneklem ve yön uyumlu. Net servetteki her 50.000 ABD doları artış başına ACM HR 0,95, aile içi HR 0,94 idi; ancak yalnızca ikizlerden oluşan alt grubun CI'si 1'i içeriyordu. Bu, belirli bir yatırımın servet artışı yoluyla yaşamı orantılı biçimde uzattığını göstermez ve servet eşitsizliğinin ekolojik etkisini tanımlamaz.",
+   "effect": "Net servetteki her 50.000 ABD doları artış başına HR 0,95; aile içi HR 0,94",
+   "ci": "Sırasıyla %95 CI 0,94–0,97; 0,91–0,97",
+   "comparison": "1994–1996'da öz bildirime dayalı net servetteki her 50.000 ABD doları artış (çalışma birimi)",
+   "population": "ABD MIDUS: ortalama yaşı 46,7 olan 5.414 kişi, yaklaşık 24 yıl izlem; 1.010 ölüm; 2.490 kardeş/ikiz",
+   "design": "Tek kohort ve aile içi karşılaştırmalar",
+   "gradeReason": "Doğrudan ACM ve aile karşılaştırmaları, ancak ekonomik/sağlık kaynaklı karıştırıcılığın tam kontrol edilmediği tek kohort",
+   "limitations": "Öz bildirime dayalı net servet; sınırlı demografik temsil; bireysel, paylaşılmayan karıştırıcılık ve sağlığa bağlı servet kaybı; gelir artırma müdahalesi sınanmadı.",
+   "action": "Güvenli konutu, sağlık hizmetine erişimi ve temel maddi güvenceyi önceleyin; yüksek riskli yatırım bir sağlık müdahalesi değildir.",
+   "sources": [
+    {
+     "evidence": "Yazarın araştırma projesi arşivindeki tam metin, Bulgular/Tablo 2: tüm örneklemde 50.000 dolar başına HR 0,95 (0,94–0,97); aile içi 0,94 (0,91–0,97); yalnızca tek yumurta ikizlerinde 0,95 (0,87–1,04)."
+    }
+   ]
+  },
+  "weight-change": {
+   "factor": "Genç erişkinlikten orta yaşa kilo değişimi",
+   "originalClaim": "Obeziteden fazla kiloya geçiş, süregiden obeziteye göre %54 daha düşük ACM sağlar (HR 0,46); fazla kilodan normale geçişte azalma görülmedi (HR 1,12). Eylem bölümü bunu kilo kaybı %−54 diye kısaltıyor.",
+   "finding": "Obeziteden fazla kiloya geçişin süregiden obeziteye göre HR 0,46'sı uyumlu. Fazla kilodan normale geçişin süregiden fazla kiloya göre HR 1,12'sinin CI'si 1'i içeriyor: anlamlı fark yok; bu, normal kiloya ulaşmanın yararsız ya da zararlı olduğunun kanıtı değil. Kilo kaybı 25 yaş ile orta yaş arasında gerçekleşmişti; ileri yaşta istemsiz kilo kaybı değil.",
+   "effect": "Obez→fazla kilolu HR 0,46; fazla kilolu→normal HR 1,12",
+   "ci": "Sırasıyla %95 CI 0,27–0,77; 0,86–1,45",
+   "comparison": "Sırasıyla süregiden obeziteye ve süregiden fazla kiloya göre",
+   "population": "NHANES: 40–74 yaş arası 24.205 ABD'li yetişkin; 25 yaşında ve başlangıçtan 10 yıl önceki kilolar hatırlamaya dayalı; 10,7 yıl izlem, 5.846 ölüm",
+   "design": "Prospektif ölüm verisiyle eşleştirilmiş, hatırlamaya dayalı gözlemsel kilo öyküsü",
+   "gradeReason": "Doğrudan ACM, ancak hatırlama yanlılığı, küçük kilo kaybı örneklemi ve kilo kaybının amacının ya da nedenlerinin ayırt edilememesi",
+   "limitations": "Yalnızca 214 kişi obeziteden fazla kiloya geçti; randomize değil; istemli kilo kaybının nedensel %54'lük yararının kanıtı yok.",
+   "action": "Obezitesi olan kişiler uzun dönem kilo ve kas gücü yönetimini sağlık profesyonelleriyle planlamalı. Bu sonuçları ileri yaşa, gebeliğe ya da istemsiz kilo kaybına aktarmayın.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Özet ve Tablo 3: obez-fazla kilolu, obez-obeze göre 0,46 (0,27–0,77); fazla kilolu-normal, fazla kilolu-fazla kiloluya göre 1,12 (0,86–1,45); Tablo 1: obezden fazla kiloluya geçen 214 katılımcı."
+    }
+   ]
+  },
+  "covid-pandemic": {
+   "factor": "COVID-19 pandemisi ve tüm nedenlere bağlı fazla ölümler",
+   "originalClaim": "ABD'de COVID ölüm oranı yaklaşık %1,5'tir ve yaşam beklentisinde 2 yıllık azalmaya yol açar; atıf yapılan makalenin başlığı 21 sanayileşmiş ülkede ilk dalgadaki ACM ile ilgili.",
+   "finding": "Özgün makale ilk dalgadaki tüm nedenlere bağlı fazla ölümleri destekliyor, ancak 21 ülke 19 Avrupa ülkesi ile Avustralya ve Yeni Zelanda'dan oluşuyor; ABD dahil değil. Özgün “ABD'de %1,5 COVID ölüm oranı” ya da “2 yıllık yaşam beklentisi azalması” ifadelerini destekleyemez; ilkinde ayrıca tarih, payda ve vaka/enfeksiyon ölüm oranı tanımı eksik. Pandemideki fazla ölümler sağlık hizmetinin aksaması gibi dolaylı etkileri de içerir.",
+   "effect": "Şubat ortasından Mayıs sonuna 2020'de 21 ülkede 206.000 fazla ölüm; bireysel bir HR değil",
+   "ci": "%95 Bayesçi inanılır aralık 178.100–231.000; %95 güven aralığı değil",
+   "comparison": "Gözlenen tüm nedenlere bağlı ölümler, pandemi olmasaydı modellenen karşı-olgusal duruma göre",
+   "population": "21 sanayileşmiş ülkenin ulusal ölüm kayıtları, 2020 ilk dalgası; ABD dahil değil",
+   "design": "16 Bayesçi modelden oluşan bir topluluk kullanan toplum zaman serisi/ekolojik çalışma",
+   "gradeReason": "Doğrudan ACM toplamları, ancak ekolojik veriler tek bir enfeksiyonun ACM etkisini tahmin edemez",
+   "limitations": "Karşı-olgusal modeller ve kayıt gecikmeleri; 2020 koşulları günümüzün varyantlarına, bağışıklığına ve sağlık hizmetine genellenemez. Özgün CDC bağlantısı genel bir ölüm verisi portalı; özgün rakamları doğrudan desteklemiyor.",
+   "action": "Enfeksiyona maruz kalmayı azaltın, kronik hastalık bakımını ve zamanında sağlık hizmetine erişimi sürdürün. Kişisel riski 2020'nin sabit yüzdelerinden tahmin etmek yerine güncel korunma/tedavi önerilerine uyun.",
+   "sources": [
+    {
+     "evidence": "Özgün PDF tam metni, Özet, Bulgular ve Tablo 1: 21 ülkede 206.000 fazla ölüm (%95 inanılır aralık 178.100–231.000); Giriş bölümü 19 Avrupa ülkesi + Avustralya/Yeni Zelanda olduğunu belirtiyor; ABD enfeksiyon ölüm oranı ya da yaşam beklentisi tahmini değil."
+    }
+   ]
+  },
+  "resistance-training": {
+   "factor": "Direnç / kas güçlendirme antrenmanı",
+   "originalClaim": "Yeni etken; özgün depoda karşılık gelen rakam yoktu.",
+   "finding": "Prospektif kohortların bir meta-analizi, herhangi bir kas güçlendirme etkinliğini hiç yapmamaya göre yaklaşık %15 daha düşük ACM ile ilişkilendirdi. Eğri haftada yaklaşık 30–60 dakikada daha büyük yararlar olduğunu düşündürüyor, ancak yüksek dozların etkileri belirsiz; bu, randomize denemelerle doğrulanmış en uygun doz değil.",
+   "effect": "RR 0,85",
+   "ci": "%95 CI 0,79–0,93",
+   "comparison": "Herhangi bir kas güçlendirme etkinliği, hiç yapmamaya göre; mümkün olduğunda aerobik etkinliğe göre düzeltilmiş",
+   "population": "İkili ACM sentezi: 7 çalışma, 263.058 kişi, 42.133 ölüm; genel derlemede 16 çalışma",
+   "design": "Prospektif kohortların sistematik derlemesi/meta-analizi",
+   "gradeReason": "Kohortlar arasında tutarlı yönü olan doğrudan ACM sentezi; projenin B düzeyi makalenin GRADE değerlendirmesi değildir; makale ACM kesinliğini çok düşük olarak değerlendirdi",
+   "limitations": "I²=%83; öz bildirim, sağlıklı katılımcı yanlılığı ve karıştırıcılık; J biçimli eğri daha fazla antrenmanın zararlı olduğunu göstermez.",
+   "action": "Fiziksel olarak yapabiliyorsanız aerobik etkinlikle birlikte büyük kas gruplarını yavaş yavaş çalıştırın. Ağrı, yakın zamanda geçirilmiş ameliyat ya da dengesiz kronik hastalık varsa önceden değerlendirme ve uyarlama gerekir.",
+   "sources": [
+    {
+     "evidence": "Tam metin, Tablo 1 ve Tüm nedenlere bağlı ölüm: 7 çalışma, 42.133/263.058 ölüm/katılımcı, RR 0,85 (0,79–0,93), I² %83; her çalışmada RR<1; özgün GRADE: çok düşük."
+    }
+   ]
+  },
+  "social-isolation": {
+   "factor": "Sosyal yalıtılmışlık, yalnızlık ve yalnız yaşamak",
+   "originalClaim": "Yeni etken; özgün depoda karşılık gelen rakam yoktu.",
+   "finding": "Düzeltilmiş meta-analiz sonuçları sosyal yalıtılmışlığı, yalnızlığı ve yalnız yaşamayı sırasıyla 1,29, 1,26 ve 1,32 ölüm olasılık oranlarıyla ilişkilendiriyor. Bunlar ayrı maruziyetlerdir; OR, HR olarak ya da bireysel mutlak ölüm oranındaki artış olarak yeniden yazılamaz. Sosyal teması artırmanın riski aynı ölçüde mutlaka tersine çevirdiği kanıtlanmamıştır.",
+   "effect": "Sosyal yalıtılmışlık OR 1,29; yalnızlık OR 1,26; yalnız yaşamak OR 1,32",
+   "ci": "Bildirilmemiş (okunan özgün özet %95 CI vermiyor; ikincil kaynaklardan eklenmedi)",
+   "comparison": "Sosyal yalıtılmışlık/yalnızlık/yalnız yaşamak, her çalışmadaki daha düşük maruziyetli karşılık gelen gruba göre",
+   "population": "Şubat 2014'e kadarki ölüm izlemi çalışmaları; topluluklar ve düzeltmeler çalışmalar arasında farklı",
+   "design": "Özgün çalışmaların sistematik derlemesi ve meta-analizi",
+   "gradeReason": "Doğrudan ölüm sonlanım noktalarıyla çok çalışmalı sentez; müdahale içermiyor ve nedensel değil",
+   "limitations": "Başlangıçtaki sağlık durumu sonuçları etkiliyor; maruziyet tanımları farklı; yalnız yaşamak yalnızlık değildir; bu inceleme turunda yalnızca özet okundu.",
+   "action": "Kişisel isteklerinize göre güvenilir bağlarınızı ve yardım isteme yollarınızı koruyun; işitme, hareket, depresyon ve benzeri engelleri ele alın. Yalnız yaşayan herkesin başkalarıyla birlikte yaşaması gerekmez.",
+   "sources": [
+    {
+     "evidence": "Özet, düzeltilmiş sosyal yalıtılmışlık OR 1,29, yalnızlık OR 1,26 ve yalnız yaşamak OR 1,32 bildiriyor; başlangıçtaki sağlık durumu sonuçları etkiliyor; CI listelenmemiş."
+    }
+   ]
+  },
+  "intensive-bp-control": {
+   "factor": "Uygun kişilerde yoğun kan basıncı kontrolü",
+   "originalClaim": "Yeni etken; özgün depoda karşılık gelen rakam yoktu.",
+   "finding": "Diyabeti olmayan ve kardiyovasküler riski artmış SPRINT katılımcılarında <140 mmHg yerine <120 mmHg sistolik hedef ACM'yi yaklaşık %27 azalttı. Bu bir tedavi stratejisi denemesidir; antihipertansiflerin her sağlıklı kişide yaşamı uzattığının kanıtı değildir; CVD bileşik HR 0,75 ve ACM HR 0,73 ayrı ayrı bildirilmiştir.",
+   "effect": "ACM HR 0,73",
+   "ci": "%95 CI 0,60–0,90",
+   "comparison": "Yoğun sistolik hedef <120, standart hedef <140 mmHg'ye göre",
+   "population": "Sistolik kan basıncı ≥130 mmHg olan, kardiyovasküler riski artmış ve diyabeti olmayan 9.361 yetişkin",
+   "design": "SPRINT randomize kontrollü çalışması; ortanca izlem 3,26 yıl, erken durduruldu",
+   "gradeReason": "Doğrudan randomize ACM karşılaştırması; uygulanabilirliği net tanımlanmış, erken durdurma ve advers olay sınırlılıkları korunuyor",
+   "limitations": "Erken durdurma yararı olduğundan büyük gösterebilir; hipotansiyon, senkop, elektrolit bozuklukları ve akut böbrek hasarı daha sıktı; diyabete ya da düşük riskli, kan basıncı normal kişilere genellenemez.",
+   "action": "Tanı konmuş hipertansiyonunuz ve daha yüksek riskiniz varsa hedefleri bir hekimle konuşun; böbrek işlevini, elektrolitleri ve ayağa kalkınca ortaya çıkan yakınmaları izleyin. Kendi başınıza ilaç eklemeyin ya da denemedeki hedefin peşine düşmeyin.",
+   "sources": [
+    {
+     "evidence": "Özet, Yöntem/Bulgular: n=9.361; ACM HR 0,73 (0,60–0,90), P=,003; birincil CVD bileşik sonucu 0,75 (0,64–0,89); yoğun tedavi grubunda ciddi hipotansiyon, senkop, elektrolit ve böbrek advers olayları daha fazlaydı."
+    }
+   ]
+  },
+  "cardiorespiratory-fitness": {
+   "factor": "Kardiyorespiratuvar kondisyon (CRF)",
+   "originalClaim": "Yeni kayıt; özgün depo kardiyorespiratuvar kondisyonu ayrıca listelemiyordu.",
+   "finding": "Egzersiz testiyle ölçülen kardiyorespiratuvar kondisyondaki her 1 MET artış daha düşük ACM ile ilişkili. Bu, fiziksel kapasiteyle gözlemsel bir ilişkidir; “1 MET daha fazla egzersiz yapmanın” güvence altındaki bir yararı değildir.",
+   "effect": "CRF'deki her 1 MET artış başına RR 0,88",
+   "ci": "0,83–0,93",
+   "comparison": "CRF'deki her 1 MET artış; egzersiz dakikalarının karşılaştırması değil",
+   "population": "Derlemede 34 yetişkin kohortu; sürekli doz ACM analizi bunların bir alt kümesini kullanıyor",
+   "design": "Kohort çalışmalarının doz-yanıt meta-analizi",
+   "gradeReason": "Görece nesnel ölçümlü birleştirilmiş kohortlar, ancak yalnızca ilişki kondisyonu değiştirmenin nedensel etkisini gösteremez.",
+   "limitations": "Çok yüksek heterojenlik; önceki hastalıklar, genetik ve test protokolleri CRF'yi etkiler; tarama 2019-12-26'ya kadar.",
+   "action": "Kondisyonu fiziksel kapasite değerlendirmesinde bir ipucu olarak kullanın ve başlangıçtaki sağlık durumunuza göre yavaş yavaş çalışın; kişisel yaşam uzamasını tahmin etmek için RR'yi doğrudan kullanmayın.",
+   "sources": [
+    {
+     "evidence": "Europe PMC özeti, Bulgular: 1 MET başına ACM RR 0,88 (0,83–0,93); özgün metin arama alıntısı bu analiz için I²=%99,4 olduğunu gösteriyor."
+    }
+   ]
+  },
+  "dapagliflozin-ckd": {
+   "factor": "Dapagliflozin (belirli kronik böbrek hastalığı)",
+   "originalClaim": "Yeni kayıt; özgün depo SGLT2 inhibitörlerini listelemiyordu.",
+   "finding": "DAPA-CKD uygunluk ölçütlerini karşılayan CKD'li kişilerde randomize tedavi grubunda ACM daha düşüktü. Bu, sağlıklı kişilerde yaşlanma karşıtı ilaç kullanımının kanıtı değildir.",
+   "effect": "HR 0,69; ölüm %4,7'ye karşı %6,8",
+   "ci": "0,53–0,88",
+   "comparison": "Günde 10 mg dapagliflozin, plaseboya göre; her iki grup da standart bakım alıyor",
+   "population": "CKD'si olan 4.304 yetişkin; eGFR 25–75, UACR 200–5.000 mg/g; ortanca izlem 2,4 yıl; tip 2 diyabetli/diyabetsiz",
+   "design": "Çift kör, randomize, plasebo kontrollü deneme; ACM önceden belirlenmiş temel ikincil sonlanım noktası",
+   "gradeReason": "Rastgele atama ve doğrudan ACM kaydı; başlıca sınırlılıklar topluluğun uygulanabilirliği ve erken durdurma.",
+   "limitations": "Etkinlik nedeniyle erken durduruldu; CKD'si olmayan sağlıklı kişilere, tip 1 diyabete ya da dışlanan böbrek hastalıklarına genellenemez. %4,7/%6,8 deneme dönemindeki ölüm oranlarıdır, yaşam boyu risk değildir.",
+   "action": "CKD'yi ve diğer endikasyonları bir hekim; sıvı kaybı, enfeksiyon, ketoasidoz ve diğer riskleri göz önünde bulundurarak değerlendirmelidir. Doz yalnızca denemedeki rejimi tanımlar.",
+   "sources": [
+    {
+     "evidence": "Özet/Yöntem/Bulgular ve Tablo 2: ACM önceden belirlenmiş ikincil sonlanım noktası, 101/2.152'ye karşı 146/2.152; HR 0,69 (0,53–0,88); ortanca 2,4 yıl."
+    }
+   ]
+  },
+  "semaglutide-select": {
+   "factor": "Semaglutid (SELECT'e uygun topluluk)",
+   "originalClaim": "Yeni kayıt; özgün depo GLP-1 reseptör agonistlerini listelemiyordu.",
+   "finding": "SELECT'in ACM tahmini daha düşük ölüm yönündeydi, ancak ana denemedeki hiyerarşik test kardiyovasküler ölüm aşamasını geçemedi. Bu nedenle ACM, çoklu karşılaştırma kontrolü altında doğrulayıcı bir üstünlük olarak değerlendirilemez.",
+   "effect": "HR 0,81 (keşif amaçlı yorum)",
+   "ci": "0,71–0,93",
+   "comparison": "Haftada 2,4 mg deri altı semaglutid, plaseboya göre; standart bakım altında",
+   "population": "17.604 kişi; yaş ≥45, BMI ≥27, kanıtlanmış kardiyovasküler hastalık, diyabet yok; ortalama izlem 39,8 ay",
+   "design": "Randomize çift kör deneme ve ölüm sonuçları analizi",
+   "gradeReason": "Randomize kanıt, ACM hiyerarşik testi tamamlanmadığı için düzeyi düşürüldü; buradaki B düzeyi gözlemsel araştırma anlamına gelmez.",
+   "limitations": "Daha genç kişilere, kardiyovasküler hastalığı olmayanlara ya da BMI'si normal olanlara genellenemez; üretici finansmanlı; ana denemede advers olay nedeniyle bırakma %16,6'ya karşı %8,2.",
+   "action": "Yalnızca ilgili klinik endikasyonlar varsa değerlendirin; keşif amaçlı ACM bulguları sağlıklı kişiler için bir uzun ömür vaadi değildir.",
+   "sources": [
+    {
+     "evidence": "Bulgular: ACM HR 0,81 (0,71–0,93); KV ölüm 0,85 (0,71–1,01)."
+    },
+    {
+     "evidence": "Etkinlik Sonlanım Noktaları: KV ölüm hiyerarşik eşiği karşılamadı, bu nedenle sonraki ACM üstünlük testi yapılmadı; Europe PMC özeti bırakmayı %16,6'ya karşı %8,2 olarak bildiriyor. Özgün sitedeki tam metin isteği 403 döndürdü; tam metnin okunduğu iddia edilmiyor."
+    }
+   ]
+  },
+  "aspirin-primary-prevention": {
+   "factor": "Aspirin (yaşlılarda birincil koruma)",
+   "originalClaim": "Yeni karşı örnek; koruyucu ilaçların yaşamı uzattığı varsayılamaz.",
+   "finding": "ASPREE, önceden kardiyovasküler hastalığı olmayan yaşlılarda uzun ömür için her gün aspirine başlamayı desteklemedi. İkincil ACM sonlanım noktası daha yüksek ölüm sinyali verdi, ancak çoklu karşılaştırma düzeltmesi yapılmamıştı ve temkinli yorum gerektiriyor.",
+   "effect": "HR 1,14; 1.000 kişi-yıl başına 12,7'ye karşı 11,1",
+   "ci": "1,01–1,29 (çoklu karşılaştırmalar için düzeltilmemiş)",
+   "comparison": "Günde 100 mg aspirin, plaseboya göre",
+   "population": "Kardiyovasküler hastalığı, demansı ya da engelliliği olmayan, genellikle ≥70 yaşında (ABD'deki Siyah/Hispanik katılımcılarda ≥65) toplumda yaşayan 19.114 yaşlı yetişkin; ortanca 4,7 yıl",
+   "design": "Randomize çift kör deneme; ACM ikincil sonlanım noktası",
+   "gradeReason": "Randomize doğrudan ACM kanıtı, ancak ikincil sonuçlardaki çoklu karşılaştırma sorunu ve beklenmedik kanser ölümü sinyali kesinliği sınırlıyor.",
+   "limitations": "Önceki çalışmalarla tam tutarlı değil; miyokart enfarktüsü/inme sonrası ikincil korumaya uygulanamaz; aspirinin her yaşta ACM'yi artırdığı anlamına gelmez.",
+   "action": "Yalnızca uzun ömür için kendi başınıza aspirine başlamayın. Net bir endikasyon nedeniyle kullanıyorsanız bu denemeye dayanarak bırakmak yerine bir hekimle konuşun.",
+   "sources": [
+    {
+     "evidence": "Bulgular: 1.052 ölüm; ACM 1.000 kişi-yıl başına 12,7'ye karşı 11,1, HR 1,14 (1,01–1,29)."
+    },
+    {
+     "evidence": "Tartışma bölümü, CI'lerin birden çok ikincil sonlanım noktası için düzeltilmediğini açıkça belirtiyor; yazarlar daha yüksek ACM'nin temkinli yorumlanmasını öneriyor."
+    }
+   ]
+  },
+  "walking-steps-2025": {
+   "factor": "Günlük adım sayısı (2025 derleme güncellemesi)",
+   "originalClaim": "Özgün tek kohortlu adım sayısı kaydının ötesinde birden çok kohorttan birleştirilmiş kanıt ekliyor.",
+   "finding": "2025 derlemesinin özeti günde 7.000 adımı 2.000 adıma göre daha düşük ACM ile ilişkilendiriyor. Gruplar arası ilişki, 2.000'den 7.000 adıma çıkmanın kişisel müdahale yararı olarak doğrudan yorumlanamaz.",
+   "effect": "HR 0,53 (özette bildirildi)",
+   "ci": "0,46–0,60",
+   "comparison": "Cihazla ölçülen günde 7.000 adım, 2.000 adıma göre; doz-yanıt modeli",
+   "population": "Yetişkin prospektif kohortları; bu ACM karşılaştırmasında 14 çalışma; derleme taraması 2025-02-14'e kadar",
+   "design": "Sistematik derleme ve doz-yanıt meta-analizi",
+   "gradeReason": "Birden çok kohortta cihazla ölçülmüş doğrudan ACM sentezi; yazarların orta düzey GRADE kesinliği projenin nedensel kesinliği değildir.",
+   "limitations": "Artık karıştırıcılık; yaşa göre tabakalanmış sonuç yok; cihazlarda, ölçüm sürelerinde ve önceki hastalıklarda farklılıklar. Bu turda özet rakamlarına dayanıyor; tam metin tablo tablo incelenmedi.",
+   "action": "Adımlarınızı gücünüz ölçüsünde artırın; 7.000 bazı kişiler için kademeli bir hedef olabilir, herkes için zorunlu bir eşik değildir.",
+   "sources": [
+    {
+     "evidence": "Bulgular: 14 ACM çalışması; 7.000 adım, 2.000 adıma göre HR 0,53 (0,46–0,60), I²=%36,3; yazarların ACM için GRADE değerlendirmesi: orta."
+    }
+   ]
+  },
+  "metformin-adverse-events": {
+   "factor": "Metforminin yan etkileri (paydaların ve tanımların kontrolü)",
+   "originalClaim": "B12 vitamini eksikliği %7–%17,4; mide-bağırsak yan etkileri %53'e kadar; yorgunluk %9, baş ağrısı %6; seyrek ama ciddi laktik asidoz ve karaciğer hasarı.",
+   "finding": "ABD prospektüsündeki %53 belirli bir denemedeki ishali ifade ediyor; %9 asteni ve %6 baş ağrısı da o denemeden geliyor; metformin kullanan herkeste genel oranlar değil. 29 haftalık bir denemede yaklaşık %7'de serum B12 normalin altına indi; bu, mutlaka belirti veren bir eksiklik değil; %17,4'lük üst değer bu prospektüsten doğrulanamadı. Laktik asidoz için kutulu uyarı var; karaciğer hasarı pazarlama sonrası bildirimdir ve kendiliğinden bildirimlerle sıklık tahmin edilemez.",
+   "effect": "ACM etkisi değerlendirilmedi; ishal %53'e karşı %12",
+   "ci": "ACM bildirilmemiş; yan etki aralıkları listelenmemiş",
+   "comparison": "Hemen salımlı metformin tabletleri, plaseboya göre; günde 2.550 mg'a kadar",
+   "population": "Prospektüsteki ABD tip 2 diyabet denemesi: 141 tedavi, 145 plasebo; B12 verileri 29 haftalık bir denemeden",
+   "design": "Resmî ilaç prospektüsündeki yan etki denemesi verileri ve pazarlama sonrası bildirimler; ACM müdahale çalışması değil",
+   "gradeReason": "Net bir güvenlilik kaynağı, ancak uzun ömür/ACM için yalnızca dolaylı; D düzeyi prospektüsün güvenilirliğini tartışmaya açmaz.",
+   "limitations": "Formülasyonlar, doz artırma, dozlar, izlem ve topluluklar arasında yan etki oranları doğrudan karşılaştırılamaz; %17,4 için tekdüze bir tanım verilmemiş; yan etki sıklıkları ölüm riski değildir.",
+   "action": "Klinik endikasyonlara göre kullanın, böbrek işlevini ve B12'yi izleyin; bu kayıt sıklık tanımlarını ve paydaları düzeltir, tedaviye kendi başınıza başlamanın ya da bırakmanın dayanağı değildir.",
+   "sources": [
+    {
+     "evidence": "Prospektüs 2026-06'da güncellendi: Tablo 1, ishal %53/%12, asteni %9/%6, baş ağrısı %6/%5; bölüm 5.2, yaklaşık %7'de serum B12 düştü. Bölüm 6.2'deki karaciğer hasarı kendiliğinden bildirimlerden."
+    }
+   ]
+  },
+  "waist-circumference": {
+   "factor": "Bel çevresi ve karın yağı",
+   "originalClaim": "Eklendi: vücut ağırlığının yanında karın yağının dağılımını da göz önünde bulundurun.",
+   "finding": "Birleştirilmiş prospektif yetişkin kohortları, bel çevresindeki her 10 cm artışı yaklaşık %11 daha yüksek tüm nedenlere bağlı ölüm riskiyle ilişkilendirdi. Merkezi yağ ölçütleri BMI hesaba katıldıktan sonra ek risk bilgisi sağladı.",
+   "effect": "Bel çevresindeki her 10 cm artış başına HR 1,11",
+   "ci": "%95 CI 1,08–1,13",
+   "comparison": "Bel çevresindeki her 10 cm artış başına; farklı bel çevresine sahip yetişkinler arasında karşılaştırma",
+   "population": "Derleme: 72 prospektif kohort, 2.528.297 katılımcı; bel çevresi analizi: 50 çalışma",
+   "design": "Prospektif kohortların sistematik derlemesi ve doz-yanıt meta-analizi",
+   "gradeReason": "Birden çok kohortta doğrudan ACM kanıtı; gözlemsel çalışmalar bel çevresini azaltmanın kişisel tedavi yararını ölçmez.",
+   "limitations": "Çalışmalar arasında belirgin heterojenlik; bel ölçümünde, var olan hastalıklarda ve yaşam tarzında farklılıklar. Bel çevresi bir risk göstergesidir, iç organ yağının doğrudan ölçümü değildir; bu bulgu evrensel bir kilo verme hedefi tanımlamaz.",
+   "action": "Bel çevresindeki değişiklikleri kiloyla birlikte izleyin; karın yağı artıyorsa beslenme, etkinlik ve sağlık değerlendirmesi üzerinde çalışın.",
+   "sources": [
+    {
+     "evidence": "Özet Bulguları: toplamda 72 kohort; bel çevresi analizi 50 çalışmayı içerdi, bel çevresindeki her 10 cm artış başına HR 1,11 (%95 CI 1,08–1,13); ilişkiler BMI hesaba katıldıktan sonra sürdü."
+    }
+   ]
+  },
+  "obstructive-sleep-apnoea": {
+   "factor": "Obstrüktif uyku apnesi",
+   "originalClaim": "Eklendi: uyku sırasında yinelenen solunum duraklamalarını ve sağlık etkilerini göz önünde bulundurun.",
+   "finding": "Birleştirilmiş prospektif gözlemsel çalışmalar ağır obstrüktif uyku apnesini daha yüksek tüm nedenlere bağlı ölümle ilişkilendirdi. 2025 tarihli bir tedavi derlemesinde birleştirilmiş randomize denemeler pozitif hava yolu basıncıyla ACM'de net bir azalma göstermezken randomize olmayan çalışmalar daha düşük risk buldu.",
+   "effect": "Ağır uyku apnesi, apne olmamasına göre: HR 1,90",
+   "ci": "%95 CI 1,29–2,81",
+   "comparison": "Ağır obstrüktif uyku apnesi, hastalık olmamasına göre; tedavinin tedavisizliğe göre karşılaştırması değil",
+   "population": "Risk derlemesi: apne ağırlığına göre gruplanmış 6 prospektif gözlemsel çalışma, 11.932 kişi",
+   "design": "Prospektif gözlemsel çalışmaların meta-analizi; ek olarak pozitif hava yolu basıncı tedavisi çalışmalarının sentezi",
+   "gradeReason": "Birden çok kohortta doğrudan ACM ilişkisi; bu düzey hastalıkla ilişkili riskle ilgilidir, tedaviyle kanıtlanmış bir ölüm azalmasıyla değil.",
+   "limitations": "Var olan hastalıklar ve tedavi seçimi sonuçları etkileyebilir. Tedavi derlemesi randomize ve randomize olmayan çalışmaları birleştiriyor; birleştirilmiş sonucu tümüyle randomize kanıt değil. Yalnızca horlama tanı değildir.",
+   "action": "Süregiden yüksek sesli horlama, uykuda solunum duraklamaları ya da süren gündüz uyku hâli varsa uyku değerlendirmesi yaptırın; tanı konursa tedaviyi konuşun.",
+   "sources": [
+    {
+     "evidence": "Özet Bulguları: 6 çalışma, 11.932 katılımcı; ağır OSA'da tüm nedenlere bağlı ölüm HR 1,90 (%95 CI 1,29–2,81)."
+    },
+    {
+     "evidence": "Tam metin Bulguları: 10'u randomize ve 20'si randomize olmayan 30 çalışma; yalnızca RCT'lerde ACM HR 0,87 (%95 CI 0,65–1,16), yalnızca randomize olmayanlarda HR 0,60 (0,52–0,70)."
+    },
+    {
+     "evidence": "Belirtiler sayfası: durup yeniden başlayan solunum, sık ve yüksek sesli horlama ve gündüz uyku hâli; bunlar bir sağlık profesyoneliyle konuşulmayı gerektirir."
+    }
+   ]
+  },
+  "hepatitis-c-treatment": {
+   "factor": "Kronik hepatit C'yi saptamak ve tedavi etmek",
+   "originalClaim": "Eklendi: kronik hepatit C enfeksiyonu olanlarda test ve antiviral tedaviyi göz önünde bulundurun.",
+   "finding": "Kronik hepatit C'li kişilerden oluşan bir Fransız prospektif kohortunda doğrudan etkili antiviral tedavi, düzeltilmiş tüm nedenlere bağlı ölüm riskinde yaklaşık %52 azalmayla ilişkiliydi. Katılımcılarda enfeksiyon kanıtlanmıştı ve tedavi rastgele atanmamıştı.",
+   "effect": "Düzeltilmiş HR 0,48",
+   "ci": "%95 CI 0,33–0,70",
+   "comparison": "Kronik hepatit C'de doğrudan etkili antiviral tedavi, tedavi almamaya göre; zamanla değişen tedavi maruziyeti",
+   "population": "32 Fransız karaciğer merkezinde kronik hepatit C'li 9.895 yetişkin; ortanca izlem 33,4 ay",
+   "design": "Zamana bağlı modelleme ve karıştırıcılara göre düzeltme içeren prospektif çok merkezli gözlemsel kohort",
+   "gradeReason": "Tek gözlemsel kohorttan doğrudan ACM sonucu; düzeltmeden sonra da tedavi seçimi ve başka karıştırıcılık kalabilir.",
+   "limitations": "Çalışma, diğerlerinin yanı sıra daha önce dekompanse siroz, karaciğer kanseri ya da karaciğer nakli geçirmiş kişileri dışladı. Enfekte olmayan kişilere uygulanamaz ve rejimlerin randomize karşılaştırması değildir. Yalnızca pozitif bir antikor testi güncel enfeksiyonu doğrulamaz.",
+   "action": "Pozitif bir hepatit C antikor testinden sonra virüsün hâlâ bulunup bulunmadığını kontrol ettirin. Güncel enfeksiyon doğrulanırsa karaciğer değerlendirmesi yaptırın ve antiviral tedaviyi konuşun.",
+   "sources": [
+    {
+     "evidence": "Özet: 9.895 katılımcı; ortanca izlem 33,4 ay; antiviral maruziyeti için düzeltilmiş tüm nedenlere bağlı ölüm HR 0,48 (%95 CI 0,33–0,70)."
+    },
+    {
+     "evidence": "Test önerileri: reaktif bir antikor testinden sonra güncel enfeksiyonu belirlemek için HCV RNA testi gerekir; pozitif RNA sonuçları bakım ve tedaviye yönlendirmelidir."
+    }
+   ]
+  }
+ }
+}

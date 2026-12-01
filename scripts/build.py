@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a self-contained, eight-language evidence atlas with the Python standard library."""
+"""Build a self-contained, multi-language evidence atlas with the Python standard library."""
 import argparse
 import base64
 import hashlib
@@ -13,7 +13,8 @@ TRANSLATED_FIELDS = ('factor', 'originalClaim', 'finding', 'effect', 'ci', 'comp
 LANGUAGES = {'zh': ('简体中文', 'ltr'), 'en': ('English', 'ltr'),
              'es': ('Español', 'ltr'), 'fr': ('Français', 'ltr'),
              'de': ('Deutsch', 'ltr'), 'pt': ('Português', 'ltr'),
-             'ja': ('日本語', 'ltr'), 'ar': ('العربية', 'rtl')}
+             'ja': ('日本語', 'ltr'), 'ar': ('العربية', 'rtl'),
+             'tr': ('Türkçe', 'ltr')}
 
 
 def encode(value):
@@ -79,7 +80,7 @@ def load_glossary():
     required = {'HR', 'RR', 'OR', 'CI', 'ACM', 'RCT', 'CVD', 'DOI', 'MET', 'SD',
                 'LDL-C', 'PM2.5', 'BMI', 'CKD'}
     if set(glossary.get('languages', {})) != set(LANGUAGES):
-        raise ValueError('Glossary needs all eight languages')
+        raise ValueError('Glossary needs all nine languages')
     for code, entries in glossary['languages'].items():
         if not required <= set(entries) or set(entries) != set(glossary['languages']['en']) or any(
                 not isinstance(entry.get(field), str) or not entry[field].strip()

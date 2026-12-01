@@ -1,0 +1,268 @@
+{
+ "language": "tr",
+ "records": {
+  "poultry-fish": {
+   "summary": "ABD'de uzun süreli çalışmalar daha fazla kırmızı ve işlenmiş et tüketimini daha yüksek ölüm riskiyle ilişkilendirdi. Balık ve kümes hayvanı etinde ilişkiler daha zayıftı; etin yerine neyin konduğu ve nasıl pişirildiği de önemli.",
+   "takeaway": "İşlenmiş eti azaltın; kırmızı etin bir kısmının yerine kuru baklagil, kuruyemiş ya da balık koyun."
+  },
+  "fresh-fruit-diabetes": {
+   "summary": "Diyabetli kişilerde yapılan uzun süreli bir Çin çalışmasında daha fazla taze meyve tüketimi daha düşük ölüm ve damar komplikasyonu riskiyle ilişkiliydi. Çalışma meyve suyunu değil bütün meyveyi inceledi.",
+   "takeaway": "Kan şekerinize ve tedavi planınıza göre ayarlanmış ölçülü porsiyonlarda bütün meyve yiyin."
+  },
+  "flavonoid-foods": {
+   "summary": "Uzun süreli bir Danimarka çalışması besinlerle daha fazla flavonoid alımını daha düşük ölüm riskiyle ilişkilendirdi. Flavonoidler birçok bitkisel besinde bulunur ve çalışma günlük beslenmeyi inceledi.",
+   "takeaway": "Çeşitli sebze, meyve ve kuru baklagillerin tadını çıkarın."
+  },
+  "chili-us": {
+   "summary": "ABD'de yapılan bir izlem çalışması kırmızı acı biber yiyen yetişkinlerde daha düşük ölüm riski buldu. Yaş, beslenme ve diğer alışkanlıklar da bu ilişkiyi etkiliyor.",
+   "takeaway": "Acı biberi seviyor ve mideniz kaldırıyorsa yemeklere lezzet katmak için kullanın."
+  },
+  "chili-italy": {
+   "summary": "İtalya'da yapılan bir izlem çalışması sık acı biber tüketimini daha düşük tüm nedenlere bağlı ve kardiyovasküler ölümle ilişkilendirdi.",
+   "takeaway": "Acı biberi seviyor ve iyi tolere ediyorsanız damak zevkinize göre yemeklere ekleyin."
+  },
+  "eggs": {
+   "summary": "Orta yaşlı ve yaşlı ABD'li yetişkinlerde yapılan bir çalışma daha fazla bütün yumurta tüketimini daha yüksek ölüm riskiyle ilişkilendirdi, ancak bulgular bölgeler arasında farklılık gösteriyor. Beslenmenin bütünü yumurtadan daha çok şey söyler.",
+   "takeaway": "Yumurta tüketiminizi kan lipitlerinize ve beslenmenize göre belirleyin; kuru baklagile ve kuruyemişe de yer açın."
+  },
+  "walnuts": {
+   "summary": "ABD'de uzun süreli çalışmalar düzenli ceviz tüketimini daha düşük ölüm riskiyle ilişkilendirdi. Yaşam beklentisindeki tahmini farklar istatistiksel modellerden geliyor ve başka sağlıklı alışkanlıklar da katkıda bulunuyor olabilir.",
+   "takeaway": "Alerjiniz yoksa bazı atıştırmalıkların yerine ölçülü porsiyonlarda tuzsuz ceviz koyun ve bunu toplam enerji alımınıza katın."
+  },
+  "nuts-general": {
+   "summary": "Birkaç izlem çalışması düzenli kuruyemiş tüketimini daha düşük ölüm riskiyle ilişkilendirdi. Farklı beslenme biçimlerini kapsadılar ve çiğ ile kavrulmuş kuruyemişi doğrudan karşılaştırmadılar.",
+   "takeaway": "Sevdiğiniz, tuzsuz ve az şekerli kuruyemişleri seçin; kuruyemiş alerjiniz varsa kaçının."
+  },
+  "sodium-ecological": {
+   "summary": "Ülkeler arası bir karşılaştırma sodyum alımının daha yüksek olduğu yerlerde daha düşük ölüm buldu; ancak gelir, sağlık hizmetleri ve diğer ulusal farklar da bu ilişkiyi etkiliyor. Kişisel tuz tercihleri için kan basıncı ve sağlık durumu daha iyi bir rehberdir.",
+   "takeaway": "Tuz alımınızı kan basıncınıza ve tıbbi gereksinimlerinize göre ayarlayın."
+  },
+  "potassium-salt": {
+   "summary": "Kırsal Çin'de yapılan randomize bir deneme, normal tuz yerine sodyumu azaltılmış, potasyumla zenginleştirilmiş tuz kullanıldığında daha az ölüm ve kardiyovasküler olay buldu. Katılımcıların inme öyküsü vardı ya da hipertansiyonu olan yaşlı yetişkinlerdi.",
+   "takeaway": "Tuzu değiştirmeden önce, özellikle böbrek işlevi bozuksa, potasyumunuz yüksekse ya da potasyumu yükselten ilaçlar kullanıyorsanız uygun olup olmadığını öğrenin."
+  },
+  "carbohydrate-share": {
+   "summary": "Uzun süreli çalışmalar hem düşük hem de yüksek karbonhidrat paylarında daha yüksek ölüm buldu. Karbonhidratın yerine konan besinler de bulguları etkiledi.",
+   "takeaway": "İşe tam tahıllar ve kuru baklagiller gibi daha kaliteli karbonhidrat kaynaklarıyla başlayın; tedavi amaçlı diyetleri kişisel gereksinimlere göre uyarlayın."
+  },
+  "betel-quid": {
+   "summary": "Asya çalışmalarının birleştirilmiş analizi betel çiğnemeyi daha yüksek ölüm riskiyle ilişkilendirdi. Karışımın içeriği ve birlikte sigara ya da alkol kullanımı ilişkinin büyüklüğünü etkiliyor.",
+   "takeaway": "Betelden kaçının; bağımlıysanız bırakmak için yardım alın."
+  },
+  "calorie-restriction": {
+   "summary": "Rhesus maymunu çalışmaları kalori kısıtlamasının sağkalımı iyileştirebileceğini düşündürüyor, ancak sonuçlar çalışmalar arasında farklı. İnsanlarda kalori kısıtlamasının yaşamı uzattığı gösterilmemiştir.",
+   "takeaway": "Aşırıya kaçmadan iyi beslenmeye yetecek kadar yiyin; zayıfsanız, gebeyseniz, emziriyorsanız, büyüme çağındaysanız, kırılgansanız ya da yeme bozukluğunuz varsa kendi başınıza kısıtlamaya gitmeyin."
+  },
+  "macronutrient-pattern": {
+   "summary": "İngiltere'de yapılan büyük bir izlem çalışması yağ, protein, karbonhidrat, lif ve sağlık arasında karmaşık ilişkiler buldu. Dengeli bir besin karışımı, kesin bir besin öğesi oranının peşinden koşmaktan daha uygulanabilirdir.",
+   "takeaway": "Öğünlerinizi sebze, meyve, tam tahıl, kuru baklagil ve uygun protein üzerine kurun; böbrek hastalığında ya da diyabette size göre hazırlanmış beslenme planına uyun."
+  },
+  "ultraprocessed-acm": {
+   "summary": "İspanya'da yapılan bir izlem çalışmasında daha fazla ultra işlenmiş gıda tüketimi daha yüksek ölüm riskiyle ilişkiliydi. Katılımcılar çoğunlukla üniversite mezunuydu; beslenme ve sosyal arka plan da bulguları etkiliyor.",
+   "takeaway": "Günlük ultra işlenmiş gıdaların bir kısmının yerine yavaş yavaş uygun fiyatlı, daha az işlenmiş seçenekler koyun."
+  },
+  "ultraprocessed-cvd": {
+   "summary": "Fransa'da yapılan bir izlem çalışması beslenmede ultra işlenmiş gıdaların daha büyük payını kardiyovasküler hastalık gelişmesi riskinin daha yüksek olmasıyla ilişkilendirdi.",
+   "takeaway": "Daha az ultra işlenmiş atıştırmalık ve hazır yiyecek, günlük düzeninize uyan daha çok basit yemek seçin.",
+   "title": "Ultra işlenmiş gıdalar ve kalp sağlığı"
+  },
+  "whole-grains": {
+   "summary": "Uzun süreli çalışmaların birleştirilmiş analizi daha fazla tam tahıl tüketimini daha düşük ölüm riskiyle ilişkilendirdi. Porsiyonlar tam tahıllı besinlerin ağırlığını ifade ediyordu.",
+   "takeaway": "Rafine tahılların bir kısmının yerine yavaş yavaş tam tahıllar koyun; çölyak hastalığınız varsa glütensiz seçenekleri tercih edin."
+  },
+  "dietary-fiber": {
+   "summary": "İzlem çalışmaları daha fazla lif alımını daha düşük ölüm riskiyle ilişkilendirirken klinik denemeler kan basıncı ve kolesterol gibi ölçütlerde iyileşme buldu.",
+   "takeaway": "Lifi tam tahıllar, kuru baklagiller, sebze ve meyvelerle yavaş yavaş ve yeterli sıvıyla artırın; bağırsak darlığında ya da akut sindirim hastalığında öneri alın."
+  },
+  "plant-protein": {
+   "summary": "Birkaç kohort çalışması daha fazla bitkisel protein alımını daha düşük ölüm riskiyle ilişkilendirdi. Bulguyu anlamak için besin kaynakları ve bunların neyin yerini aldığı belirleyicidir.",
+   "takeaway": "Kırmızı ve işlenmiş etin bir kısmının yerine kuru baklagil, soya ürünleri ya da kuruyemiş koyun; böbrek hastalığına ya da alerjilere göre ayarlayın."
+  },
+  "dairy": {
+   "summary": "Çok uluslu bir izlem çalışması süt ürünleri tüketimini daha düşük ölüm riskiyle ilişkilendirdi, ancak derlemeler karışık sonuçlar buldu. Süt ve yoğurt besin öğeleri sağlayabilir; seçimler kişisel gereksinimlere göre yapılmalı.",
+   "takeaway": "Süt ürünlerini seviyor ve tolere ediyorsanız az şekerli süt ya da yoğurt seçin; laktoz intoleransında ya da alerjide uygun alternatifler kullanın."
+  },
+  "tea-china-par": {
+   "summary": "Uzun süreli bir Çin çalışması alışkanlık hâline gelmiş çay içiciliğini daha düşük ölüm riskiyle ilişkilendirdi. Çay içenlerin yaşam tarzı ve sosyoekonomik koşulları da katkıda bulunuyor olabilir.",
+   "takeaway": "Şekersiz çayı rahat bir sıcaklıkta için; uykunuzu bozuyorsa, çarpıntı yapıyorsa ya da kafein sınırınızla çelişiyorsa azaltın."
+  },
+  "tea-ckb": {
+   "summary": "Çin'de yapılan başka büyük bir izlem çalışması çay içmek ile daha düşük ölüm arasındaki ilişkiyi esas olarak erkeklerde buldu. Her gün içmek, daha seyrek içmekten daha iyi sonuç vermedi.",
+   "takeaway": "Şekersiz çayı sevdiğiniz miktarda, rahat bir sıcaklıkta ve uykunuzu bozmadan için."
+  },
+  "artificially-sweetened-drinks": {
+   "summary": "Büyük bir Avrupa çalışması daha fazla yapay tatlandırıcılı içecek tüketimini daha yüksek ölüm riskiyle ilişkilendirdi. Metabolik sorunları olan kişilerin bu içeceklere geçme olasılığı daha yüksek olabileceğinden yorum güçleşiyor.",
+   "takeaway": "Günlük susuzluk için su seçin; şekerli içeceklerin yerine diyet içecekler kullanıyorsanız bu bulgu şekerliye geri dönmek için bir neden değil."
+  },
+  "sugar-sweetened-drinks": {
+   "summary": "ABD'de uzun süreli çalışmalar daha fazla şekerli içecek tüketimini tüm nedenlere bağlı ve kardiyovasküler ölüm riskinin daha yüksek olmasıyla ilişkilendirdi.",
+   "takeaway": "Normal şekerli içeceklerin yerine yavaş yavaş su ya da şekersiz seçenekler koyun."
+  },
+  "fruit-juice": {
+   "summary": "Orta yaşlı ve yaşlı yetişkinlerde yapılan bir ABD izlem çalışması daha fazla meyve suyu tüketimini daha yüksek ölüm riskiyle ilişkilendirdi.",
+   "takeaway": "Susadığınızda su için, bütün meyveyi seçin ve meyve suyunu az miktarda tutun."
+  },
+  "coffee": {
+   "summary": "Büyük bir derleme ölçülü kahve tüketimini daha düşük ölüm riskiyle ilişkilendirdi. Fincan boyutu, hazırlanış, eklenen şeker ve kişisel tolerans hepsi önemli.",
+   "takeaway": "Size uyuyorsa kahveyi az şekerle ölçülü için; gebelikte ya da uykusuzluk veya çarpıntı yaşıyorsanız kafeini ayarlayın."
+  },
+  "spermidine-diet": {
+   "summary": "İzlem araştırmaları besinlerden daha fazla spermidin alımını daha düşük ölüm riskiyle ilişkilendirdi. Spermidin takviyesi kullanmak ayrı bir sorudur ve takviyelerin yaşamı uzattığı gösterilmemiştir.",
+   "takeaway": "Tam tahıllar ve kuru baklagiller gibi sıradan besinlerle çeşitlilik katın.",
+   "title": "Besinlerle alınan spermidin"
+  },
+  "smoking": {
+   "summary": "Uzun süreli çalışmalar, her gün görece az içenler dahil sigara içenlerde tutarlı biçimde daha yüksek ölüm buluyor. Bırakanların riski devam edenlerden daha düşüktür.",
+   "takeaway": "Sigaraya başlamayın; içiyorsanız gerektiğinde bırakma hizmetlerinden ve ilaç desteğinden yararlanarak olabildiğince erken bırakın."
+  },
+  "sun-exposure": {
+   "summary": "İskandinav çalışmaları güneşe maruz kalma göstergeleri ile sağkalım arasında ilişkiler buldu; açık havada etkinlik ve sağlık hizmeti alışkanlıkları da sonuçları etkiliyordu. Daha uzun yaşam için bir güneşlenme süresi belirlenmedi.",
+   "takeaway": "Güneş yanığından kaçınarak açık havada etkinliğin ve gün ışığının tadını çıkarın; deri kanseri riskiniz yüksekse ya da ışığa duyarlıysanız size uygun korunmayı kullanın."
+  },
+  "nmn": {
+   "summary": "İnsan denemeleri esas olarak metabolik ölçütleri inceledi; küçük ve kısa süreliydi. NMN'nin insan ömrünü uzattığı gösterilmedi ve uzun dönem güvenlilik verileri sınırlı.",
+   "takeaway": "NMN'yi kanıtlanmış bir uzun ömür ilacı gibi görmek yerine önce beslenmeye, etkinliğe ve uykuya odaklanın."
+  },
+  "metformin-diabetes": {
+   "summary": "Yeni diyabet tanısı almış fazla kilolu kişilerde yapılan randomize bir deneme metforminle daha az ölüm buldu; sonraki denemelerin birleştirilmiş sonuçları daha belirsizdi. Bu çalışmalar diyabet tedavisiyle ilgili.",
+   "takeaway": "Diyabette böbrek işlevini ve toleransı gözeten reçeteli plana uyun. Sağlıklıysanız uzun ömür için kendi başınıza metformine başlamayın."
+  },
+  "metformin-longevity": {
+   "summary": "Gözlemsel bir çalışma, metformin kullanan diyabetlileri diyabeti olmayan kontrollerle karşılaştırdı ve metformin grubunda daha iyi sağkalım buldu. Ancak uzun süreli randomize izlem, yüksek diyabet riski taşıyan kişilerde ölümde azalma bulmadı. Metforminin sağlıklı kişilerde yaşamı uzattığı gösterilmemiştir.",
+   "takeaway": "Yaşlanmaya karşı kendi kendinize ilaç kullanmayın; diyabetiniz varsa ya da çocuk sahibi olmayı planlıyorsanız tedaviyle ilgili sorularınızı hekiminizle konuşun.",
+   "title": "Metformin ve sağlıklı kişilerde uzun ömür"
+  },
+  "multivitamins": {
+   "summary": "Randomize denemeler ve büyük izlem çalışmaları, genel olarak sağlıklı kişilerde multivitaminlerle daha düşük ölüm göstermedi. Bazı çalışmalar daha az kanser tanısı buldu; bu farklı bir sonuçtur.",
+   "takeaway": "Eksiklikler ya da özel beslenme gereksinimleri için hedefe yönelik takviyeler kullanın ve işe iyi bir günlük beslenmeyle başlayın."
+  },
+  "glucosamine-chondroitin": {
+   "summary": "ABD'de yapılan bir izlem çalışması uzun süreli glukozamin ve kondroitin kullanımını daha düşük ölümle ilişkilendirdi; kullananların egzersiz yapma ve sigara içmeme olasılığı da daha yüksekti. Bu takviyelerin sağlıklı kişilerin yaşamını uzattığı gösterilmedi.",
+   "takeaway": "Önce eklem yakınmalarının nedenini bulun ve özellikle kan sulandırıcı kullanıyorsanız takviye etkileşimlerini kontrol edin."
+  },
+  "anti-aging-drugs-review": {
+   "summary": "Yaşlanma ilaçları araştırmalarına ilişkin bir derleme, kanıtları esas olarak hayvanlardan ve sınırlı insan çalışmalarından gelen birkaç aday molekülü tartıştı. Sağlıklı kişilerde yaşamı uzattıkları kanıtlanmamıştır.",
+   "takeaway": "Yaşlanma ilaçlarını kendi başınıza birleştirmekten kaçının; deneysel tedavileri usulüne uygun yürütülen araştırmalar içinde arayın."
+  },
+  "alcohol": {
+   "summary": "Eski içicilik gibi yanlılıkları hesaba katan büyük bir derleme düşük alkol tüketiminin ölüm açısından yararı olmadığını, daha yüksek tüketimin ise daha büyük riskle ilişkili olduğunu buldu.",
+   "takeaway": "İçmiyorsanız başlamanıza gerek yok; içiyorsanız azaltın, bağımlılıkta ya da yoksunluk öyküsünde tıbbi destek alın."
+  },
+  "ambient-air-pollution": {
+   "summary": "Yaşlı yetişkinlerde yapılan büyük bir ABD çalışması uzun süreli daha yüksek ince partikül ve ozon düzeylerine maruz kalmayı daha yüksek ölüm riskiyle ilişkilendirdi.",
+   "takeaway": "Hava kalitesini kontrol edin, kirlilik yoğunken açık havada yorucu etkinliği azaltın ve mümkünse iç ortam havasını iyileştirin."
+  },
+  "statins-indicated-patients": {
+   "summary": "Birleştirilmiş randomize denemeler statin tedavisinin kardiyovasküler olayları azalttığını buldu; önceden damar hastalığı olmayan katılımcılarda daha az ölüm de görüldü. Kişisel yarar başlangıçtaki riske bağlıdır.",
+   "takeaway": "Tedavi ölçütlerini karşılıyorsanız statinleri konuşun; kas yakınmalarını ya da etkileşebilecek diğer ilaçlarınızı bildirin."
+  },
+  "vitamin-d-general-population": {
+   "summary": "Büyük bir randomize deneme, genel olarak sağlıklı orta yaşlı ve yaşlı yetişkinlerde rutin D vitamini takviyesinin ölümü azaltmadığını buldu. Eksiklik ve kemik hastalıkları ayrıca değerlendirilmelidir.",
+   "takeaway": "Takviyeleri saptanmış eksiklik riskleri ya da kemik sağlığı gereksinimleri için kullanın ve denetimsiz yüksek dozlardan kaçının."
+  },
+  "racquet-sports": {
+   "summary": "İngiltere'de yetişkinlerde yapılan bir izlem çalışması raket sporu yapmayı daha düşük ölüm riskiyle ilişkilendirdi. Bir etkinlik seçerken keyif almak, kondisyon ve sürdürebilmek de önemli.",
+   "takeaway": "Sevdiğiniz ve yapabileceğiniz bir raket sporu seçin ve yavaş yavaş artırın."
+  },
+  "vigorous-activity": {
+   "summary": "İngiltere'de yapılan bir izlem çalışması kısa süreli yoğun etkinliği bile daha düşük ölümle ilişkilendirdi. Katılımcılar çoğunlukla orta yaşlı ve yaşlı yetişkinlerdi ve etkinlik giyilebilir cihazlarla ölçüldü.",
+   "takeaway": "Kondisyon temeliniz varsa ve güvenle yapabiliyorsanız kısa yoğun etkinlikler ekleyin; yakınmalar ya da dengesiz kronik hastalık varsa değerlendirme yaptırın."
+  },
+  "walking-steps": {
+   "summary": "Orta yaşlı yetişkinlerde yapılan bir ABD çalışması daha fazla günlük adımı daha düşük ölümle ilişkilendirdi; ancak adım arttıkça her zaman daha iyi olduğunu göstermedi.",
+   "takeaway": "Şu anki düzeyinizden başlayarak biraz daha fazla yürüyün; kalp ya da akciğer hastalığına, düşme riskine ya da hareket kısıtlılığına göre ayarlayın."
+  },
+  "toothbrushing": {
+   "summary": "Çin'de yapılan büyük bir izlem çalışması dişlerini nadiren fırçalayanlarda daha yüksek ölüm buldu. Ağız bakımı sigara, sağlık durumu ve sağlık hizmetine erişimle de ilişkilidir.",
+   "takeaway": "Florürlü diş macunuyla düzenli diş fırçalayın ve diş sorunlarınızı tedavi ettirin."
+  },
+  "tub-bathing": {
+   "summary": "Orta yaşlı yetişkinlerde yapılan bir Japon çalışması düzenli küvette banyoyu daha az kardiyovasküler hastalık ve inme olayıyla ilişkilendirdi.",
+   "takeaway": "Rahat bir sıcaklıkta banyo yapın; uzun süreli sıcak banyodan ve alkolden sonra, bayılma eğiliminiz ya da dengesiz kalp-damar sağlığınız varken tek başına banyodan kaçının."
+  },
+  "heavy-housework": {
+   "summary": "Yaşlı yetişkinlerde yapılan bir Hong Kong çalışması ağır ev işlerini erkeklerde daha düşük ölümle ilişkilendirdi; kadınlarda net bir ilişki yoktu. Daha iyi temel kondisyon da katkıda bulunuyor olabilir.",
+   "takeaway": "Uygun ev işlerini günlük etkinlik olarak kullanın; kırılgansanız ya da osteoporoz veya bel sorunlarınız varsa ağır kaldırmaktan kaçının."
+  },
+  "sleep-duration": {
+   "summary": "Asya ülkelerinde yapılan çalışmalar çok uzun uykuyu daha yüksek ölümle ilişkilendirdi; uzun uyku altta yatan bir hastalığı ya da uyku sorunlarını da yansıtabilir.",
+   "takeaway": "Yeterli ve dinlendirici uykuyu hedefleyin; süren uyku hâli, yorgunluk ya da horlamayı araştırın."
+  },
+  "bedtime": {
+   "summary": "Çok uluslu bir izlem çalışması daha erken ve daha geç yatma saatlerini ölüm ve kardiyovasküler olayların birleşik riskinin daha yüksek olmasıyla ilişkilendirdi. Diğer etkenler hesaba katıldıktan sonra ilişki belirgin biçimde zayıfladı.",
+   "takeaway": "Size uyan ve yeterli uykuya izin veren düzenli bir program sürdürün; belirli bir yatma saati için kendinizi uyanık kalmaya zorlamayın."
+  },
+  "sedentary-time": {
+   "summary": "Bir derleme daha uzun hareketsiz süreyi, özellikle günün büyük bölümünü oturarak geçirenlerde, daha yüksek ölümle ilişkilendirdi. İlişkiler televizyon izleme ve toplam oturma süresi için de farklıydı.",
+   "takeaway": "Bedeniniz izin verdiğinde oturarak geçen sürenin bir kısmının yerine yürüyüş ya da başka hareketler koyun."
+  },
+  "pessimism": {
+   "summary": "Yaşlı yetişkinlerde yapılan bir Avustralya izlem çalışması daha yüksek kötümserlik puanlarını daha yüksek ölümle ilişkilendirdi. Duygudurum, bedensel sağlık ve yaşam koşulları birbirini etkiler.",
+   "takeaway": "Zor zamanlarda güvendiğiniz biriyle konuşun; duygudurumunuz günlük yaşamınızı etkilemeye devam ediyorsa profesyonel destek alın."
+  },
+  "wealth": {
+   "summary": "Orta yaşlı yetişkinlerde yapılan bir ABD çalışması daha fazla serveti daha düşük ölümle ilişkilendirdi. Kaynaklar, sağlık ve güvence çoğu zaman birbirini etkiler.",
+   "takeaway": "Önlenebilir baskıları azaltmak için konutu, sağlık hizmetine erişimi ve temel maddi güvenceyi önceleyin."
+  },
+  "weight-change": {
+   "summary": "ABD'de yapılan bir izlem çalışması genç erişkinlik ile orta yaş arasında obeziteden fazla kiloya geçenlerde obez kalanlara göre daha düşük ölüm buldu.",
+   "takeaway": "Obeziteniz varsa sürdürülebilir bir kilo ve kas gücü yönetimi planlayın; istemsiz kilo kaybını, özellikle ileri yaşta, araştırın."
+  },
+  "covid-pandemic": {
+   "summary": "Birkaç ülkenin ölüm kayıtları COVID-19'un ilk dalgasında enfeksiyonu ve sağlık hizmetinin aksaması gibi olası dolaylı etkileri de içeren belirgin bir fazla ölüm gösterdi. Bu, pandeminin o evresini yansıtıyor.",
+   "takeaway": "Enfeksiyona maruz kalmayı azaltın, kronik hastalıklarınızı kontrol altında tutun ve hastalandığınızda uygun bakımı zamanında alın."
+  },
+  "resistance-training": {
+   "summary": "Kohort çalışmalarının bir derlemesi kas güçlendirme etkinliğini daha düşük ölümle ilişkilendirdi. Belirli antrenman miktarlarıyla ilişki belirsizliğini koruyor.",
+   "takeaway": "Aerobik etkinlikle birlikte büyük kas gruplarında gücü yavaş yavaş artırın; ağrıya, yakın zamandaki ameliyata ya da dengesiz kronik hastalığa göre uyarlayın."
+  },
+  "social-isolation": {
+   "summary": "Bir derleme sosyal yalıtılmışlığı, yalnızlığı ve yalnız yaşamayı daha yüksek ölümle ilişkilendirdi; ancak bunlar farklı deneyimlerdir. Yalnız yaşayanların da doyurucu ve güvenilir bağları olabilir.",
+   "takeaway": "Size uyan bağları ve yardım isteme yollarını sürdürün; işitme, hareket ya da duygudurum güçlükleri gibi engelleri ele alın."
+  },
+  "intensive-bp-control": {
+   "summary": "Randomize bir deneme, diyabeti olmayan yüksek riskli yetişkinlerde yoğun kan basıncı tedavisiyle daha az ölüm buldu; ancak düşük tansiyon ve böbrek sorunları gibi advers olaylar daha fazlaydı.",
+   "takeaway": "Kan basıncı hedeflerinizi hekiminizle belirleyin; baş dönmesini, böbrek işlevini ve elektrolitleri izleyin."
+  },
+  "cardiorespiratory-fitness": {
+   "summary": "Birkaç kohort çalışması egzersiz testinde daha iyi kardiyorespiratuvar kondisyonu daha düşük ölümle ilişkilendirdi. Kondisyon fiziksel kapasiteyi yansıtır ve hastalık ile genetikten de etkilenir.",
+   "takeaway": "Şu anki kondisyonunuzdan başlayın ve uygun etkinliği yavaş yavaş artırın."
+  },
+  "dapagliflozin-ckd": {
+   "summary": "Randomize bir deneme, diyabeti olan ya da olmayan, uygun ölçütleri karşılayan kronik böbrek hastalarında dapagliflozinle daha az ölüm buldu. Sağlıklı kişilerde yaşamı uzattığı gösterilmemiştir.",
+   "takeaway": "Kronik böbrek hastalığında uygunluğu bir hekim; sıvı kaybı, enfeksiyon ve ketoasidoz gibi riskleri göz önünde bulundurarak değerlendirmelidir."
+  },
+  "semaglutide-select": {
+   "summary": "SELECT'te kardiyovasküler hastalığı, fazla kilosu ya da obezitesi olan ve diyabeti olmayan katılımcılarda semaglutid grubunda daha az ölüm görüldü; bu ölüm bulgusu keşif amaçlıdır.",
+   "takeaway": "Tedaviyi tıbbi ve kilo yönetimi gereksinimleri ile toleransa göre değerlendirin; sağlıklı kişilerde yaşamı uzattığı kanıtlanmamıştır."
+  },
+  "aspirin-primary-prevention": {
+   "summary": "Önceden kardiyovasküler hastalığı olmayan yaşlı yetişkinlerde yapılan randomize bir deneme, her gün aspirinin yaşamı uzatmadığını buldu ve daha yüksek ölüm sinyali verdi. Bu, kalp krizi ya da inme sonrasındaki tedaviden farklıdır.",
+   "takeaway": "Yalnızca uzun ömür için aspirine başlamayın; tıbbi bir endikasyonla kullanıyorsanız değişiklikleri önce hekiminizle konuşun."
+  },
+  "walking-steps-2025": {
+   "summary": "Daha yeni bir derleme yine daha yüksek günlük adım sayısını daha düşük ölümle ilişkilendirdi. Katılımcıların sağlık durumu, cihazlar ve ölçüm yöntemleri de bulguları etkiliyor.",
+   "takeaway": "Ulaşılabilir bir yürüyüş hedefi seçin; rahatlık ve süreklilik önemli."
+  },
+  "metformin-adverse-events": {
+   "summary": "Metformin ishal ve başka sindirim yakınmalarına yol açabilir ve B12 vitamini düzeylerini düşürebilir; laktik asidoz da önemli bir risktir. Yan etkiler formülasyona, doza ve sağlık durumuna göre değişir.",
+   "takeaway": "Reçete edildiği gibi kullanın; toleransı, böbrek işlevini ve B12 vitaminini izleyin, yakınmaları hemen bildirin.",
+   "title": "Metforminin yan etkileri"
+  },
+  "waist-circumference": {
+   "title": "Bel çevresi ve göbek yağı",
+   "summary": "Bel çevresi, kilonun ötesinde yararlı bilgi verir. Uzun süreli çalışmalar daha geniş bel çevresini daha yüksek ölüm riskiyle ilişkilendiriyor; yani yalnızca tartı tablonun bir kısmını gözden kaçırabilir.",
+   "takeaway": "Kilonuzun yanında bel çevrenizi de izleyin; düzenli etkinliği ve dengeli öğünleri günlük düzeninizin parçası yapın."
+  },
+  "obstructive-sleep-apnoea": {
+   "title": "Horlama ve uyku apnesi",
+   "summary": "Yatakta tam bir gece geçirmek her zaman iyi uyku demek değildir. Ağır uyku apnesi daha yüksek ölüm riskiyle ilişkilidir; süren horlama, solunum duraklamaları ve gündüz uyku hâli dikkat gerektirir.",
+   "takeaway": "Sık sık yüksek sesle horluyorsanız, uykuda soluğunuz duruyorsa ya da gündüz uykulu hissediyorsanız uyku değerlendirmesi isteyin; tanı konursa uygun tedaviyi konuşun."
+  },
+  "hepatitis-c-treatment": {
+   "title": "Hepatit C: test ve tedavi",
+   "summary": "Hepatit C yıllarca fark edilmeyebilir. Kronik enfeksiyonu olanlarda yapılan bir izlem çalışması antiviral tedaviyi daha düşük ölümle ilişkilendirdi; bu da tanı koymayı ve zamanında bakımı değerli kılıyor.",
+   "takeaway": "Pozitif bir antikor testinden sonra güncel enfeksiyonu kontrol ettirin. Doğrulanırsa karaciğer değerlendirmesi yaptırın ve antiviral tedaviyi zaman geçirmeden konuşun."
+  }
+ }
+}

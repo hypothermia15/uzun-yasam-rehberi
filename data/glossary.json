@@ -678,6 +678,88 @@
         "name": "مرض الانسداد الرئوي المزمن",
         "description": "مرض رئوي طويل الأمد يحد من تدفق الهواء ويجعل التنفس صعباً، وغالباً ما يصاحبه سعال مستمر أو بلغم."
       }
+    },
+    "tr": {
+      "HR": {
+        "name": "Tehlike oranı (hazard ratio)",
+        "description": "İzlem sırasında belirli bir anda bir olayın ne kadar hızlı gerçekleştiğini karşılaştırır. Ölüm için 1'in altındaki bir HR, çalışma grubunda anlık ölüm hızının referans gruba göre daha düşük olduğu anlamına gelir; 1 hızların eşit olduğunu gösterir."
+      },
+      "RR": {
+        "name": "Risk oranı (relative risk)",
+        "description": "Aynı dönemde iki grupta bir olayın gerçekleşme olasılığını karşılaştırır. 0,8'lik bir RR, çalışma grubunun riskinin referans grubun riskinin %80'i olduğu anlamına gelir; hangi grupların ve hangi sonucun karşılaştırıldığını kontrol edin."
+      },
+      "OR": {
+        "name": "Olasılık oranı (odds ratio)",
+        "description": "Her grubun olasılığını (odds) karşılaştırır: olayı yaşayanların sayısının yaşamayanların sayısına oranı. 1'lik bir OR olasılıkların eşit olduğunu gösterir; olasılıkları (probability) karşılaştıran RR'den farklıdır."
+      },
+      "CI": {
+        "name": "Güven aralığı",
+        "description": "Bir tahminin yanındaki aralık onun belirsizliğini gösterir; benzer koşullarda daha dar bir aralık genellikle daha yüksek kesinlik anlamına gelir. Bir HR, RR ya da OR aralığı 1'i içeriyorsa veriler gruplar arasında fark olmamasıyla da uyumludur."
+      },
+      "ACM": {
+        "name": "Tüm nedenlere bağlı ölüm",
+        "description": "Belirli bir dönemde her nedenden gerçekleşen ölümleri sayar. Karşılaştırmayı çalışılan toplulukla ve izlem süresiyle birlikte okuyun."
+      },
+      "RCT": {
+        "name": "Randomize kontrollü çalışma",
+        "description": "Araştırmacılar katılımcıları rastgele gruplara, örneğin bir tedavi grubu ve bir karşılaştırma grubuna, atar ve sonuçları karşılaştırır. Rastgele atama, müdahalenin etkisini ayırt etmeye yardımcı olur."
+      },
+      "CVD": {
+        "name": "Kardiyovasküler hastalık",
+        "description": "Koroner kalp hastalığı ve inme dahil, kalbi ya da damarları etkileyen hastalıklar. Bir çalışma tek bir hastalığı inceleyebilir ya da birkaç kardiyovasküler olayı birleştirebilir."
+      },
+      "DOI": {
+        "name": "Dijital nesne tanımlayıcısı",
+        "description": "Bir makale ya da başka bir eser için kalıcı bir tanımlayıcı; kalıcı bir adres kartı gibidir. DOI bağlantısı sizi ilgili yayının sayfasına götürür."
+      },
+      "MET": {
+        "name": "Metabolik eşdeğer",
+        "description": "Bir etkinliğin enerji kullanımını dinlenmeye göre ifade eder: 3 MET'lik bir etkinlik dinlenmenin yaklaşık üç katı enerji harcar. Kondisyon çalışmalarında 1 MET'lik artış genellikle egzersiz testindeki kapasiteyi ifade eder; çalışmanın bunu nasıl ölçtüğünü kontrol edin."
+      },
+      "SD": {
+        "name": "Standart sapma",
+        "description": "Bir değerler kümesinin ne kadar dağınık olduğunu tanımlar. “1 SD artış başına” bildirilen bir sonuç, bir puan ya da bir özgün birim yerine bu kadarlık değişkenliği adım olarak kullanır."
+      },
+      "LDL-C": {
+        "name": "Düşük yoğunluklu lipoprotein kolesterolü",
+        "description": "Kanda düşük yoğunluklu lipoproteinlerle taşınan, lipit tahliliyle ölçülen kolesterol. Yüksek düzeyler ateroskleroz, kalp hastalığı ve inme riskini artırır."
+      },
+      "PM2.5": {
+        "name": "İnce partikül madde",
+        "description": "Çapı en fazla 2,5 mikrometre olan, akciğerlerin derinlerine ulaşabilen küçük hava partikülleri. Çalışmalar genellikle derişimlerini metreküp başına mikrogram olarak bildirir."
+      },
+      "BMI": {
+        "name": "Beden kütle indeksi",
+        "description": "Kilogram cinsinden ağırlığın metre cinsinden boyun karesine bölünmesi; boya göre ağırlığın kaba bir ölçüsüdür. Yağı kastan ayırmaz."
+      },
+      "CKD": {
+        "name": "Kronik böbrek hastalığı",
+        "description": "Kanın süzülmesini etkileyebilen, böbrek yapısında ya da işlevinde uzun süreli bozukluklar. Bir çalışmadaki CKD grubu genellikle o çalışmanın tanı ölçütlerini karşılayan kişilerden oluşur."
+      },
+      "STR": {
+        "name": "Sağkalım süresi oranı",
+        "description": "Bir modelle tahmin edilen sağkalım sürelerini karşılaştırır: referans grup 1 kabul edilir ve 1'in altındaki bir değer karşılaştırılan grupta tahmini sürenin daha kısa olduğu anlamına gelir. HR'den farklıdır; önce hangi grubun referans olduğunu kontrol edin."
+      },
+      "CRF": {
+        "name": "Kardiyorespiratuvar kondisyon",
+        "description": "Kalbin, akciğerlerin ve dolaşımın süreğen etkinlik sırasında kaslara oksijen sağlama yeteneği; genellikle bir egzersiz testiyle ölçülür ya da tahmin edilir."
+      },
+      "UACR": {
+        "name": "İdrar albümin/kreatinin oranı",
+        "description": "İdrara fazla albümin kaçıp kaçmadığını değerlendirmek için aynı idrar örneğindeki albümini kreatininle karşılaştırır; böbrek sağlığını değerlendirmede kullanılan ölçütlerden biridir."
+      },
+      "UPF": {
+        "name": "Ultra işlenmiş gıdalar",
+        "description": "NOVA sınıflamasında, tat ya da kıvam için sıklıkla katkı maddesi içeren endüstriyel formülasyonlar; bazı paketli atıştırmalıklar ve hazır yemekler gibi. Terim, işlenmiş her gıdayı kapsamaz."
+      },
+      "SSB": {
+        "name": "Şekerle tatlandırılmış içecekler",
+        "description": "Normal gazlı içecekler, şekerli çay ve bazı meyve aromalı içecekler gibi şeker ya da şurup eklenmiş içecekler. Belirli bir çalışmanın hangi içecekleri kapsadığını kontrol edin."
+      },
+      "COPD": {
+        "name": "Kronik obstrüktif akciğer hastalığı (KOAH)",
+        "description": "Hava akışını kısıtlayan ve nefes almayı zorlaştıran, sıklıkla süreğen öksürük ya da balgamla seyreden uzun süreli bir akciğer hastalığı."
+      }
     }
   }
 }

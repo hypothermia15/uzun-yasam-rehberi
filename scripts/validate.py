@@ -43,7 +43,16 @@ class EmbeddedJSON(HTMLParser):
             self.blocks[self.current] += text
 
 
-def numeric_tokens(value):
+def turkish_numbers(value):
+    # Turkish adaptation: Turkish text writes thousands with a dot and decimals with a
+    # comma (3.852.651; 0,85). Normalize to the English notation before comparing.
+    value = re.sub(r"(?<=\d)\.(?=\d{3}(?:\D|$))", "", value)
+    return re.sub(r"(?<=\d),(?=\d)", ".", value)
+
+
+def numeric_tokens(value, lang=None):
+    if lang == "tr":
+        value = turkish_numbers(value)
     # A singular "per additional serving" states a one-serving increment.
     # Preserve that unit when comparing Chinese's explicit 每额外1份 with English.
     value = value.replace("每增加一份", "每增加1份")
@@ -54,7 +63,7 @@ def numeric_tokens(value):
     value = value.replace("千人年", "1000人年")
     # Month names in faithful translated date expressions; compare the same date numbers.
     names = {'février': 2, 'mai': 5, 'Februar': 2, 'Mai': 5, 'febrero': 2, 'mayo': 5,
-             'fevereiro': 2, 'maio': 5, 'فبراير': 2, 'مايو': 5}
+             'fevereiro': 2, 'maio': 5, 'فبراير': 2, 'مايو': 5, 'Şubat': 2, 'Mayıs': 5}
     for name, number in names.items():
         value = re.sub(r"(?<!\w)" + re.escape(name) + r"(?!\w)", str(number), value, flags=re.IGNORECASE)
     months = dict(zip(("January", "February", "March", "April", "May", "June", "July",
@@ -130,7 +139,7 @@ def validate(check_build=False):
         locale_bundle, _ = load_locales(records)
     except (ValueError, OSError, KeyError) as exc:
         errors.append(str(exc))
-    require(set(locale_bundle) == set(LANGUAGES), "all eight complete language bundles required")
+    require(set(locale_bundle) == set(LANGUAGES), "all complete language bundles required")
     reader_bundle, glossary = {}, {}
     try:
         reader_bundle = load_readers(records)
@@ -139,7 +148,7 @@ def validate(check_build=False):
         for code, payload in reader_bundle.items():
             for key, entry in payload['records'].items():
                 available = set(numeric_tokens(json.dumps(by_id[key], ensure_ascii=False)))
-                mentioned = set(numeric_tokens(' '.join(entry.values())))
+                mentioned = set(numeric_tokens(' '.join(entry.values()), code))
                 require(mentioned <= available, f'{code}/{key}: reader copy introduces numeric tokens')
     except (ValueError, OSError, KeyError) as exc:
         errors.append(str(exc))
@@ -154,7 +163,7 @@ def validate(check_build=False):
             reference = translated.get(raw["id"], {})
             for field in ("effect", "ci"):
                 value = tr.get(field, "")
-                require(numeric_tokens(reference.get(field, "")) == numeric_tokens(value),
+                require(numeric_tokens(reference.get(field, "")) == numeric_tokens(value, code),
                         f"{code}/{raw['id']}: numerical mismatch in {field}")
                 measures = lambda text: Counter(re.findall(r"(?<![A-Za-z])(?:HR|RR|OR|STR)(?![A-Za-z])", text))
                 require(measures(reference.get(field, "")) == measures(value),
@@ -193,7 +202,7 @@ def validate(check_build=False):
               "reader_records": {code: len(bundle["records"]) for code, bundle in reader_bundle.items()},
               "glossary_terms": len(glossary.get("languages", {}).get("en", {})),
               "clean_rebuild_checked": check_build and not errors,
-              "scope": "Eight-language structure, provenance, translation coverage, effect/CI types and numeric tokens; not medical interpretation",
+              "scope": "Multi-language structure, provenance, translation coverage, effect/CI types and numeric tokens; not medical interpretation",
               "errors": errors}
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0 if not errors else 1

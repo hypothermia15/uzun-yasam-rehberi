@@ -1,3 +1,5 @@
+> **Türkçe uyarlama** · Bu dal HowToLiveLonger'ın Türkçe uyarlamasıdır; yayında: https://miracbarisusta.com/uzun-yasam-rehberi/ · Değişiklikler: [UYARLAMA.md](UYARLAMA.md)
+
 # A Programmer’s Guide to Longevity · HowToLiveLonger
 
 **Helping everyone live a longer, healthier, happier life.**
