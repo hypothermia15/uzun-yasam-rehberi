@@ -1,4 +1,4 @@
-> **Türkçe uyarlama** · Bu dal HowToLiveLonger'ın Türkçe uyarlamasıdır; yayında: https://miracbarisusta.com/uzun-yasam-rehberi/ · Değişiklikler: [UYARLAMA.md](UYARLAMA.md)
+> **Türkçe uyarlama** · Bu dal HowToLiveLonger'ın Türkçe uyarlamasıdır. Canlı sayfa: https://hypothermia15.github.io/uzun-yasam-rehberi/ · Sitede: https://miracbarisusta.com/uzun-yasam-rehberi/ · Değişiklikler: [UYARLAMA.md](UYARLAMA.md)
 
 # A Programmer’s Guide to Longevity · HowToLiveLonger
 
