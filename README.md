@@ -1,3 +1,6 @@
+> [!TIP]
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/uzun-yasam-rehberi/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(12 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+
 > **Türkçe uyarlama** · Bu dal HowToLiveLonger'ın Türkçe uyarlamasıdır. Canlı sayfa: https://hypothermia15.github.io/uzun-yasam-rehberi/ · Sitede: https://miracbarisusta.com/uzun-yasam-rehberi/ · Değişiklikler: [UYARLAMA.md](UYARLAMA.md)
 
 # A Programmer’s Guide to Longevity · HowToLiveLonger
