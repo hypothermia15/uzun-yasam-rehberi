@@ -1,28 +1,21 @@
 > [!TIP]
-> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/uzun-yasam-rehberi/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(7 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/uzun-yasam-rehberi/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
-> **Türkçe uyarlama** · Bu dal HowToLiveLonger'ın Türkçe uyarlamasıdır. Canlı sayfa: https://hypothermia15.github.io/uzun-yasam-rehberi/ · Sitede: https://miracbarisusta.com/uzun-yasam-rehberi/ · Değişiklikler: [UYARLAMA.md](UYARLAMA.md)
+# Yazılımcılar İçin Uzun Ömür Rehberi (*HowToLiveLonger* — Türkçe Uyarlama)
 
-# A Programmer’s Guide to Longevity · HowToLiveLonger
+[![Uzun Ömür Rehberi](assets/cover-social-v3.png)](https://hypothermia15.github.io/uzun-yasam-rehberi/)
 
-**Helping everyone live a longer, healthier, happier life.**
+Beslenme, egzersiz, uyku, taramalar ve farmakolojik müdahalelerin tüm nedenlere bağlı mortalite ve sağlıklı yaşam süresiyle ilişkisine dair **64 çalışmalık**, **A–D kanıt düzeyi süzgeçli** açık erişim kanıt atlası. [geekan/HowToLiveLonger](https://github.com/geekan/HowToLiveLonger) (Unlicense) projesinin Türkçe uyarlamasıdır.
 
-[**Read online →**](https://geekan.github.io/HowToLiveLonger/)
+- **Canlı sayfa:** https://hypothermia15.github.io/uzun-yasam-rehberi/
+- **Özgün depo:** [geekan/HowToLiveLonger](https://github.com/geekan/HowToLiveLonger) (Unlicense, kamu malı)
+- **Türkçe uyarlama:** Doç. Dr. Miraç Barış Usta · Değişiklik kaydı: [UYARLAMA.md](UYARLAMA.md) · Atıf: [CITATION.cff](CITATION.cff)
 
-[English](README.md) · [简体中文](docs/readme/zh-CN.md) · [Español](docs/readme/es.md) · [Français](docs/readme/fr.md) · [Deutsch](docs/readme/de.md) · [Português](docs/readme/pt.md) · [日本語](docs/readme/ja.md) · [العربية](docs/readme/ar.md)
+## Özellikler ve İlkeler
 
-[![A Programmer’s Guide to Longevity](assets/cover-social-v3.png)](https://geekan.github.io/HowToLiveLonger/)
+- **Özgün kanıt yapısına sadakat:** 64 kanıt kaydı (`data/evidence.json`), 84+ hakemli DOI/PMID bağlantısı, etki büyüklükleri ve sınırlılıklar özgün çalışmayla birebir korunmuş; Türkiye'deki ruhsat/SUT/KÜB farkları 9 kayıtta ayrı *Uyarlayanın Notu · Türkiye* kutularında belirtilmiştir.
+- **Okuma ergonomisi & Çevrimdışı PWA:** 3 okuma teması, yazı ölçeği, 20 terimlik Türkçe epidemiyoloji sözlüğü, `manifest.webmanifest` ve `sw.js` çevrimdışı PWA desteği içerir. Hiçbir kişisel sağlık verisi kaydedilmez; hekim muayenesi ve bireysel tıbbi öneri yerine geçmez.
 
-Explore 64 research summaries on food, exercise, sleep and everyday habits, with practical takeaways and links to the original studies.
+## Lisans
 
-For offline reading, [download the repository](https://github.com/geekan/HowToLiveLonger/archive/refs/heads/main.zip), unzip it and open `index.html`.
-
-## For AI agents
-
-```sh
-npx skills add geekan/HowToLiveLonger --skill howtolivelonger
-```
-
-Reads the [research JSON](data/evidence.json) and answers with study sources.
-
-[Contribute](CONTRIBUTING.md) · [License](LICENSE)
+Özgün çalışma Unlicense ile kamu malıdır; Türkçe çeviri ve Türkiye notları için bkz. [LICENSE](LICENSE) ve [UYARLAMA.md](UYARLAMA.md).

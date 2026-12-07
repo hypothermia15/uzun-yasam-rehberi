@@ -2,7 +2,7 @@
 
 Bu dal (`yayin`), geekan'ın [HowToLiveLonger](https://github.com/geekan/HowToLiveLonger) çalışmasının (Unlicense, kamu malı) Türkçe uyarlamasıdır. Uyarlayan: Doç. Dr. Miraç Barış Usta (Aralık 2026). Özgün yazarlar bu uyarlamayı incelemiş ya da onaylamış değildir.
 
-Uyarlamanın dayandığı özgün sürüm: `5637cbc`. `main` dalı özgün depoyla aynı tutulur; yayına giden sürüm bu daldadır ve miracbarisusta.com/uzun-yasam-rehberi/ adresinde yayımlanır.
+Uyarlamanın dayandığı özgün sürüm: `5637cbc`. `main` dalı özgün depoyla aynı tutulur; yayına giden sürüm bu daldadır ve hypothermia15.github.io/uzun-yasam-rehberi/ adresinde yayımlanır.
 
 ## Değiştirilmeyenler
 
@@ -47,3 +47,7 @@ Okur kartları bu kayıtlarda da “kendi başınıza başlamayın/bırakmayın,
 
 - `python3 scripts/validate.py --check-build`: 9 dil, her dilde 64 kayıt, hata yok.
 - Masaüstü ve telefon genişliğinde tarayıcı testi: arama, tablo, ayrıntı penceresi, terim açıklamaları ve PNG paylaşım kartı Türkçe çalışıyor; sitenin içerik güvenlik politikasıyla (CSP) konsol hatası yok.
+
+## 7 Aralık 2026 Güncellemesi
+
+- `manifest.webmanifest`, `sw.js` çevrimdışı PWA desteği, `CITATION.cff` ve genişletilmiş Türkçe `README.md` eklendi; sosyal paylaşım (`og:image`/`canonical`) adresleri aktif GitHub Pages adresiyle eşitlendi.

@@ -1,0 +1,18 @@
+{
+  "name": "Uzun Ömür Rehberi",
+  "short_name": "Uzun Ömür",
+  "description": "64 çalışmalık kanıta dayalı uzun yaşam ve sağlıklı yaşlanma atlası.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#f6f3ec",
+  "icons": [
+    {
+      "src": "./assets/cover-social-v3.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
