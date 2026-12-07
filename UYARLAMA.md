@@ -50,4 +50,4 @@ Okur kartları bu kayıtlarda da “kendi başınıza başlamayın/bırakmayın,
 
 ## 7 Aralık 2026 Güncellemesi
 
-- `manifest.webmanifest`, `sw.js` çevrimdışı PWA desteği, `CITATION.cff` ve genişletilmiş Türkçe `README.md` eklendi; sosyal paylaşım (`og:image`/`canonical`) adresleri aktif GitHub Pages adresiyle eşitlendi.
+- `manifest.webmanifest`, `sw.js` (`v2`) çevrimdışı PWA desteği, `CITATION.cff`, genişletilmiş Türkçe `README.md` ve Türkçe görünümde (`:lang(tr)`) ilk ekran *"Bu ne · Kimin için · Nasıl kullanılır ve sınırlar"* pusulası eklendi; sosyal paylaşım (`og:image`/`canonical`) adresleri aktif GitHub Pages adresiyle eşitlendi.
