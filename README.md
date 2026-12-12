@@ -18,4 +18,4 @@ Beslenme, egzersiz, uyku, taramalar ve farmakolojik müdahalelerin tüm nedenler
 
 ## Lisans
 
-Özgün çalışma Unlicense ile kamu malıdır; Türkçe çeviri ve Türkiye notları için bkz. [LICENSE](LICENSE) ve [UYARLAMA.md](UYARLAMA.md).
+Üst lisans: özgün çalışma Unlicense ile kamu malıdır ([LICENSE](LICENSE), üst projeyle aynı metin); uyarlama telifi: Türkçe çeviri ve Türkiye notlarına ilişkin bildirim [NOTICE.md](NOTICE.md) dosyasındadır; değişiklik dökümü için bkz. [UYARLAMA.md](UYARLAMA.md).
