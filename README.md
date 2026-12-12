@@ -1,13 +1,13 @@
 > [!TIP]
-> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/uzun-yasam-rehberi/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
+> **Sitede:** [miracbarisusta.com/uzun-yasam-rehberi](https://miracbarisusta.com/uzun-yasam-rehberi/) · **GitHub Pages (en güncel sürüm):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/uzun-yasam-rehberi/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
 # Yazılımcılar İçin Uzun Ömür Rehberi (*HowToLiveLonger* — Türkçe Uyarlama)
 
-[![Uzun Ömür Rehberi](assets/cover-social-v3.png)](https://hypothermia15.github.io/uzun-yasam-rehberi/)
+[![Uzun Ömür Rehberi](assets/cover-social-v3.png)](https://miracbarisusta.com/uzun-yasam-rehberi/)
 
 Beslenme, egzersiz, uyku, taramalar ve farmakolojik müdahalelerin tüm nedenlere bağlı mortalite ve sağlıklı yaşam süresiyle ilişkisine dair **64 çalışmalık**, **A–D kanıt düzeyi süzgeçli** açık erişim kanıt atlası. [geekan/HowToLiveLonger](https://github.com/geekan/HowToLiveLonger) (Unlicense) projesinin Türkçe uyarlamasıdır.
 
-- **Canlı sayfa:** https://hypothermia15.github.io/uzun-yasam-rehberi/
+- **Canlı sayfa:** https://miracbarisusta.com/uzun-yasam-rehberi/ (GitHub Pages'te en güncel sürüm: https://hypothermia15.github.io/uzun-yasam-rehberi/)
 - **Özgün depo:** [geekan/HowToLiveLonger](https://github.com/geekan/HowToLiveLonger) (Unlicense, kamu malı)
 - **Türkçe uyarlama:** Doç. Dr. Miraç Barış Usta · Değişiklik kaydı: [UYARLAMA.md](UYARLAMA.md) · Atıf: [CITATION.cff](CITATION.cff)
 
