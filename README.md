@@ -1,5 +1,5 @@
 > [!TIP]
-> **Sitede:** [miracbarisusta.com/uzun-yasam-rehberi](https://miracbarisusta.com/uzun-yasam-rehberi/) · **GitHub Pages (en güncel sürüm):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/uzun-yasam-rehberi/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
+> **Sitede:** [miracbarisusta.com/uzun-yasam-rehberi](https://miracbarisusta.com/uzun-yasam-rehberi/) · **GitHub Pages (en güncel sürüm):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/uzun-yasam-rehberi/) · **Tüm 30 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
 # Yazılımcılar İçin Uzun Ömür Rehberi (*HowToLiveLonger* — Türkçe Uyarlama)
 

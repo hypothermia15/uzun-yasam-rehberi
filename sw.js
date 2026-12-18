@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'uzun-yasam-rehberi-v3';
+const CACHE = 'uzun-yasam-rehberi-v4';
 const CORE = [
   "./",
   "./index.html",
